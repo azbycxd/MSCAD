@@ -1,0 +1,32 @@
+﻿audit_label,family,left,right,class_,n,left_attack,left_normal,right_attack,right_normal,start,end,left_usage,right_usage,left_start,left_end,right_start,right_end,equal_columns
+RETROSPECTIVE_DIAGNOSTIC,within_train,train1.csv.gz,train2.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_train,train1.csv.gz,train3.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test1.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test2.csv.gz,EXACT,1,0,1,0,1,2020-07-11 00:00:00,2020-07-11 00:00:00,Train_DiscoveryFit,Test_endpoint,0,0,118800,118800,79
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test3.csv.gz,EXACT,63,0,63,0,63,2020-07-13 00:00:00,2020-07-13 00:01:02,Validation_REC_context_gate1,Test_context,172800,172862,0,62,79
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test3.csv.gz,EXACT,21537,0,21537,0,21537,2020-07-13 00:01:03,2020-07-13 05:59:59,Validation_A_gate1,Test_endpoint,172863,194399,63,21599,79
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test3.csv.gz,EXACT,32,0,32,0,32,2020-07-13 06:00:00,2020-07-13 06:00:31,Validation_A_gate2,Test_endpoint,194400,194431,21600,21631,79
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test3.csv.gz,EXACT,21569,0,21569,0,21569,2020-07-13 06:00:32,2020-07-13 12:00:00,Validation_B_gate2,Test_endpoint,194432,216000,21632,43200,79
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test4.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train1.csv.gz,test5.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_train,train2.csv.gz,train3.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train2.csv.gz,test1.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train2.csv.gz,test2.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train2.csv.gz,test3.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train2.csv.gz,test4.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train2.csv.gz,test5.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train3.csv.gz,test1.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train3.csv.gz,test2.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train3.csv.gz,test3.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train3.csv.gz,test4.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,development_test,train3.csv.gz,test5.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test1.csv.gz,test2.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test1.csv.gz,test3.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test1.csv.gz,test4.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test1.csv.gz,test5.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test2.csv.gz,test3.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test2.csv.gz,test4.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test2.csv.gz,test5.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test3.csv.gz,test4.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test3.csv.gz,test5.csv.gz,NONE,0,0,0,0,0,,,,,,,,,
+RETROSPECTIVE_DIAGNOSTIC,within_test,test4.csv.gz,test5.csv.gz,NONE,0,0,0,0,0,,,,,,,,,

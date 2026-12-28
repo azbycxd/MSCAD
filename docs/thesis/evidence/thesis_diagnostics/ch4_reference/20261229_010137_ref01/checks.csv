@@ -1,0 +1,17 @@
+﻿audit_label,check,status,detail
+RETROSPECTIVE_DIAGNOSTIC,A1 files,PASS,"15 cross, 3 internal development, 10 internal test"
+RETROSPECTIVE_DIAGNOSTIC,A1 clocks and exact features,PASS,"[{""family"": ""development_test"", ""left"": ""train1.csv.gz"", ""right"": ""test2.csv.gz"", ""common_times"": 1, ""exact"": 1, ""different"": 0, ""missing"": 0, ""ambiguous"": 0}, {""family"": ""development_test"", ""left"": ""train1.csv.gz"", ""right"": ""test3.csv.gz"", ""common_times"": 43201, ""exact"": 43201, ""different"": 0, ""missing"": 0, ""ambiguous"": 0}]"
+RETROSPECTIVE_DIAGNOSTIC,A2 time/values/independent windows,PASS,"{""FULL"": 401690, ""EXACT64"": 358552, ""PURGED64"": 358488}"
+RETROSPECTIVE_DIAGNOSTIC,A2 all removed endpoints negative,PASS,"all files, three masks"
+RETROSPECTIVE_DIAGNOSTIC,A3 FULL,PASS,"32 rows, six metrics, counts, thresholds, original events"
+RETROSPECTIVE_DIAGNOSTIC,A3 FP bound,PASS,"{""threshold"": 2.0948769893117007, ""A_N"": 92067, ""B_N"": 92067, ""A_alarms"": 738, ""B_alarms"": 920, ""A_rank_bound"": 738, ""A_loose_bound"": 740, ""B_loose_bound"": 921, ""other_affected"": 64, ""full_gap"": 2475, ""minimum_gap"": 750, ""purged_gap"": 2198, ""file_parts"": [{""method"": ""R_cal"", ""source"": ""test3_A"", ""removed"": 21569, ""FP_removed"": 603}, {""method"": ""R_cal"", ""source"": ""test3_B"", ""removed"": 21569, ""FP_removed"": 485}, {""method"": ""R_cal"", ""source"": ""test3_partial"", ""removed"": 63, ""FP_removed"": 0}, {""method"": ""R_cal"", ""source"": ""test2_tail"", ""removed"": 1, ""FP_removed"": 0}, {""method"": ""R_real"", ""source"": ""test3_A"", ""removed"": 21569, ""FP_removed"": 120}, {""method"": ""R_real"", ""source"": ""test3_B"", ""removed"": 21569, ""FP_removed"": 691}, {""method"": ""R_real"", ""source"": ""test3_partial"", ""removed"": 63, ""FP_removed"": 0}, {""method"": ""R_real"", ""source"": ""test2_tail"", ""removed"": 1, ""FP_removed"": 0}]}"
+RETROSPECTIVE_DIAGNOSTIC,A3 persistence,PASS,"E3 original, both tiers and leave-one-event-out"
+RETROSPECTIVE_DIAGNOSTIC,B1 workbook,PASS,Normal v1 and Attack v0
+RETROSPECTIVE_DIAGNOSTIC,B1 rounding,PASS,4.7520896373498545e-07
+RETROSPECTIVE_DIAGNOSTIC,B2 fixed cap,PASS,"A-only linear q99, zero exceptions recorded"
+RETROSPECTIVE_DIAGNOSTIC,B2 28,PASS,full count 34209
+RETROSPECTIVE_DIAGNOSTIC,No change in native raw REC between A3 and B2,PASS,both masks
+RETROSPECTIVE_DIAGNOSTIC,SWaT 3B,HISTORICAL_FAILURE,"FAILED_FUSION_REPRODUCTION unchanged, no fusion in B"
+RETROSPECTIVE_DIAGNOSTIC,HAI time sensitivity,NOT_TRIGGERED,Not triggered. No clock-only conflicts.
+RETROSPECTIVE_DIAGNOSTIC,HAI deployment,LIMITATION,Future development and full-file schema remain. No forward inference claim.
+RETROSPECTIVE_DIAGNOSTIC,GDN,LIMITATION,68-row arithmetic and cumulative prefix masks separately reported.

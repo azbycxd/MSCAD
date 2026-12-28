@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "task": "CH4-REF-01",
+  "inputs_verified": 558,
+  "bytes_verified": 8327907225,
+  "original_pins": 508,
+  "changed_inputs": [],
+  "initial_manifest": "6330d7b9732cf6e714cc91463bb7f9ce753fed0d74e9693fcdebbe9971126984",
+  "baseline_manifest": "9fb7e66383304785d7de56934c8583e443f7c137e9fb4fa800200a3114c725fb",
+  "git": {
+    "branch": "thesis-clean",
+    "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "before_index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "after_index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "initial_status_entries": 256,
+    "worktree_status_equal": true,
+    "staged_and_work_diffs_equal": true,
+    "remote_equal": true
+  },
+  "checks": {
+    "PASS": 12,
+    "HISTORICAL_FAILURE": 1,
+    "NOT_TRIGGERED": 1,
+    "LIMITATION": 2
+  },
+  "protocol_sha256": "064d9f5bf3e35c81bb19fa120afca25823a21eff84208b4408a632003b7caf7e",
+  "normal_sha256": "78d14f33eabfbed12703aab752a14b7e651bca4859c1c726aad849d6f1884ff8",
+  "lock_utc": "2026-12-28T17:12:37.366122+00:00",
+  "labels_only_for_evaluation_after_freeze": true,
+  "previous_3B_preserved": "FAILED_FUSION_REPRODUCTION",
+  "test_output": "............................                                             [100%]\n28 passed in 2.69s",
+  "test_receipt": "f655da6697616438d6e1ab4172d6431118e205707e802cbe05a436548d7e5268",
+  "readback": {
+    "csv_rows": {
+      "cap_cost.csv": 2,
+      "cap_event_changes.csv": 513,
+      "cap_events.csv": 513,
+      "cap_limits.csv": 130,
+      "cap_metrics.csv": 54,
+      "cap_normal_B.csv": 4,
+      "cap_steps.csv": 12,
+      "checks.csv": 16,
+      "event_changes.csv": 11049,
+      "hai_chronology.csv": 30,
+      "hai_development.csv": 49,
+      "hai_event_changes.csv": 10500,
+      "hai_events.csv": 6000,
+      "hai_fp_bound_detail.csv": 8,
+      "hai_matching_columns.csv": 158,
+      "hai_metrics.csv": 720,
+      "hai_pair_scan.csv": 28,
+      "hai_pairs.csv": 210,
+      "hai_partitions.csv": 11,
+      "hai_persistence.csv": 72,
+      "hai_persistence_loo.csv": 600,
+      "hai_persistence_strata.csv": 156,
+      "hai_persistence_system.csv": 96,
+      "hai_random.csv": 3,
+      "hai_removed_intervals.csv": 3,
+      "hai_replay_checks.csv": 120,
+      "hai_sources.csv": 8,
+      "mask_counts.csv": 18,
+      "overlap.csv": 31,
+      "swat_attribution.csv": 696,
+      "swat_direct_events.csv": 36,
+      "swat_distributions.csv": 1040,
+      "swat_hourly.csv": 11368,
+      "swat_min_columns.csv": 12
+    },
+    "events_agree": true,
+    "summary_cells_agree": true,
+    "masks_agree": true,
+    "plots": {
+      "hai_chronology.png": [
+        2040,
+        850
+      ],
+      "swat_event_coverage.png": [
+        1552,
+        688
+      ],
+      "swat_hours.png": [
+        1620,
+        1120
+      ]
+    },
+    "report_links": 42,
+    "json_finite": true
+  },
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "recorded_utc": "2026-12-28T17:25:17.278534+00:00",
+  "publication_note": "逐文件私有输入路径和哈希明细仅在原工作区保留。"
+}
