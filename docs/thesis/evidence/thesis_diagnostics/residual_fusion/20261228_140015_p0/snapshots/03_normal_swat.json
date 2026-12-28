@@ -1,0 +1,842 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "dataset": "SWaT",
+  "utc": "2026-12-28T06:00:46.473109+00:00",
+  "status": "COMPLETED",
+  "protocol_sha256": "d8ff126abb8d092f66e806f1947777d0011a6b43cc3c36aa1e9298510799762a",
+  "source_snapshot_sha256": "9831ae5c93dbe9aa7e8273b8b4aba289c13dfaedcc46b1f85be09f12dacc640d",
+  "targets": [
+    "FIT101",
+    "LIT101",
+    "AIT202",
+    "FIT201",
+    "DPIT301",
+    "LIT301",
+    "AIT402",
+    "FIT401",
+    "AIT502",
+    "AIT504",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT504",
+    "FIT601"
+  ],
+  "target_sha256": "af9f9aac9cb8b369015a94d4b88a4729d817c219d305eb3276050c5d33ad31bf",
+  "params": {
+    "S2": [
+      [
+        0.05233460681631863,
+        0.04027563089372958
+      ],
+      [
+        0.11458830722985952,
+        0.10308469922350706
+      ],
+      [
+        0.19271972874367282,
+        0.1454858525979212
+      ],
+      [
+        0.009487422349656716,
+        0.007950592915351154
+      ],
+      [
+        0.012611165489680137,
+        0.012201092441267542
+      ],
+      [
+        0.5236736584404074,
+        0.32586837835127097
+      ],
+      [
+        0.7852152624190579,
+        0.28214620161606074
+      ],
+      [
+        0.08804040639607949,
+        0.07750602623774847
+      ],
+      [
+        0.1279289319698842,
+        0.10922534773189066
+      ],
+      [
+        0.026825337274979502,
+        0.023310669801498703
+      ],
+      [
+        0.031895198406711484,
+        0.02788638339440247
+      ],
+      [
+        0.12110760328891536,
+        0.10532782795581243
+      ],
+      [
+        0.018906063991600303,
+        0.01627243494341441
+      ],
+      [
+        0.029995321139225404,
+        0.028109769285542586
+      ],
+      [
+        0.0005825172148893609,
+        1e-06
+      ]
+    ],
+    "S3": [
+      [
+        0.05280130948962081,
+        0.0423300648042328
+      ],
+      [
+        0.11458588414613133,
+        0.10327715380303021
+      ],
+      [
+        0.19276266621712543,
+        0.14554959147713203
+      ],
+      [
+        0.009531453203519724,
+        0.008066144719632908
+      ],
+      [
+        0.013231467575526401,
+        0.01327569449819993
+      ],
+      [
+        0.5236763769104875,
+        0.32592305670645944
+      ],
+      [
+        0.7852132046013501,
+        0.28201744063331874
+      ],
+      [
+        0.08819084881726827,
+        0.07743686253146762
+      ],
+      [
+        0.127836338293564,
+        0.10911349059863928
+      ],
+      [
+        0.02707867256124789,
+        0.02356352667889995
+      ],
+      [
+        0.032241196077921835,
+        0.028147573825937366
+      ],
+      [
+        0.1058968456446466,
+        0.092700670277275
+      ],
+      [
+        0.019228373585317704,
+        0.016586468480589662
+      ],
+      [
+        0.029595180198518478,
+        0.027650764536146927
+      ],
+      [
+        0.00045239251888946896,
+        1e-06
+      ]
+    ]
+  },
+  "normal_stats_hash": "1abb4803dd2905f288d94a19b55473c9830248cb11e6fe7f71c8bf1f6153d55b",
+  "segments": [
+    {
+      "file": "Normal_v1",
+      "file_code": 0,
+      "validation_start": 396000,
+      "end_exclusive": 495000,
+      "raw_s3_first": 396030,
+      "raw_s3_last": 494999,
+      "points": 98937,
+      "A": [
+        396063,
+        445530
+      ],
+      "B": [
+        445531,
+        494999
+      ],
+      "A_length": 49468,
+      "B_length": 49469,
+      "A_keys": {
+        "role": "",
+        "shape": [
+          49468,
+          2
+        ],
+        "dtype": "int64",
+        "sha256": "59c61b2abe240a395872726e2f107606f100e6afb8afaf8fae782fd3e488be61"
+      },
+      "B_keys": {
+        "role": "",
+        "shape": [
+          49469,
+          2
+        ],
+        "dtype": "int64",
+        "sha256": "b13b220afe5e929c3ba6ae03e26fb00f57e4c5c61fdb7e738f6e615acb477e66"
+      },
+      "order_proof": "producer-defined chronological sequence per segment and verified whole-array/manifest hashes"
+    }
+  ],
+  "arrays": {
+    "A_keys": {
+      "role": "",
+      "shape": [
+        49468,
+        2
+      ],
+      "dtype": "int64",
+      "sha256": "59c61b2abe240a395872726e2f107606f100e6afb8afaf8fae782fd3e488be61"
+    },
+    "B_keys": {
+      "role": "",
+      "shape": [
+        49469,
+        2
+      ],
+      "dtype": "int64",
+      "sha256": "b13b220afe5e929c3ba6ae03e26fb00f57e4c5c61fdb7e738f6e615acb477e66"
+    },
+    "R_normal": {
+      "role": "",
+      "shape": [
+        98937
+      ],
+      "dtype": "float64",
+      "sha256": "49a55a8daeacc6fb9d778fce11540d3c8f157f96577a89d42354590e47b504af"
+    },
+    "S3_full": {
+      "role": "",
+      "shape": [
+        98970
+      ],
+      "dtype": "float64",
+      "sha256": "c762d8f05a68299498189247aae0669d36bc8f30e141d8348f63c10a75596622"
+    },
+    "S3_common": {
+      "role": "",
+      "shape": [
+        98937
+      ],
+      "dtype": "float64",
+      "sha256": "3195cfcaf0e54558dee9ebc744b1c8d6ce3d73e31fabd3de446dd27dde0c3c3b"
+    },
+    "R_A": {
+      "role": "",
+      "shape": [
+        49468
+      ],
+      "dtype": "float64",
+      "sha256": "cfecca441f22656d986b612090a09a6ed1fe78c289aacbcc0e0ae907af507a44"
+    },
+    "D3_A": {
+      "role": "",
+      "shape": [
+        49468
+      ],
+      "dtype": "float64",
+      "sha256": "624dd9a835701b42dc2a37c6953b54396ec8d826326ce7980748f18fd3ba2cce"
+    },
+    "ECDF_R": {
+      "role": "",
+      "shape": [
+        49468
+      ],
+      "dtype": "float64",
+      "sha256": "576f0ed16dae96902165fdee672c2e3ceb1f3f9f831b17c579b6f97e0cbf940b"
+    },
+    "ECDF_3": {
+      "role": "",
+      "shape": [
+        49468
+      ],
+      "dtype": "float64",
+      "sha256": "0c3b865b2f6f98c949698e7b72a81d9681b3d1160d252401a09f5ac4e3a711d2"
+    },
+    "R_B": {
+      "role": "",
+      "shape": [
+        49469
+      ],
+      "dtype": "float64",
+      "sha256": "da724bdff14b8c640e65fb5f37fa3e9481b8db7aba4d2ca07be2f4d4f503f7db"
+    },
+    "D3_B": {
+      "role": "",
+      "shape": [
+        49469
+      ],
+      "dtype": "float64",
+      "sha256": "cf8b0cadee8ac87cd0f0d94b0faea96efd84ef64f4f82304dffe436c96691934"
+    },
+    "E_R_B": {
+      "role": "",
+      "shape": [
+        49469
+      ],
+      "dtype": "float64",
+      "sha256": "b9431cb9416f436999a8479cfd515b11ad4373eaa55983837020dc879facffa6"
+    },
+    "E_3_B": {
+      "role": "",
+      "shape": [
+        49469
+      ],
+      "dtype": "float64",
+      "sha256": "077feff760308e6c5efbcd21e4a61579614a826c7c435b1a9feb413e3da87b9b"
+    },
+    "F3_B": {
+      "role": "",
+      "shape": [
+        49469
+      ],
+      "dtype": "float64",
+      "sha256": "413318443e0feba15e1b514ebde80a4c43ea879510ea52030598903c43196c2c"
+    }
+  },
+  "thresholds": {
+    "HISTORICAL": {
+      "RAW_REC": 0.18396227061748505,
+      "RAW_S3": 226462.91950212093,
+      "REC_PLUS_S3": 2.3911370739084905,
+      "RAW_S2": 228703.24328445803
+    },
+    "OWN_B_Q99": {
+      "RAW_REC": 0.18869098544120785,
+      "RAW_S3": 219039.53861246287,
+      "CAL_REC": 2.0411206175536356,
+      "CAL_S3": 1.9534339834716072,
+      "REC_PLUS_S3": 2.3911370739084905
+    },
+    "SHARED_FUSION_TAU": {
+      "CAL_REC": 2.3911370739084905,
+      "CAL_S3": 2.3911370739084905,
+      "REC_PLUS_S3": 2.3911370739084905
+    }
+  },
+  "threshold_sha256": "11f3ef9686d5591cc0d267e234a99c91d178f048787016acbaffb971390a6641",
+  "recipe": "R seed1. Frozen v6 S3 validation_global by two exact hashes. E1 fixed sorted A only. Per-segment floor(A), paired B, q99 linear, >. ABL1 validation is a replay, not the 3B original archive.",
+  "normal_s2_available": false,
+  "test_labels_used": false,
+  "checks": [
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "target_count",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_swat_final_unified\\dual_targets_unified_frozen.csv",
+      "expected": 15,
+      "actual": 15,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "target_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_swat_final_unified\\dual_targets_unified_frozen.csv",
+      "expected": "af9f9aac9cb8b369015a94d4b88a4729d817c219d305eb3276050c5d33ad31bf",
+      "actual": "af9f9aac9cb8b369015a94d4b88a4729d817c219d305eb3276050c5d33ad31bf",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "targets_in_order",
+      "source": "ABL1 stage_D",
+      "expected": "[\"FIT101\", \"LIT101\", \"AIT202\", \"FIT201\", \"DPIT301\", \"LIT301\", \"AIT402\", \"FIT401\", \"AIT502\", \"AIT504\", \"FIT501\", \"FIT502\", \"FIT503\", \"FIT504\", \"FIT601\"]",
+      "actual": "[\"FIT101\", \"LIT101\", \"AIT202\", \"FIT201\", \"DPIT301\", \"LIT301\", \"AIT402\", \"FIT401\", \"AIT502\", \"AIT504\", \"FIT501\", \"FIT502\", \"FIT503\", \"FIT504\", \"FIT601\"]",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "targets_in_order",
+      "source": "v6",
+      "expected": "[\"FIT101\", \"LIT101\", \"AIT202\", \"FIT201\", \"DPIT301\", \"LIT301\", \"AIT402\", \"FIT401\", \"AIT502\", \"AIT504\", \"FIT501\", \"FIT502\", \"FIT503\", \"FIT504\", \"FIT601\"]",
+      "actual": "[\"FIT101\", \"LIT101\", \"AIT202\", \"FIT201\", \"DPIT301\", \"LIT301\", \"AIT402\", \"FIT401\", \"AIT502\", \"AIT504\", \"FIT501\", \"FIT502\", \"FIT503\", \"FIT504\", \"FIT601\"]",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "targets_in_order",
+      "source": "v6 official",
+      "expected": "[\"FIT101\", \"LIT101\", \"AIT202\", \"FIT201\", \"DPIT301\", \"LIT301\", \"AIT402\", \"FIT401\", \"AIT502\", \"AIT504\", \"FIT501\", \"FIT502\", \"FIT503\", \"FIT504\", \"FIT601\"]",
+      "actual": "[\"FIT101\", \"LIT101\", \"AIT202\", \"FIT201\", \"DPIT301\", \"LIT301\", \"AIT402\", \"FIT401\", \"AIT502\", \"AIT504\", \"FIT501\", \"FIT502\", \"FIT503\", \"FIT504\", \"FIT601\"]",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\best.pt",
+      "expected": "1f52c3eb5fb50f314d99780e2945c4a93a685b9cc9de4c880d1f245b2d5c08a0",
+      "actual": "1f52c3eb5fb50f314d99780e2945c4a93a685b9cc9de4c880d1f245b2d5c08a0",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\checkpoint_reference.json",
+      "expected": "264fdd7b1d410406f2fbbb9face7ce9377db1753b1b633a668064fc0f9c42115",
+      "actual": "264fdd7b1d410406f2fbbb9face7ce9377db1753b1b633a668064fc0f9c42115",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\event_metrics.csv",
+      "expected": "132b4a3621953260241b57e14122e8f5dc99e725e15f0f1cf9dceeb5ebf8da2d",
+      "actual": "132b4a3621953260241b57e14122e8f5dc99e725e15f0f1cf9dceeb5ebf8da2d",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\feature_order.json",
+      "expected": "1a59cb9e42182ae3df25c8677ae57d9dab8d835eff19ff056b307fe7f632fd8c",
+      "actual": "1a59cb9e42182ae3df25c8677ae57d9dab8d835eff19ff056b307fe7f632fd8c",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_metadata_hash_mismatch",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\metrics.json",
+      "expected": "e1f9b35d393d1610ad2e1d59aa8a8babd0e7969661da75dca86277ad039a6d52",
+      "actual": "9ac904e940277d2aebff60e5fdc21862515f528dc011756a3f12594c63476773",
+      "tolerance": 0,
+      "difference": null,
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": "STALE_METADATA_ONLY. Original mismatch retained. File excluded from scoring and validation baselines."
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "old_bytes_explained_in_memory",
+      "source": "only training_runtime_seconds null/LF to 0/CRLF, no file edit",
+      "expected": "e1f9b35d393d1610ad2e1d59aa8a8babd0e7969661da75dca86277ad039a6d52",
+      "actual": "e1f9b35d393d1610ad2e1d59aa8a8babd0e7969661da75dca86277ad039a6d52",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\protocol.json",
+      "expected": "e0266d4b7f7c65f58b61d045fdb8729157c5964011f08cd11de3d65a3db88e93",
+      "actual": "e0266d4b7f7c65f58b61d045fdb8729157c5964011f08cd11de3d65a3db88e93",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\scaler_provenance.json",
+      "expected": "6a7ba592fd9e78a2556bb310f473a5ff764275c3c5eb5c47732415e643da9ca0",
+      "actual": "6a7ba592fd9e78a2556bb310f473a5ff764275c3c5eb5c47732415e643da9ca0",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\test_raw_scores.npz",
+      "expected": "b27301393e6a210761b2896467d8b5431923322beec007e91b14342fa72b0e00",
+      "actual": "b27301393e6a210761b2896467d8b5431923322beec007e91b14342fa72b0e00",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\threshold.json",
+      "expected": "a5fd863e7ef05e0a9949780c269aa4056be20fe1aa99c5b0c1d8042d727cce88",
+      "actual": "a5fd863e7ef05e0a9949780c269aa4056be20fe1aa99c5b0c1d8042d727cce88",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\validation_raw_scores.npz",
+      "expected": "0567998c59115f80efd4685cb51c75f78d5b1872dd180529d11fcdfaf734aef6",
+      "actual": "0567998c59115f80efd4685cb51c75f78d5b1872dd180529d11fcdfaf734aef6",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\tail\\seed_1\\calibration.npz",
+      "expected": "fb1d63a64e01172279e3f7e23fd35fe4903b4107eceeb6e8118e7d9c366c6c36",
+      "actual": "fb1d63a64e01172279e3f7e23fd35fe4903b4107eceeb6e8118e7d9c366c6c36",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\tail\\seed_1\\event_metrics.csv",
+      "expected": "10247a3a087cd7f896a8f7c0459b1c23de2db187f6ca3c9b0dbf510c77e64dba",
+      "actual": "10247a3a087cd7f896a8f7c0459b1c23de2db187f6ca3c9b0dbf510c77e64dba",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\tail\\seed_1\\metrics.json",
+      "expected": "9754a2735875a514147bc32ee5d8290c31a61e01c966dc0b679b82aae1deaa04",
+      "actual": "9754a2735875a514147bc32ee5d8290c31a61e01c966dc0b679b82aae1deaa04",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\tail\\seed_1\\test_tail_scores.npz",
+      "expected": "2b65d01d1b6566fcd129dd7aa9bd473deeddfbec4437b6e96c3dc8c744dc3410",
+      "actual": "2b65d01d1b6566fcd129dd7aa9bd473deeddfbec4437b6e96c3dc8c744dc3410",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\tail\\seed_1\\threshold.json",
+      "expected": "6c86e731474adc31ef76fd140f69185c450ca580049e3400feac5810ffce4f88",
+      "actual": "6c86e731474adc31ef76fd140f69185c450ca580049e3400feac5810ffce4f88",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "seed1_hash",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\tail\\seed_1\\validation_tail_scores.npz",
+      "expected": "084e8a47354514abd6c42cd1d08a0035f849932777936d2ae89b4d382ed89659",
+      "actual": "084e8a47354514abd6c42cd1d08a0035f849932777936d2ae89b4d382ed89659",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "REC_seed1_checkpoint_and_scaler",
+      "source": "3B + stability protocol",
+      "expected": "1f52c3eb5fb50f314d99780e2945c4a93a685b9cc9de4c880d1f245b2d5c08a0",
+      "actual": "1f52c3eb5fb50f314d99780e2945c4a93a685b9cc9de4c880d1f245b2d5c08a0",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "v6_normal_reference",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\normal_reference_swat.csv",
+      "expected": "2e2affab3a60c3858df9dde8c45c4ec81107281866017535111ba28e43c1d450",
+      "actual": "2e2affab3a60c3858df9dde8c45c4ec81107281866017535111ba28e43c1d450",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "S3_and_S2_full_validation_scales",
+      "source": "normal_reference / ABL1.calibration_stats",
+      "expected": 98970,
+      "actual": 98970,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "S3_Validation_30_byte_binding",
+      "source": "ABL1.Stage_D v v6.determinism",
+      "expected": "c762d8f05a68299498189247aae0669d36bc8f30e141d8348f63c10a75596622",
+      "actual": "c762d8f05a68299498189247aae0669d36bc8f30e141d8348f63c10a75596622",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "S3_full_q99",
+      "source": "official threshold",
+      "expected": 226462.91950212093,
+      "actual": 226462.91950212093,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "REC_validation",
+      "source": "S6 vs stability",
+      "expected": "f6a88064efdcc11120001bee360dba6f689374b7b207061cb08ed5a84c776aad",
+      "actual": "f6a88064efdcc11120001bee360dba6f689374b7b207061cb08ed5a84c776aad",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "REC_native_q99",
+      "source": "SWaT S1 frozen original",
+      "expected": 0.18396227061748505,
+      "actual": 0.18396227061748505,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "REC_float64_binding",
+      "source": "run_swat2015_final_unified.py lines 221-226",
+      "expected": 0.18396227061748505,
+      "actual": 0.18396223545074458,
+      "tolerance": 1e-06,
+      "difference": -3.5166740464109836e-08,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "REC_A_ordered",
+      "source": "3B E1 vs REC",
+      "expected": "576f0ed16dae96902165fdee672c2e3ceb1f3f9f831b17c579b6f97e0cbf940b",
+      "actual": "576f0ed16dae96902165fdee672c2e3ceb1f3f9f831b17c579b6f97e0cbf940b",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "D3_A_ordered_separate_paths",
+      "source": "3B E1 vs ABL1-v6 sorted",
+      "expected": "0c3b865b2f6f98c949698e7b72a81d9681b3d1160d252401a09f5ac4e3a711d2",
+      "actual": "ae3a5614f2cb9d6dfbac1e5c2ee1fa7236223d639da283431cdcf95af62f26cf",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 1.7103118921113492e-10, \"count\": 15896, \"first\": {\"index\": [5], \"key\": 5, \"expected\": 0.016580709147771926, \"actual\": 0.01658070914824606}, \"largest\": {\"index\": [38563], \"key\": 38563, \"expected\": 28.458719867629924, \"actual\": 28.458719867800955}}",
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "tau_3_official",
+      "source": "3B/E1",
+      "expected": 2.3911370739084905,
+      "actual": 2.3911370739084905,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "B_E1_vs_v6A_count_ge",
+      "source": "same B, distinct archived references; diagnostic only",
+      "expected": "5ee48607bc2fe7a7db1539486d083194de5bff51a3891c2f9a40a7ebaf7f212a",
+      "actual": "5ee48607bc2fe7a7db1539486d083194de5bff51a3891c2f9a40a7ebaf7f212a",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "B_E1_vs_v6A_E",
+      "source": "same B, distinct archived references; diagnostic only",
+      "expected": "077feff760308e6c5efbcd21e4a61579614a826c7c435b1a9feb413e3da87b9b",
+      "actual": "077feff760308e6c5efbcd21e4a61579614a826c7c435b1a9feb413e3da87b9b",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "B_E1_vs_v6A_alarm",
+      "source": "same B, distinct archived references; diagnostic only",
+      "expected": "bdaa9e5a6593d94ad560d7661eee449bfb7a06d1bc5bfd9513373acde1f42119",
+      "actual": "bdaa9e5a6593d94ad560d7661eee449bfb7a06d1bc5bfd9513373acde1f42119",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "B_E1_vs_v6A_fusion_alarm",
+      "source": "same B, distinct archived references; diagnostic only",
+      "expected": "a40e0bdb6d9ba4969713ac9f2f9b5f0802d55d18f9312b944992afa0e3e4ce90",
+      "actual": "a40e0bdb6d9ba4969713ac9f2f9b5f0802d55d18f9312b944992afa0e3e4ce90",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "B_paired_q99",
+      "source": "E1 A and hash-bound v6 Normal B",
+      "expected": 2.3911370739084905,
+      "actual": 2.3911370739084905,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "NORMAL_FREEZE",
+      "check": "B_stability_fused_only",
+      "source": "reconstructed stability (diagnostic)",
+      "expected": "413318443e0feba15e1b514ebde80a4c43ea879510ea52030598903c43196c2c",
+      "actual": "413318443e0feba15e1b514ebde80a4c43ea879510ea52030598903c43196c2c",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": ""
+    }
+  ]
+}

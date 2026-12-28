@@ -1,0 +1,22 @@
+[
+  {
+    "Path": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\manifest.json",
+    "Hash": "E6E9E4702BDB335A258BC6E316A434AA41B825C1FD2F03E5829DD4C3053E682B"
+  },
+  {
+    "Path": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\innovation3b_summary.json",
+    "Hash": "BAE766BCD80A014BBF78B79A4D8C98056C4BEB0D2F8A7C862C19A047717930B5"
+  },
+  {
+    "Path": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\cross_dataset_metrics.csv",
+    "Hash": "DC505B35DFFEFCEAE971BBC8F7A03FDD75B02F2819A435EC903E5C6ED8CB3795"
+  },
+  {
+    "Path": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\hai_event_metrics.csv",
+    "Hash": "E3FA3AA45787E3C0BCA87037BCA617991EDAB8F5351D6DC0E0AF14844E525B3A"
+  },
+  {
+    "Path": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\swat_event_metrics.csv",
+    "Hash": "6C10C1084FABCD52BDA2B23D4326015D92859F548CD2FCAA985641F1E8BEAA7E"
+  }
+]

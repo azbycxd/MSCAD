@@ -1,0 +1,19 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T06:00:45.084042+00:00",
+  "command": [
+    "D:\\soft\\anaconda3\\envs\\p310\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\tmp\\before",
+    "tests"
+  ],
+  "output": "..................                                                       [100%]\n18 passed in 1.08s\n",
+  "exit_code": 0,
+  "passed": 18
+}

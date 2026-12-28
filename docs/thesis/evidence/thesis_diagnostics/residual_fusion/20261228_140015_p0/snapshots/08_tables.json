@@ -1,0 +1,62 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T06:07:26.866049+00:00",
+  "tables": {
+    "archive_differences.csv": {
+      "rows": 24,
+      "sha256": "6d498bac3b981514f3c357bc0e3fd3f8c8a3abffddd8691b9545171f984a5048"
+    },
+    "checks.csv": {
+      "rows": 374,
+      "sha256": "0496db7b9699bf07fee4e7ee7c2ab2d9a2450d0c7ab7d1b411dca1f9d5df5a70"
+    },
+    "decomposition.csv": {
+      "rows": 32,
+      "sha256": "65f7ad5805264819ffa5d0bf018dfecdd34b409c7792082376e8358e2015aa9b"
+    },
+    "event_coverage.csv": {
+      "rows": 50,
+      "sha256": "eb387c9c85cd37b60e241feaeaadf2059068fa5c0db71fc72e86d4c7912be519"
+    },
+    "event_endpoint_counts.csv": {
+      "rows": 86,
+      "sha256": "35b880ef04eb692f8918e0acba48682122d03898173ccc998664549c0df8b808"
+    },
+    "event_pairs.csv": {
+      "rows": 258,
+      "sha256": "bccdbf36de73d44d9dcd34f113ccf123940c6f1a322ba11a20a1e68176f93eec"
+    },
+    "event_pairs_verified.csv": {
+      "rows": 222,
+      "sha256": "911ec4e9f4e1d4ebe57a8c0b3ed1a5393df4dd14c7a519b4873955856241af64"
+    },
+    "event_summary.csv": {
+      "rows": 6,
+      "sha256": "194e4ff4beb4c7f00007656897fe9de0553270861030227ecef9f728c33dbde6"
+    },
+    "event_working_points.csv": {
+      "rows": 544,
+      "sha256": "6995462ebd9325dd39d4a811221b4e2e41fb9bdb09f58c8c6341dfdf91d8d80a"
+    },
+    "fusion_comparison.csv": {
+      "rows": 24,
+      "sha256": "3d2c9cb98a0d3ee24de40a80b60792e7ea034e371966b7b07a10fb7db4d83468"
+    },
+    "fusion_event_pairs.csv": {
+      "rows": 0,
+      "sha256": "74163fb9ecd5a1fc894dfd33e2c0025adbe41824fd1ebb61eb8f5dda163e09f5"
+    },
+    "metrics.csv": {
+      "rows": 22,
+      "sha256": "257be7a6e2d38b03eb844fd045341d254c9d4a88a5f33d354829eebeb5d1016b"
+    },
+    "missing_inputs.csv": {
+      "rows": 5,
+      "sha256": "f2e0a3e685c1334696f2ebb4146cedf1751ec740150db2dce10a4640067b26d7"
+    },
+    "ties.csv": {
+      "rows": 27,
+      "sha256": "7b529fff01b93758ee7237653ccff957d340fa9ce09830580ebe9622b643a758"
+    }
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "status": "COMPLETED",
+  "utc": "2026-12-28T06:02:37.137118+00:00",
+  "dataset": "SWaT",
+  "key_hashes": {
+    "file_id": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "<U1",
+      "sha256": "5317a2c802925dd8b2e9e60b0bf35112efd79d9a4c5a0731eda792cca76ceee4"
+    },
+    "segment_id": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "<U1",
+      "sha256": "5317a2c802925dd8b2e9e60b0bf35112efd79d9a4c5a0731eda792cca76ceee4"
+    },
+    "local_index": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "int64",
+      "sha256": "9723c1ed5be99b8c0b034e845f403854c8bc2728142c297c812a6217e64f4301"
+    },
+    "global_index": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "int64",
+      "sha256": "17b29475d7b6fa066f295d6c16fbabcef1955a5d69dfc06d8bd56c7f6ce5b418"
+    },
+    "timestamp": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "int64",
+      "sha256": "b6a4934e6b37cca794f40c1f8600d9cb9db692321094815b6d5cf8a654320701"
+    },
+    "valid_endpoint": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "bool",
+      "sha256": "77425a765455023a4dfff93518cb74166994a4526ddb7f8fe891999f70778fbb"
+    },
+    "label": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "int8",
+      "sha256": "5c1847e6e6b5cb1a20c3d55dc06c24dbfea6d176a7f581b0db8a6fb1e20c4087"
+    },
+    "raw_label": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "int8",
+      "sha256": "5c1847e6e6b5cb1a20c3d55dc06c24dbfea6d176a7f581b0db8a6fb1e20c4087"
+    },
+    "valid_mask": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "bool",
+      "sha256": "77425a765455023a4dfff93518cb74166994a4526ddb7f8fe891999f70778fbb"
+    },
+    "dataset": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "<U4",
+      "sha256": "84058837a12a081368cf4309ece38a1b88fc60c3bf19b805db83bbb2caafa296"
+    },
+    "source_hash": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "<U64",
+      "sha256": "931e31f2b36cc31358de2d1aad8dd982ff7c74c6edcaa939068b6f49eec615cb"
+    }
+  },
+  "time": "naive dataset wall time, second resolution; no timezone conversion",
+  "segments": [
+    [
+      "0",
+      298837,
+      1451296800,
+      1451595636
+    ],
+    [
+      "1",
+      151082,
+      1451595718,
+      1451746799
+    ]
+  ],
+  "key_identity": "dataset/file_or_segment/local_index, indexed from 63, timestamp/global_index/valid/labels verified",
+  "official_target_order": [
+    "FIT101",
+    "LIT101",
+    "AIT202",
+    "FIT201",
+    "DPIT301",
+    "LIT301",
+    "AIT402",
+    "FIT401",
+    "AIT502",
+    "AIT504",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT504",
+    "FIT601"
+  ],
+  "candidate_names": [
+    "FIT101",
+    "LIT101",
+    "AIT201",
+    "AIT202",
+    "AIT203",
+    "FIT201",
+    "DPIT301",
+    "FIT301",
+    "LIT301",
+    "AIT401",
+    "AIT402",
+    "FIT401",
+    "LIT401",
+    "AIT501",
+    "AIT502",
+    "AIT503",
+    "AIT504",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT504",
+    "PIT501",
+    "PIT502",
+    "PIT503",
+    "FIT601"
+  ],
+  "primary_indices": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10,
+    11,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    24
+  ],
+  "raw_and_calibrated_max_by_target": {
+    "FIT101": [
+      0.0,
+      0.0
+    ],
+    "LIT101": [
+      0.0,
+      0.0
+    ],
+    "AIT202": [
+      0.0,
+      0.0
+    ],
+    "FIT201": [
+      0.0,
+      0.0
+    ],
+    "DPIT301": [
+      0.0,
+      0.0
+    ],
+    "LIT301": [
+      0.0,
+      0.0
+    ],
+    "AIT402": [
+      0.0,
+      0.0
+    ],
+    "FIT401": [
+      0.0,
+      0.0
+    ],
+    "AIT502": [
+      0.0,
+      0.0
+    ],
+    "AIT504": [
+      0.0,
+      0.0
+    ],
+    "FIT501": [
+      0.0,
+      0.0
+    ],
+    "FIT502": [
+      0.0,
+      0.0
+    ],
+    "FIT503": [
+      0.0,
+      0.0
+    ],
+    "FIT504": [
+      0.0,
+      0.0
+    ],
+    "FIT601": [
+      0.0,
+      0.0
+    ]
+  },
+  "arrays": {
+    "RAW_REC": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "float64",
+      "sha256": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5"
+    },
+    "RAW_S3": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "float64",
+      "sha256": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97"
+    },
+    "RAW_S2": {
+      "role": "",
+      "shape": [
+        449793
+      ],
+      "dtype": "float64",
+      "sha256": "285f89496a13e0d7d1da022ffc700aa8a66814cbf5a1913a7028c62ef417ae49"
+    }
+  },
+  "fit601": {
+    "validation": {
+      "path": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\swat\\validation_scores.npz",
+      "mapped": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        11,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        24
+      ],
+      "targets": [
+        "FIT101",
+        "LIT101",
+        "AIT202",
+        "FIT201",
+        "DPIT301",
+        "LIT301",
+        "AIT402",
+        "FIT401",
+        "AIT502",
+        "AIT504",
+        "FIT501",
+        "FIT502",
+        "FIT503",
+        "FIT504",
+        "FIT601"
+      ],
+      "has_FIT601": true,
+      "keys": {
+        "candidate_names": {
+          "dtype": "<U7",
+          "shape": [
+            25
+          ],
+          "fortran": false,
+          "zip_crc32": "0xf1922da2"
+        },
+        "raw_disagreement": {
+          "dtype": "float64",
+          "shape": [
+            98970,
+            25
+          ],
+          "fortran": false,
+          "zip_crc32": "0xf238a58f"
+        },
+        "calibrated_scores": {
+          "dtype": "float64",
+          "shape": [
+            98970,
+            25
+          ],
+          "fortran": false,
+          "zip_crc32": "0xf20462af"
+        }
+      },
+      "source_binding": "Normal v1 [396000,495000), offsets 30..98999, single segment"
+    },
+    "test": {
+      "path": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\swat\\test_scores.npz",
+      "mapped": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        11,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        24
+      ],
+      "targets": [
+        "FIT101",
+        "LIT101",
+        "AIT202",
+        "FIT201",
+        "DPIT301",
+        "LIT301",
+        "AIT402",
+        "FIT401",
+        "AIT502",
+        "AIT504",
+        "FIT501",
+        "FIT502",
+        "FIT503",
+        "FIT504",
+        "FIT601"
+      ],
+      "has_FIT601": true,
+      "keys": {
+        "candidate_names": {
+          "dtype": "<U7",
+          "shape": [
+            25
+          ],
+          "fortran": false,
+          "zip_crc32": "0xf1922da2"
+        },
+        "raw_disagreement": {
+          "dtype": "float64",
+          "shape": [
+            449793,
+            25
+          ],
+          "fortran": false,
+          "zip_crc32": "0xe32fa702"
+        },
+        "calibrated_scores": {
+          "dtype": "float64",
+          "shape": [
+            449793,
+            25
+          ],
+          "fortran": false,
+          "zip_crc32": "0xa46a4e88"
+        },
+        "selected_global_score": {
+          "dtype": "float64",
+          "shape": [
+            449793
+          ],
+          "fortran": false,
+          "zip_crc32": "0x19804da0"
+        },
+        "labels": {
+          "dtype": "int8",
+          "shape": [
+            449793
+          ],
+          "fortran": false,
+          "zip_crc32": "0x26ab2a2d"
+        },
+        "timeline": {
+          "dtype": "int64",
+          "shape": [
+            449793
+          ],
+          "fortran": false,
+          "zip_crc32": "0x37d3aa10"
+        }
+      },
+      "source_binding": "Test timestamp + label cross-checked against official"
+    },
+    "scope": "file and array presence only; no removal or re-aggregation without target",
+    "S3_ready": true,
+    "S2_normal_ready": false
+  },
+  "normal_snapshot_sha256": "df600b22d23c6e596707881431eb9aa56a7c33514954ff81176a266603436978",
+  "checks": [
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "REC_binding_seed1",
+      "source": "S1 or HAI STAB-P1",
+      "expected": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5",
+      "actual": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "ordered_binding",
+      "source": "E2-R1D rec",
+      "expected": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\"]",
+      "actual": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\"]",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "ordered_binding",
+      "source": "E2-R1D dual",
+      "expected": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\"]",
+      "actual": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\"]",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "ordered_binding",
+      "source": "E2-R1D tail",
+      "expected": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\"]",
+      "actual": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\"]",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "A2_derived_equal_E2_rec",
+      "source": "A2 source, not independent",
+      "expected": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5",
+      "actual": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "A2_derived_equal_E2_dual",
+      "source": "A2 source, not independent",
+      "expected": "47f12d94893276a315508f6ab76f74afb7c8b83bf0cc4adcaeac2a98f20e32af",
+      "actual": "47f12d94893276a315508f6ab76f74afb7c8b83bf0cc4adcaeac2a98f20e32af",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "A2_derived_equal_E2_tail",
+      "source": "A2 source, not independent",
+      "expected": "33497b80ecb3add9a2f5655e8ce9b4be9987dff784ab3b4a2790c22395beeef7",
+      "actual": "33497b80ecb3add9a2f5655e8ce9b4be9987dff784ab3b4a2790c22395beeef7",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "E2_REC_vs_primary",
+      "source": "E2-R1D diagnostic",
+      "expected": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5",
+      "actual": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "DIAGNOSTIC",
+      "mode": "DIAGNOSTIC",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "predictions_sha256",
+      "source": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\shared_predictions_swat.npz",
+      "expected": "e32efa1ece7508009af4093910a44a51584c87b348d67faac1c83b652f1a297b",
+      "actual": "e32efa1ece7508009af4093910a44a51584c87b348d67faac1c83b652f1a297b",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "formal_point_archive",
+      "source": "v6 replay",
+      "expected": null,
+      "actual": "NOT_AVAILABLE",
+      "tolerance": 0,
+      "difference": null,
+      "status": "NOT_AVAILABLE",
+      "mode": "NOT_AVAILABLE",
+      "reason": "No same-path formal runner pointwise archive; E2-R1D reconstruction is diagnostic only"
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "v6_replay_history",
+      "source": "replay_check.json",
+      "expected": "PASS",
+      "actual": "PASS",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "HISTORICAL_RECORD",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "ordered_binding",
+      "source": "v6 predictions",
+      "expected": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\", \"raw_label\", \"valid_mask\", \"dataset\", \"source_hash\"]",
+      "actual": "[\"file_id\", \"segment_id\", \"local_index\", \"global_index\", \"timestamp\", \"valid_endpoint\", \"label\", \"raw_label\", \"valid_mask\", \"dataset\", \"source_hash\"]",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "S3_formal_vs_replay2_bytes",
+      "source": "v6",
+      "expected": "{\"role\": \"\", \"shape\": [449793], \"dtype\": \"float64\", \"sha256\": \"2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97\"}",
+      "actual": "{\"role\": \"\", \"shape\": [449793], \"dtype\": \"float64\", \"sha256\": \"2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97\"}",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "common_source_raw",
+      "source": "v6 saved z,self,cross",
+      "expected": 0,
+      "actual": 0.0,
+      "tolerance": 1e-09,
+      "difference": 0.0,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "common_source_calibrated",
+      "source": "v6 saved z,self,cross",
+      "expected": 0,
+      "actual": 0.0,
+      "tolerance": 1e-09,
+      "difference": 0.0,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "S3_aggregate",
+      "source": "formal vs shared",
+      "expected": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "actual": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "tolerance": 1e-09,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "S3_saved_shared",
+      "source": "v6 NPZ",
+      "expected": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "actual": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "ABL1_Test_sha256",
+      "source": "stage_D_scores.test_global",
+      "expected": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "actual": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "parquet_all_keys",
+      "source": "S3",
+      "expected": 449793,
+      "actual": 449793,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "saved_score_S3",
+      "source": "v6 parquet",
+      "expected": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "actual": "2caf425a42551b174ec4efc9b94bc67f32c8d75a89a10a7756689a7c61130a97",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "saved_alarm_S3",
+      "source": "v6 parquet",
+      "expected": "29ebb21256404c7a28ce66939ee1175a4d25447b941c97d462dfa4a3f41bfd5f",
+      "actual": "29ebb21256404c7a28ce66939ee1175a4d25447b941c97d462dfa4a3f41bfd5f",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "parquet_all_keys",
+      "source": "S2",
+      "expected": 449793,
+      "actual": 449793,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "saved_score_S2",
+      "source": "v6 parquet",
+      "expected": "285f89496a13e0d7d1da022ffc700aa8a66814cbf5a1913a7028c62ef417ae49",
+      "actual": "285f89496a13e0d7d1da022ffc700aa8a66814cbf5a1913a7028c62ef417ae49",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "saved_alarm_S2",
+      "source": "v6 parquet",
+      "expected": "49324435dbde98e55bf4387f89bd81a848c6c2c1c148b13db1ada4ad0a18834e",
+      "actual": "49324435dbde98e55bf4387f89bd81a848c6c2c1c148b13db1ada4ad0a18834e",
+      "tolerance": 0,
+      "difference": "{\"max_abs\": 0.0, \"count\": 0, \"first\": null, \"largest\": null}",
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "parquet_all_keys",
+      "source": "per_target",
+      "expected": 449793,
+      "actual": 449793,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    },
+    {
+      "dataset": "SWaT",
+      "stage": "BINDING",
+      "check": "closed_event_boundaries",
+      "source": "canonical",
+      "expected": 36,
+      "actual": 36,
+      "tolerance": 0,
+      "difference": null,
+      "status": "PASS",
+      "mode": "DIRECT",
+      "reason": ""
+    }
+  ]
+}

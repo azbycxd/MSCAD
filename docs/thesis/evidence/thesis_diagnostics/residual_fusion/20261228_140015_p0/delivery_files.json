@@ -1,0 +1,649 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T06:16:50.920291+00:00",
+  "algorithm": "SHA256 on exact file bytes",
+  "scope": "retrospective diagnostics only",
+  "root_file": {
+    "D:\\workspace\\python\\mscad-thesis\\MSCAD_P0_Residual_Fusion_Codex.md": "d8ff126abb8d092f66e806f1947777d0011a6b43cc3c36aa1e9298510799762a"
+  },
+  "current_dir": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0",
+  "files": {
+    "archive_differences.csv": {
+      "bytes": 3671,
+      "sha256": "6d498bac3b981514f3c357bc0e3fd3f8c8a3abffddd8691b9545171f984a5048"
+    },
+    "checks.csv": {
+      "bytes": 79909,
+      "sha256": "0496db7b9699bf07fee4e7ee7c2ab2d9a2450d0c7ab7d1b411dca1f9d5df5a70"
+    },
+    "decision.json": {
+      "bytes": 20893,
+      "sha256": "4a05493ab162bb219273226c25fd1736ff4bfcf7d55b8e092cb1ce5e885d1ba2"
+    },
+    "decomposition.csv": {
+      "bytes": 4636,
+      "sha256": "65f7ad5805264819ffa5d0bf018dfecdd34b409c7792082376e8358e2015aa9b"
+    },
+    "event_coverage.csv": {
+      "bytes": 14858,
+      "sha256": "eb387c9c85cd37b60e241feaeaadf2059068fa5c0db71fc72e86d4c7912be519"
+    },
+    "event_endpoint_counts.csv": {
+      "bytes": 14997,
+      "sha256": "35b880ef04eb692f8918e0acba48682122d03898173ccc998664549c0df8b808"
+    },
+    "event_pairs.csv": {
+      "bytes": 56342,
+      "sha256": "bccdbf36de73d44d9dcd34f113ccf123940c6f1a322ba11a20a1e68176f93eec"
+    },
+    "event_pairs_verified.csv": {
+      "bytes": 55579,
+      "sha256": "911ec4e9f4e1d4ebe57a8c0b3ed1a5393df4dd14c7a519b4873955856241af64"
+    },
+    "event_summary.csv": {
+      "bytes": 672,
+      "sha256": "194e4ff4beb4c7f00007656897fe9de0553270861030227ecef9f728c33dbde6"
+    },
+    "event_working_points.csv": {
+      "bytes": 82217,
+      "sha256": "6995462ebd9325dd39d4a811221b4e2e41fb9bdb09f58c8c6341dfdf91d8d80a"
+    },
+    "fusion_comparison.csv": {
+      "bytes": 2709,
+      "sha256": "3d2c9cb98a0d3ee24de40a80b60792e7ea034e371966b7b07a10fb7db4d83468"
+    },
+    "fusion_event_pairs.csv": {
+      "bytes": 193,
+      "sha256": "74163fb9ecd5a1fc894dfd33e2c0025adbe41824fd1ebb61eb8f5dda163e09f5"
+    },
+    "git_before.json": {
+      "bytes": 15104,
+      "sha256": "cd45029391f139d9e3202451422b911f6f669edf7644b281d03a13784c5cdab2"
+    },
+    "input_manifest.json": {
+      "bytes": 233582,
+      "sha256": "95cbfc506e4a00c64fda8895003992688404ed20ee80563cb9968ad9e704dacb"
+    },
+    "integrity.json": {
+      "bytes": 43957,
+      "sha256": "22921ba028a70948f687e13a1abeb5e224e0443af53740bd300eb82fafb97ccd"
+    },
+    "metrics.csv": {
+      "bytes": 8272,
+      "sha256": "257be7a6e2d38b03eb844fd045341d254c9d4a88a5f33d354829eebeb5d1016b"
+    },
+    "missing_inputs.csv": {
+      "bytes": 5348,
+      "sha256": "f2e0a3e685c1334696f2ebb4146cedf1751ec740150db2dce10a4640067b26d7"
+    },
+    "REPORT.md": {
+      "bytes": 24648,
+      "sha256": "c16c239e0c4e883dc0b11a998a2e372f9071eecbf566ab26653c580c8d0eb155"
+    },
+    "run.log": {
+      "bytes": 8610,
+      "sha256": "3c60064f0a0e795997c06f48fdaf74bf23a576d56ba4ca14ac7593b3c63e2d92"
+    },
+    "snapshots\\01_sources.json": {
+      "bytes": 105428,
+      "sha256": "9831ae5c93dbe9aa7e8273b8b4aba289c13dfaedcc46b1f85be09f12dacc640d"
+    },
+    "snapshots\\02_event_check.json": {
+      "bytes": 34748,
+      "sha256": "c769739b7d5b769c494bf4e31e6b58717085491502e8f55a7508b722e11d5dfd"
+    },
+    "snapshots\\02_events_hai.json": {
+      "bytes": 10868,
+      "sha256": "442cb57ac6f64ce5fccdb55b0c2487788e3b3b616239309779102eb6b1870456"
+    },
+    "snapshots\\02_events_swat.json": {
+      "bytes": 21968,
+      "sha256": "88ac15030502d985fd03a1ffe4a7a41060edfb2f1adcf4cc059f54fad98b1afb"
+    },
+    "snapshots\\03_normal_hai.json": {
+      "bytes": 39730,
+      "sha256": "2b65e73971857468f12768164bc28aa29e49133b21ac267a8474b9c990b181df"
+    },
+    "snapshots\\03_normal_swat.json": {
+      "bytes": 27803,
+      "sha256": "df600b22d23c6e596707881431eb9aa56a7c33514954ff81176a266603436978"
+    },
+    "snapshots\\03_search.json": {
+      "bytes": 12887,
+      "sha256": "4313cc19df8c2cb2e4ff05a09d09ce7b3aab83d8dbfe0db7068714ebc2a04966"
+    },
+    "snapshots\\04_binding_hai.json": {
+      "bytes": 20815,
+      "sha256": "ef35a92fbfacf7e605eec490b1f1e1df833ff4b43b2a943a8dd4e67e1c7e77bd"
+    },
+    "snapshots\\04_binding_swat.json": {
+      "bytes": 20553,
+      "sha256": "ba21e7863063183bc418b3e595b245000a2260808aab91695e8f66689a960038"
+    },
+    "snapshots\\05_reproduction_hai.json": {
+      "bytes": 50945,
+      "sha256": "47555da65b07236b61b8800eff8ca1991f6077a15c2db4c3c8b935b848b177d4"
+    },
+    "snapshots\\05_reproduction_swat.json": {
+      "bytes": 40381,
+      "sha256": "8b6e7fecb29d9ae77b5b6ec19a48166e5f39347f27b0dca63aff74683096202b"
+    },
+    "snapshots\\06_P02_hai.json": {
+      "bytes": 252256,
+      "sha256": "38457a1a32191100cf26a1620b2ea4e7feb8f41aa81399e8e80032522968998f"
+    },
+    "snapshots\\06_P02_swat.json": {
+      "bytes": 88900,
+      "sha256": "3b478584d7dc492494bec7fd0e5737c9b95c064c9e8229f22b3cff51b725f056"
+    },
+    "snapshots\\07_P01_hai.json": {
+      "bytes": 148008,
+      "sha256": "6fd04ae8a11f2faa64575a59aae415e5641429df006f24fdd6dd6863d1a217c5"
+    },
+    "snapshots\\07_P01_swat.json": {
+      "bytes": 77265,
+      "sha256": "9bd128d48767c698cd6c470563c8268f5ef4091251cd3fea7f558e796a664a15"
+    },
+    "snapshots\\08_tables.json": {
+      "bytes": 2079,
+      "sha256": "ee0de6423819b97ad03b5b2ab57683847cc0d2844beb9eff3acdc053b526040c"
+    },
+    "snapshots\\source_hashes_3b.json": {
+      "bytes": 1076,
+      "sha256": "787d8462dd550254d4af930d5da2bfd22d258abeb5ddca6a480f58a4c53087b5"
+    },
+    "snapshots\\tests_after.json": {
+      "bytes": 563,
+      "sha256": "52fdf1968f125f49e18147c08400c43636ac487f8f4774aaa8ba7ea0419b70c5"
+    },
+    "snapshots\\tests_before.json": {
+      "bytes": 564,
+      "sha256": "dab22dfdf4c4bd23931a7b16764407387302eb00621b69ff93d1b8cf308d28c6"
+    },
+    "src\\binding.py": {
+      "bytes": 12307,
+      "sha256": "75578ef749396a4dacd44377355af53d6898d735323ed3eaf381a02eb9ce531a"
+    },
+    "src\\collect.py": {
+      "bytes": 5527,
+      "sha256": "50e2ad9bc3d8330e7ecb79d850ecc38e2cf2b94391b79d18145442b086e45d80"
+    },
+    "src\\common.py": {
+      "bytes": 3662,
+      "sha256": "ae2bbbe5e95a4e38c819482b36755a3a3c58f2dc7d703bf78afbed99ba117473"
+    },
+    "src\\comparator.py": {
+      "bytes": 4925,
+      "sha256": "12389cd0f05a4cccbbf4a0d4d4265ba5713539430b5b2e5ba18cc58fd33c1908"
+    },
+    "src\\core.py": {
+      "bytes": 5164,
+      "sha256": "62f1b83aa07da38a4141e4cb87ea272cad836329c8f5ea491fb49f44cbb7d8bf"
+    },
+    "src\\diagnose.py": {
+      "bytes": 5110,
+      "sha256": "7269376ddcf1f9499a1f98201acc1a24066ad291ddfad4b8e2065807b8cb7bf3"
+    },
+    "src\\events.py": {
+      "bytes": 5436,
+      "sha256": "dd68fe5c463a5d2c94877a517ab33d9fa69a08aed0e741c45a71009d74d27c84"
+    },
+    "src\\freeze.py": {
+      "bytes": 2513,
+      "sha256": "a9517c00d2558bc6ac9ba4386c7989784323749a3823f7f07c735b597292446f"
+    },
+    "src\\gates.py": {
+      "bytes": 2583,
+      "sha256": "0c2977e4c6c2d203872488ad38a5f91d220ba2934fb8231378433f002ef254ac"
+    },
+    "src\\inventory.py": {
+      "bytes": 5690,
+      "sha256": "fd7ca641bbae820b10b75db61707475bb89153158a204bf080a918c1b52c190e"
+    },
+    "src\\normal.py": {
+      "bytes": 9971,
+      "sha256": "cac482e618e7b62754a6bbe696168701dbafd7c6844ee6956af7b7271509d93c"
+    },
+    "src\\prepare_fresh.py": {
+      "bytes": 878,
+      "sha256": "3d9d1f2ce335f46d83e3967183d11097e4072a5e395d753033fd11efe87facbd"
+    },
+    "src\\protect.py": {
+      "bytes": 3427,
+      "sha256": "16f450878cb5f0ff2d3d2f18c670adb53b8fb486cbdbee002b674bb79e160a6c"
+    },
+    "src\\record.py": {
+      "bytes": 8091,
+      "sha256": "937b2011962aeaf099a8509d80c0e228b3adeb94362412781f4a818c2af215d1"
+    },
+    "src\\report.py": {
+      "bytes": 22314,
+      "sha256": "be93407876c57d59006cb4e74d7d63c984c94217520f00caaec931623c1e91af"
+    },
+    "src\\reproduce.py": {
+      "bytes": 7170,
+      "sha256": "8f470e4f44e43dc0fd98826ebccf719aa51028151783ff468981bb4af399824c"
+    },
+    "src\\seal.py": {
+      "bytes": 2910,
+      "sha256": "9d1824919e552c29d436aebba60bc84bea00788f6834b0e586f383a48f4e6ce4"
+    },
+    "src\\start.py": {
+      "bytes": 484,
+      "sha256": "0abf062e21643c3a63fb71177a55ca4348e7ecef57fa8b337665cd83280a68f6"
+    },
+    "src\\test_run.py": {
+      "bytes": 607,
+      "sha256": "86693ae947ab2c407c7b5d610034b3d8fc1e007eea89c49417de7c92468f1011"
+    },
+    "src\\ties_diag.py": {
+      "bytes": 8049,
+      "sha256": "270918bfd56db3c37dec388d4a56815d62957bb71f57ec9638fdcb5205570017"
+    },
+    "tests\\test_protocol.py": {
+      "bytes": 2965,
+      "sha256": "ea424f63c833c51fb302e4305e5099ef542d2d98ce7dd340606bcd6078eb10af"
+    },
+    "tests\\test_readback.py": {
+      "bytes": 5017,
+      "sha256": "2ea86e5413fba9beea87a3f64fff377dae48dec2833834ede0449fce7ba4fa65"
+    },
+    "tests\\test_ties_diag.py": {
+      "bytes": 2936,
+      "sha256": "e5eb0140eb89486c826034aa9c856e6047158b6e81e951568fa5b2d793b3c1fc"
+    },
+    "ties.csv": {
+      "bytes": 14507,
+      "sha256": "7b529fff01b93758ee7237653ccff957d340fa9ce09830580ebe9622b643a758"
+    }
+  },
+  "own_listing": "delivery_files.json (no self digest)",
+  "prior_dir": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_135052_p0",
+  "prior_files": {
+    "event_pairs.csv": {
+      "sha256": "bccdbf36de73d44d9dcd34f113ccf123940c6f1a322ba11a20a1e68176f93eec",
+      "bytes": 56342
+    },
+    "git_before.json": {
+      "sha256": "72c658215574aa85af46c10ceb363455362c57fb53f02ea53a3fb744eed4a1ca",
+      "bytes": 15059
+    },
+    "run.log": {
+      "sha256": "42edd08615487a39c58ecf9faff8467eff2875c74bc83b53d24c5116b69bd761",
+      "bytes": 3359
+    },
+    "snapshots\\01_sources.json": {
+      "sha256": "64fb5df9506f093aee455eff6e807c2c2378ccb738c7428b3e0359ad3256c58e",
+      "bytes": 105381
+    },
+    "snapshots\\02_event_check.json": {
+      "sha256": "30abc00f920ad3e28ebbe5461e68b229216e0c744c9ebb63a1dea146d6ea8327",
+      "bytes": 34748
+    },
+    "snapshots\\02_events_hai.json": {
+      "sha256": "68e3e8ddfc5950251c8530a8e87856705572ecca526c3eb95b516db5110dcfcd",
+      "bytes": 10868
+    },
+    "snapshots\\02_events_swat.json": {
+      "sha256": "dbfa656b1ef19ce465b28f1e3adf67be13842c94d2d89373d3e082100cd602b1",
+      "bytes": 21968
+    },
+    "snapshots\\03_normal_hai.json": {
+      "sha256": "a153a3528570599b95dd94e1b3e4ce9224a346b9708178f59dc71df390230e18",
+      "bytes": 9575
+    },
+    "snapshots\\03_normal_swat.json": {
+      "sha256": "8762374fa5661ad0b898bf76f3e923cf216caac356fe18c5bc97d4c1a2977a0a",
+      "bytes": 6046
+    },
+    "snapshots\\03_search.json": {
+      "sha256": "9d99f15b1f2a4f1b133e49eccf270a13ab6b42e12604e517944223988a0a9d97",
+      "bytes": 12887
+    },
+    "snapshots\\source_hashes_3b.json": {
+      "sha256": "787d8462dd550254d4af930d5da2bfd22d258abeb5ddca6a480f58a4c53087b5",
+      "bytes": 1076
+    },
+    "snapshots\\tests_before.json": {
+      "sha256": "18a960a89cf21bee9360f6f78bd2bd5ad9b139a756241999ab318464f4be6255",
+      "bytes": 564
+    },
+    "src\\common.py": {
+      "sha256": "ae2bbbe5e95a4e38c819482b36755a3a3c58f2dc7d703bf78afbed99ba117473",
+      "bytes": 3662
+    },
+    "src\\core.py": {
+      "sha256": "62f1b83aa07da38a4141e4cb87ea272cad836329c8f5ea491fb49f44cbb7d8bf",
+      "bytes": 5164
+    },
+    "src\\events.py": {
+      "sha256": "dd68fe5c463a5d2c94877a517ab33d9fa69a08aed0e741c45a71009d74d27c84",
+      "bytes": 5436
+    },
+    "src\\freeze.py": {
+      "sha256": "a9517c00d2558bc6ac9ba4386c7989784323749a3823f7f07c735b597292446f",
+      "bytes": 2513
+    },
+    "src\\inventory.py": {
+      "sha256": "fd7ca641bbae820b10b75db61707475bb89153158a204bf080a918c1b52c190e",
+      "bytes": 5690
+    },
+    "src\\normal.py": {
+      "sha256": "515c6cecce24a4df90db533ae367ab82433263e06551a7dcb93770f9d780eec2",
+      "bytes": 9017
+    },
+    "src\\test_run.py": {
+      "sha256": "86693ae947ab2c407c7b5d610034b3d8fc1e007eea89c49417de7c92468f1011",
+      "bytes": 607
+    },
+    "src\\ties_diag.py": {
+      "sha256": "270918bfd56db3c37dec388d4a56815d62957bb71f57ec9638fdcb5205570017",
+      "bytes": 8049
+    },
+    "tests\\test_protocol.py": {
+      "sha256": "ea424f63c833c51fb302e4305e5099ef542d2d98ce7dd340606bcd6078eb10af",
+      "bytes": 2965
+    },
+    "tests\\test_ties_diag.py": {
+      "sha256": "e5eb0140eb89486c826034aa9c856e6047158b6e81e951568fa5b2d793b3c1fc",
+      "bytes": 2936
+    }
+  },
+  "git": {
+    "ok": true,
+    "after": {
+      "utc": "2026-12-28T06:16:50.596181+00:00",
+      "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+      "branch": "thesis-clean",
+      "status": [
+        "?? MSCAD_P0_Residual_Fusion_Codex.md",
+        "?? docs/thesis/ablation_a1_innovation2_results.md",
+        "?? docs/thesis/ablation_a2_innovation3_results.md",
+        "?? docs/thesis/ablation_a3_innovation1_final_findings.md",
+        "?? docs/thesis/ablation_a3a_innovation1_swat_results.md",
+        "?? docs/thesis/ablation_a3b_innovation1_hai_results.md",
+        "?? docs/thesis/ablation_final_thesis_wording.md",
+        "?? docs/thesis/ablation_git_boundary_plan.md",
+        "?? docs/thesis/ablation_gitignore_recommendations.txt",
+        "?? docs/thesis/ablation_p0_design.md",
+        "?? docs/thesis/ablation_tables_latex.tex",
+        "?? docs/thesis/baseline_b1_lstm_ae.md",
+        "?? docs/thesis/baseline_b2_usad.md",
+        "?? docs/thesis/baseline_b2_usad_normalization_policy.md",
+        "?? docs/thesis/baseline_b3_gdn.md",
+        "?? docs/thesis/baseline_b4_latentflow_2026.md",
+        "?? docs/thesis/baseline_b4_latentflow_2026_protocol.md",
+        "?? docs/thesis/baseline_b4_park_shim_2026_protocol.md",
+        "?? docs/thesis/baseline_b5_madtcn_2026_protocol.md",
+        "?? docs/thesis/baseline_b6_ccmtad_2026_protocol.md",
+        "?? docs/thesis/baseline_protocol.md",
+        "?? docs/thesis/chapter4_algorithm_source_audit.csv",
+        "?? docs/thesis/chapter4_draft_audit.md",
+        "?? docs/thesis/chapter4_final_correctness_review.md",
+        "?? docs/thesis/chapter4_formula_registry.csv",
+        "?? docs/thesis/chapter4_formula_source_audit.csv",
+        "?? docs/thesis/chapter5_algorithm_source_audit.csv",
+        "?? docs/thesis/chapter5_draft_audit.md",
+        "?? docs/thesis/chapter5_final_correctness_review.md",
+        "?? docs/thesis/chapter5_formula_registry.csv",
+        "?? docs/thesis/chapter5_formula_source_audit.csv",
+        "?? docs/thesis/chapter6_3_result_trace.csv",
+        "?? docs/thesis/chapter6_4_efficiency_trace.csv",
+        "?? docs/thesis/chapter6_5_result_trace.csv",
+        "?? docs/thesis/chapter6_6_result_trace.csv",
+        "?? docs/thesis/chapter6_7_result_trace.csv",
+        "?? docs/thesis/chapter6_part1_audit.md",
+        "?? docs/thesis/chapter6_part2_audit.md",
+        "?? docs/thesis/chapter6_part3_audit.md",
+        "?? docs/thesis/chapter6_part4_audit.md",
+        "?? docs/thesis/chapter6_part5_audit.md",
+        "?? docs/thesis/chapter6_part6_audit.md",
+        "?? docs/thesis/chapter6_protocol_registry.csv",
+        "?? docs/thesis/chapters/chapter4_dual_view.md",
+        "?? docs/thesis/chapters/chapter5_tail_calibration.md",
+        "?? docs/thesis/chapters/chapter6_experiments_part1.md",
+        "?? docs/thesis/chapters/chapter6_experiments_part2.md",
+        "?? docs/thesis/chapters/chapter6_experiments_part3.md",
+        "?? docs/thesis/chapters/chapter6_experiments_part4.md",
+        "?? docs/thesis/chapters/chapter6_experiments_part5.md",
+        "?? docs/thesis/chapters/chapter6_experiments_part6.md",
+        "?? docs/thesis/comut_d1_relation_diagnostic.md",
+        "?? docs/thesis/comut_d1a_alignment_audit.md",
+        "?? docs/thesis/comut_d1r_historical_relation_diagnostic.md",
+        "?? docs/thesis/comut_d2_pointwise_consistency.md",
+        "?? docs/thesis/comut_n0r_compatibility_reproduction.md",
+        "?? docs/thesis/comut_n1_historical_reproduction.md",
+        "?? docs/thesis/comut_p0_protocol.md",
+        "?? docs/thesis/comut_s0_sanity.md",
+        "?? docs/thesis/defense/defense_key_numbers.md",
+        "?? docs/thesis/defense/defense_risk_questions.md",
+        "?? docs/thesis/defense/defense_script_15min.md",
+        "?? docs/thesis/defense/defense_script_8min.md",
+        "?? docs/thesis/efficiency_e1_final_method.md",
+        "?? docs/thesis/evaluation_e2_literature_compatible.md",
+        "?? docs/thesis/evaluation_e2_r1_raw_score_persistence.md",
+        "?? docs/thesis/evaluation_e2_r1d_artifact_recovery.md",
+        "?? docs/thesis/evaluation_e2_r2_complete_literature_compatible.md",
+        "?? docs/thesis/evaluation_e3_2026_literature_comparison.md",
+        "?? docs/thesis/experimental_phase_freeze.md",
+        "?? docs/thesis/figures_src/dual_view_method_flow.mmd",
+        "?? docs/thesis/figures_src/tail_calibration_method_flow.mmd",
+        "?? docs/thesis/final_claim_audit.md",
+        "?? docs/thesis/final_comparison_tables.md",
+        "?? docs/thesis/final_contribution_structure.md",
+        "?? docs/thesis/final_contribution_wording.md",
+        "?? docs/thesis/final_experiment_findings.md",
+        "?? docs/thesis/final_thesis_outline.md",
+        "?? docs/thesis/git_artifact_policy.md",
+        "?? docs/thesis/git_commit_boundary_plan.md",
+        "?? docs/thesis/hai21_a0_dataset_attack_audit.md",
+        "?? docs/thesis/hai21_attack_scenario_catalog.md",
+        "?? docs/thesis/hai21_b1_rec_dual_fusion_real_attack.md",
+        "?? docs/thesis/hai21_final_unified_dual_view.md",
+        "?? docs/thesis/innovation2a2_stage_joint_lagged_dependency.md",
+        "?? docs/thesis/innovation2a_stage_local_lagged_dependency.md",
+        "?? docs/thesis/innovation2b2_a0_score_decomposition.md",
+        "?? docs/thesis/innovation2b2_relation_breaking_controlled.md",
+        "?? docs/thesis/innovation2b_controlled_collaboration.md",
+        "?? docs/thesis/innovation2b_effective_corruption_audit.md",
+        "?? docs/thesis/innovation2b_effective_corruption_audit_refit.md",
+        "?? docs/thesis/innovation2c0a_dynamic_dependency_signature.md",
+        "?? docs/thesis/innovation2c0b_comut_dynamic_dependency_structure.md",
+        "?? docs/thesis/innovation2d0_dual_view_comut.md",
+        "?? docs/thesis/innovation2d1_swat_controlled_dual_view.md",
+        "?? docs/thesis/innovation2d2_real_swat_dual_view.md",
+        "?? docs/thesis/innovation3a_normal_tail_evidence_calibration.md",
+        "?? docs/thesis/innovation3b_tail_calibrated_fusion_final.md",
+        "?? docs/thesis/method_figure_audit.md",
+        "?? docs/thesis/midterm_sprint_s4_oracle_diagnostic.md",
+        "?? docs/thesis/paper_figure_integration_plan.md",
+        "?? docs/thesis/paper_table_integration_plan.md",
+        "?? docs/thesis/paper_table_layout_draft.md",
+        "?? docs/thesis/pre_ablation_worktree_review.md",
+        "?? docs/thesis/rec_architecture_trace.md",
+        "?? docs/thesis/s6_swat_attack_phenomenon_audit.md",
+        "?? docs/thesis/stability_final_thesis_wording.md",
+        "?? docs/thesis/stability_multiseed_results.md",
+        "?? docs/thesis/swat_final_unified_rec_dual_fusion.md",
+        "?? docs/thesis/swat_pcc1_stage_local_consistency.md",
+        "?? docs/thesis/thesis_claim_risk_review.md",
+        "?? docs/thesis/v3b_controlled_validation.md",
+        "?? docs/thesis/v3i_innovation_collaboration.md",
+        "?? docs/thesis/v3r_selective_cross_only.md",
+        "?? docs/thesis/wadi_a05_missingness_binding_freeze.md",
+        "?? docs/thesis/wadi_a0_dataset_attack_audit.md",
+        "?? docs/thesis/wadi_attack_taxonomy.md",
+        "?? docs/thesis/wadi_b0_unified_dual_view_reliability.md",
+        "?? docs/thesis/wadi_b1_final_external_validation.md",
+        "?? docs/thesis/wadi_b1_rec_dual_fusion_external.md",
+        "?? external/baselines/CCM-TAD/",
+        "?? external/baselines/LatentFlow/",
+        "?? external/baselines/MAD-TCN/",
+        "?? external/baselines/plugin-mtsad/",
+        "?? scripts/thesis/00_audit/audit_comut_d1a_alignment.py",
+        "?? scripts/thesis/00_audit/audit_comut_n0r.py",
+        "?? scripts/thesis/00_audit/audit_comut_n1_historical.py",
+        "?? scripts/thesis/00_audit/audit_comut_p0_protocol.py",
+        "?? scripts/thesis/00_audit/audit_hai21_a0.py",
+        "?? scripts/thesis/00_audit/audit_swat2015_attack_phenomena.py",
+        "?? scripts/thesis/00_audit/audit_wadi_a0.py",
+        "?? scripts/thesis/00_audit/build_claim_evidence_matrix.mjs",
+        "?? scripts/thesis/00_audit/evaluate_e2_r2_complete.py",
+        "?? scripts/thesis/00_audit/evaluate_literature_compatible.py",
+        "?? scripts/thesis/00_audit/freeze_wadi_a05_protocol.py",
+        "?? scripts/thesis/00_audit/persist_e2_r1_raw_scores.py",
+        "?? scripts/thesis/00_audit/plot_swat2015_s6_representatives.py",
+        "?? scripts/thesis/00_audit/prepare_comut_n0r_compat.py",
+        "?? scripts/thesis/00_audit/recover_e2_r1d_artifacts.py",
+        "?? scripts/thesis/00_audit/run_comut_d1_relation_diagnostic.py",
+        "?? scripts/thesis/00_audit/run_comut_d1r_historical.py",
+        "?? scripts/thesis/00_audit/run_comut_d2_pcc.py",
+        "?? scripts/thesis/00_audit/run_comut_s0r_official_kmeans.py",
+        "?? scripts/thesis/00_audit/score_swat2015_s6_a0_validation.py",
+        "?? scripts/thesis/01_baseline/diagnose_swat2015_a0_oracle_f1.py",
+        "?? scripts/thesis/01_baseline/finalize_gdn_tables.mjs",
+        "?? scripts/thesis/01_baseline/resume_lstm_ae_hai.py",
+        "?? scripts/thesis/01_baseline/resume_lstm_ae_hai_exact.py",
+        "?? scripts/thesis/01_baseline/run_gdn_unified.py",
+        "?? scripts/thesis/01_baseline/run_latentflow_unified.py",
+        "?? scripts/thesis/01_baseline/run_lstm_ae_unified.py",
+        "?? scripts/thesis/01_baseline/run_usad_unified.py",
+        "?? scripts/thesis/02_collaboration/audit_innovation2b2_a0_decomposition.py",
+        "?? scripts/thesis/02_collaboration/audit_innovation2b_effective_corruption_refit.py",
+        "?? scripts/thesis/02_collaboration/audit_innovation2c0a_dynamic_signature.py",
+        "?? scripts/thesis/02_collaboration/audit_innovation3a_tail_calibration.py",
+        "?? scripts/thesis/02_collaboration/audit_wadi_b0_unified_reliability.py",
+        "?? scripts/thesis/02_collaboration/run_hai21_b1_real.py",
+        "?? scripts/thesis/02_collaboration/run_hai21_final_unified.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2a2_joint_lagged.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2a_lagged_dependency.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2b2_relation_breaking.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2b_controlled.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2c0b_comut_structure.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2d0_dual_view_comut.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2d1_swat_controlled.py",
+        "?? scripts/thesis/02_collaboration/run_innovation2d2_real_swat.py",
+        "?? scripts/thesis/02_collaboration/run_innovation3b_tail_fusion_final.py",
+        "?? scripts/thesis/02_collaboration/run_swat2015_final_unified.py",
+        "?? scripts/thesis/02_collaboration/run_swat2015_pcc1.py",
+        "?? scripts/thesis/02_collaboration/run_swat2015_v3b_controlled.py",
+        "?? scripts/thesis/02_collaboration/run_swat2015_v3i1_innovation.py",
+        "?? scripts/thesis/02_collaboration/run_swat2015_v3r_cross_only.py",
+        "?? scripts/thesis/02_collaboration/run_wadi_b1_external.py",
+        "?? scripts/thesis/02_collaboration/run_wadi_b1_final_external.py",
+        "?? scripts/thesis/03_ablation/build_ablation_final_csvs.mjs",
+        "?? scripts/thesis/03_ablation/build_ablation_final_package.py",
+        "?? scripts/thesis/03_ablation/build_innovation1_a3b_csvs.mjs",
+        "?? scripts/thesis/03_ablation/run_innovation1_a3a_swat.py",
+        "?? scripts/thesis/03_ablation/run_innovation1_a3b_hai.py",
+        "?? scripts/thesis/03_ablation/run_innovation2_a1.py",
+        "?? scripts/thesis/03_ablation/run_innovation3_a2.py",
+        "?? scripts/thesis/04_multiseed/run_stability_p1.py",
+        "?? scripts/thesis/05_efficiency/build_efficiency_tables.mjs",
+        "?? scripts/thesis/05_efficiency/run_efficiency_e1.py",
+        "?? scripts/thesis/06_validity/annotate_v5_stop.py",
+        "?? scripts/thesis/06_validity/audit_stats.py",
+        "?? scripts/thesis/06_validity/comut_helper.py",
+        "?? scripts/thesis/06_validity/controlled_helper.py",
+        "?? scripts/thesis/06_validity/controlled_v6.py",
+        "?? scripts/thesis/06_validity/evaluation_v5.py",
+        "?? scripts/thesis/06_validity/finalize_stopped_audit.py",
+        "?? scripts/thesis/06_validity/format_v5_report.py",
+        "?? scripts/thesis/06_validity/format_v6_report.py",
+        "?? scripts/thesis/06_validity/normal_v6_gate.py",
+        "?? scripts/thesis/06_validity/provenance_report.json",
+        "?? scripts/thesis/06_validity/provenance_v6.py",
+        "?? scripts/thesis/06_validity/real_evaluation.py",
+        "?? scripts/thesis/06_validity/real_helper.py",
+        "?? scripts/thesis/06_validity/real_v5.py",
+        "?? scripts/thesis/06_validity/real_v6.py",
+        "?? scripts/thesis/06_validity/run_validity_p1.py",
+        "?? scripts/thesis/06_validity/run_validity_p1_v5.py",
+        "?? scripts/thesis/06_validity/run_validity_p1_v6.py",
+        "?? scripts/thesis/06_validity/stats_v5.py",
+        "?? scripts/thesis/06_validity/validate_v5_artifacts.py",
+        "?? scripts/thesis/06_validity/validate_v6_artifacts.py",
+        "?? scripts/thesis/06_validity/verify_v5_inputs.py",
+        "?? tests/test_ablation_a1_innovation2.py",
+        "?? tests/test_ablation_a2_innovation3.py",
+        "?? tests/test_ablation_a3a_innovation1_swat.py",
+        "?? tests/test_ablation_a3b_innovation1_hai.py",
+        "?? tests/test_ablation_final_package.py",
+        "?? tests/test_baseline_protocol.py",
+        "?? tests/test_ccmtad_b6_protocol_audit.py",
+        "?? tests/test_comut_n0r.py",
+        "?? tests/test_efficiency_e1.py",
+        "?? tests/test_evaluation_e2_literature_compatible.py",
+        "?? tests/test_evaluation_e2_r1_raw_scores.py",
+        "?? tests/test_evaluation_e2_r1d_artifact_recovery.py",
+        "?? tests/test_evaluation_e2_r2_complete.py",
+        "?? tests/test_gdn_unified.py",
+        "?? tests/test_hai21_a0_audit.py",
+        "?? tests/test_hai21_b1_real.py",
+        "?? tests/test_hai21_final_unified.py",
+        "?? tests/test_innovation2a2_joint_lagged.py",
+        "?? tests/test_innovation2a_lagged_dependency.py",
+        "?? tests/test_innovation2b2_relation_breaking.py",
+        "?? tests/test_innovation2b_controlled.py",
+        "?? tests/test_innovation2c0a_dynamic_signature.py",
+        "?? tests/test_innovation2c0b_comut_structure.py",
+        "?? tests/test_innovation2d0_dual_view_comut.py",
+        "?? tests/test_innovation2d1_swat_controlled.py",
+        "?? tests/test_innovation2d2_real_swat.py",
+        "?? tests/test_innovation3a_tail_calibration.py",
+        "?? tests/test_innovation3b_tail_fusion_final.py",
+        "?? tests/test_lstm_ae_unified.py",
+        "?? tests/test_madtcn_b5_protocol_audit.py",
+        "?? tests/test_stability_p1.py",
+        "?? tests/test_swat2015_final_unified.py",
+        "?? tests/test_swat2015_midterm_s4_oracle.py",
+        "?? tests/test_swat2015_pcc1.py",
+        "?? tests/test_swat2015_s6_phenomenon_audit.py",
+        "?? tests/test_swat2015_v3b_controlled.py",
+        "?? tests/test_swat2015_v3i1_innovation.py",
+        "?? tests/test_swat2015_v3r_cross_only.py",
+        "?? tests/test_usad_normalization_policy.py",
+        "?? tests/test_usad_unified.py",
+        "?? tests/test_validity_p1_stop_guard.py",
+        "?? tests/test_wadi_a05_protocol.py",
+        "?? tests/test_wadi_a0_audit.py",
+        "?? tests/test_wadi_b0_unified_reliability.py",
+        "?? tests/test_wadi_b1_external.py",
+        "?? tests/test_wadi_b1_final_external.py",
+        "?? tests/test_wadi_b1_target_gate.py"
+      ],
+      "remote": [
+        "origin\tgit@gitcode.com:m0_53834312/final.git (fetch)",
+        "origin\tgit@gitcode.com:m0_53834312/final.git (push)"
+      ],
+      "work": [],
+      "index": []
+    },
+    "changes_since_first": {
+      "added": [
+        "?? MSCAD_P0_Residual_Fusion_Codex.md"
+      ],
+      "removed": []
+    },
+    "differences_since_retry": {}
+  },
+  "final_input_sha256_matches": 144,
+  "table_checks": {
+    "archive_differences.csv": true,
+    "checks.csv": true,
+    "decomposition.csv": true,
+    "event_coverage.csv": true,
+    "event_endpoint_counts.csv": true,
+    "event_pairs.csv": true,
+    "event_pairs_verified.csv": true,
+    "event_summary.csv": true,
+    "event_working_points.csv": true,
+    "fusion_comparison.csv": true,
+    "fusion_event_pairs.csv": true,
+    "metrics.csv": true,
+    "missing_inputs.csv": true,
+    "ties.csv": true
+  },
+  "publication_checks": "COMPLETED",
+  "diagnostic_status": "FAILED"
+}

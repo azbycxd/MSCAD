@@ -1,0 +1,29 @@
+2026-12-28T05:54:00.337817+00:00 RETROSPECTIVE_DIAGNOSTIC inventory.py 20261228_135052_p0
+2026-12-28T05:54:56.359063+00:00 RETROSPECTIVE_DIAGNOSTIC events.py HAI21 before SWaT
+2026-12-28T05:54:56.393069+00:00 RETROSPECTIVE_DIAGNOSTIC EVENT_TABLE_ONLY saved 258
+2026-12-28T05:57:16.098683+00:00 RETROSPECTIVE_DIAGNOSTIC before ['D:\\soft\\anaconda3\\envs\\p310\\python.exe', '-B', '-m', 'pytest', '-q', '-p', 'no:cacheprovider', '--basetemp', 'D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_135052_p0\\tmp\\before', 'tests'] ..................                                                       [100%]
+18 passed in 1.55s
+
+2026-12-28T05:59:23.415581+00:00 RETROSPECTIVE_DIAGNOSTIC freeze.py normal only
+2026-12-28T05:59:23.530520+00:00 RETROSPECTIVE_DIAGNOSTIC hai Traceback (most recent call last):
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\freeze.py", line 27, in main
+    doc=freeze(d,a)
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\normal.py", line 25, in freeze
+    for name,h in s['artifacts'].items():a.record('seed1_hash',str(path/name),h,digest(path/name))
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\core.py", line 81, in record
+    require(status!='FAILED',str(self.checks[-1]))
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\common.py", line 49, in require
+    if not ok:raise ValueError(desc)
+ValueError: {'dataset': 'HAI21', 'stage': 'NORMAL_FREEZE', 'check': 'seed1_hash', 'source': 'D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\metrics.json', 'expected': '04f205cb403c221af715d6a34b701bb06666cd1e3ce163fa8eeb7a0f669a0f98', 'actual': '8312b07f6d47bb8c1bc4b0842e616e7aba710c331d8e9c82a909c7e3d88c6ee6', 'tolerance': 0, 'difference': None, 'status': 'FAILED', 'mode': 'DIRECT', 'reason': ''}
+
+2026-12-28T05:59:23.534526+00:00 RETROSPECTIVE_DIAGNOSTIC swat Traceback (most recent call last):
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\freeze.py", line 27, in main
+    doc=freeze(d,a)
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\normal.py", line 25, in freeze
+    for name,h in s['artifacts'].items():a.record('seed1_hash',str(path/name),h,digest(path/name))
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\core.py", line 81, in record
+    require(status!='FAILED',str(self.checks[-1]))
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_135052_p0\src\common.py", line 49, in require
+    if not ok:raise ValueError(desc)
+ValueError: {'dataset': 'SWaT', 'stage': 'NORMAL_FREEZE', 'check': 'seed1_hash', 'source': 'D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\metrics.json', 'expected': 'e1f9b35d393d1610ad2e1d59aa8a8babd0e7969661da75dca86277ad039a6d52', 'actual': '9ac904e940277d2aebff60e5fdc21862515f528dc011756a3f12594c63476773', 'tolerance': 0, 'difference': None, 'status': 'FAILED', 'mode': 'DIRECT', 'reason': ''}
+

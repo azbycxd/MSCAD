@@ -1,0 +1,2 @@
+# Preserve the original file hashes across platforms.
+* -text whitespace=cr-at-eol

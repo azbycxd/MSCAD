@@ -1,0 +1,502 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "audit_status": "FAILED",
+  "publication_base_commit": "a4640a3ed09b02fcd36eb791cb4adcdddce25b1b",
+  "source_branch": "thesis-clean",
+  "source_head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+  "run": "20261228_140015_p0",
+  "first_stop_excerpt": "20261228_135052_p0",
+  "created_at_utc": "2026-12-28T06:39:24.366730+00:00",
+  "push": false,
+  "publication_only": [
+    "docs/thesis/evidence/thesis_diagnostics/residual_fusion/README.md",
+    "docs/thesis/evidence/thesis_diagnostics/residual_fusion/conftest.py",
+    "docs/thesis/evidence/thesis_diagnostics/residual_fusion/.gitattributes",
+    "docs/thesis/evidence/thesis_diagnostics/residual_fusion/.gitignore"
+  ],
+  "excluded": [
+    "raw datasets",
+    "models",
+    "full point scores and predictions",
+    "caches",
+    "unrelated worktree changes"
+  ],
+  "files": [
+    {
+      "source": "MSCAD_P0_Residual_Fusion_Codex.md",
+      "published_path": "MSCAD_P0_Residual_Fusion_Codex.md",
+      "bytes": 30328,
+      "sha256": "d8ff126abb8d092f66e806f1947777d0011a6b43cc3c36aa1e9298510799762a",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/delivery_files.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/delivery_files.json",
+      "bytes": 29896,
+      "sha256": "1d6e87d5a1b70a57b6a10f243c288cf067fd9d3c8f3df6adea4df71b06387af1",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/archive_differences.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/archive_differences.csv",
+      "bytes": 3671,
+      "sha256": "6d498bac3b981514f3c357bc0e3fd3f8c8a3abffddd8691b9545171f984a5048",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/checks.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/checks.csv",
+      "bytes": 79909,
+      "sha256": "0496db7b9699bf07fee4e7ee7c2ab2d9a2450d0c7ab7d1b411dca1f9d5df5a70",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/decision.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/decision.json",
+      "bytes": 20893,
+      "sha256": "4a05493ab162bb219273226c25fd1736ff4bfcf7d55b8e092cb1ce5e885d1ba2",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/decomposition.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/decomposition.csv",
+      "bytes": 4636,
+      "sha256": "65f7ad5805264819ffa5d0bf018dfecdd34b409c7792082376e8358e2015aa9b",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_coverage.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_coverage.csv",
+      "bytes": 14858,
+      "sha256": "eb387c9c85cd37b60e241feaeaadf2059068fa5c0db71fc72e86d4c7912be519",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_endpoint_counts.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_endpoint_counts.csv",
+      "bytes": 14997,
+      "sha256": "35b880ef04eb692f8918e0acba48682122d03898173ccc998664549c0df8b808",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_pairs.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_pairs.csv",
+      "bytes": 56342,
+      "sha256": "bccdbf36de73d44d9dcd34f113ccf123940c6f1a322ba11a20a1e68176f93eec",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_pairs_verified.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_pairs_verified.csv",
+      "bytes": 55579,
+      "sha256": "911ec4e9f4e1d4ebe57a8c0b3ed1a5393df4dd14c7a519b4873955856241af64",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_summary.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_summary.csv",
+      "bytes": 672,
+      "sha256": "194e4ff4beb4c7f00007656897fe9de0553270861030227ecef9f728c33dbde6",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_working_points.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/event_working_points.csv",
+      "bytes": 82217,
+      "sha256": "6995462ebd9325dd39d4a811221b4e2e41fb9bdb09f58c8c6341dfdf91d8d80a",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/fusion_comparison.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/fusion_comparison.csv",
+      "bytes": 2709,
+      "sha256": "3d2c9cb98a0d3ee24de40a80b60792e7ea034e371966b7b07a10fb7db4d83468",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/fusion_event_pairs.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/fusion_event_pairs.csv",
+      "bytes": 193,
+      "sha256": "74163fb9ecd5a1fc894dfd33e2c0025adbe41824fd1ebb61eb8f5dda163e09f5",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/git_before.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/git_before.json",
+      "bytes": 15104,
+      "sha256": "cd45029391f139d9e3202451422b911f6f669edf7644b281d03a13784c5cdab2",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/input_manifest.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/input_manifest.json",
+      "bytes": 233582,
+      "sha256": "95cbfc506e4a00c64fda8895003992688404ed20ee80563cb9968ad9e704dacb",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/integrity.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/integrity.json",
+      "bytes": 43957,
+      "sha256": "22921ba028a70948f687e13a1abeb5e224e0443af53740bd300eb82fafb97ccd",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/metrics.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/metrics.csv",
+      "bytes": 8272,
+      "sha256": "257be7a6e2d38b03eb844fd045341d254c9d4a88a5f33d354829eebeb5d1016b",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/missing_inputs.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/missing_inputs.csv",
+      "bytes": 5348,
+      "sha256": "f2e0a3e685c1334696f2ebb4146cedf1751ec740150db2dce10a4640067b26d7",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/REPORT.md",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/REPORT.md",
+      "bytes": 24648,
+      "sha256": "c16c239e0c4e883dc0b11a998a2e372f9071eecbf566ab26653c580c8d0eb155",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/run.log",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/run.log",
+      "bytes": 8610,
+      "sha256": "3c60064f0a0e795997c06f48fdaf74bf23a576d56ba4ca14ac7593b3c63e2d92",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/01_sources.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/01_sources.json",
+      "bytes": 105428,
+      "sha256": "9831ae5c93dbe9aa7e8273b8b4aba289c13dfaedcc46b1f85be09f12dacc640d",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/02_event_check.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/02_event_check.json",
+      "bytes": 34748,
+      "sha256": "c769739b7d5b769c494bf4e31e6b58717085491502e8f55a7508b722e11d5dfd",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/02_events_hai.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/02_events_hai.json",
+      "bytes": 10868,
+      "sha256": "442cb57ac6f64ce5fccdb55b0c2487788e3b3b616239309779102eb6b1870456",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/02_events_swat.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/02_events_swat.json",
+      "bytes": 21968,
+      "sha256": "88ac15030502d985fd03a1ffe4a7a41060edfb2f1adcf4cc059f54fad98b1afb",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/03_normal_hai.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/03_normal_hai.json",
+      "bytes": 39730,
+      "sha256": "2b65e73971857468f12768164bc28aa29e49133b21ac267a8474b9c990b181df",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/03_normal_swat.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/03_normal_swat.json",
+      "bytes": 27803,
+      "sha256": "df600b22d23c6e596707881431eb9aa56a7c33514954ff81176a266603436978",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/03_search.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/03_search.json",
+      "bytes": 12887,
+      "sha256": "4313cc19df8c2cb2e4ff05a09d09ce7b3aab83d8dbfe0db7068714ebc2a04966",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/04_binding_hai.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/04_binding_hai.json",
+      "bytes": 20815,
+      "sha256": "ef35a92fbfacf7e605eec490b1f1e1df833ff4b43b2a943a8dd4e67e1c7e77bd",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/04_binding_swat.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/04_binding_swat.json",
+      "bytes": 20553,
+      "sha256": "ba21e7863063183bc418b3e595b245000a2260808aab91695e8f66689a960038",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/05_reproduction_hai.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/05_reproduction_hai.json",
+      "bytes": 50945,
+      "sha256": "47555da65b07236b61b8800eff8ca1991f6077a15c2db4c3c8b935b848b177d4",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/05_reproduction_swat.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/05_reproduction_swat.json",
+      "bytes": 40381,
+      "sha256": "8b6e7fecb29d9ae77b5b6ec19a48166e5f39347f27b0dca63aff74683096202b",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/06_P02_hai.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/06_P02_hai.json",
+      "bytes": 252256,
+      "sha256": "38457a1a32191100cf26a1620b2ea4e7feb8f41aa81399e8e80032522968998f",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/06_P02_swat.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/06_P02_swat.json",
+      "bytes": 88900,
+      "sha256": "3b478584d7dc492494bec7fd0e5737c9b95c064c9e8229f22b3cff51b725f056",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/07_P01_hai.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/07_P01_hai.json",
+      "bytes": 148008,
+      "sha256": "6fd04ae8a11f2faa64575a59aae415e5641429df006f24fdd6dd6863d1a217c5",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/07_P01_swat.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/07_P01_swat.json",
+      "bytes": 77265,
+      "sha256": "9bd128d48767c698cd6c470563c8268f5ef4091251cd3fea7f558e796a664a15",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/08_tables.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/08_tables.json",
+      "bytes": 2079,
+      "sha256": "ee0de6423819b97ad03b5b2ab57683847cc0d2844beb9eff3acdc053b526040c",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/source_hashes_3b.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/source_hashes_3b.json",
+      "bytes": 1076,
+      "sha256": "787d8462dd550254d4af930d5da2bfd22d258abeb5ddca6a480f58a4c53087b5",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/tests_after.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/tests_after.json",
+      "bytes": 563,
+      "sha256": "52fdf1968f125f49e18147c08400c43636ac487f8f4774aaa8ba7ea0419b70c5",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/tests_before.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/snapshots/tests_before.json",
+      "bytes": 564,
+      "sha256": "dab22dfdf4c4bd23931a7b16764407387302eb00621b69ff93d1b8cf308d28c6",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/binding.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/binding.py",
+      "bytes": 12307,
+      "sha256": "75578ef749396a4dacd44377355af53d6898d735323ed3eaf381a02eb9ce531a",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/collect.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/collect.py",
+      "bytes": 5527,
+      "sha256": "50e2ad9bc3d8330e7ecb79d850ecc38e2cf2b94391b79d18145442b086e45d80",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/common.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/common.py",
+      "bytes": 3662,
+      "sha256": "ae2bbbe5e95a4e38c819482b36755a3a3c58f2dc7d703bf78afbed99ba117473",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/comparator.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/comparator.py",
+      "bytes": 4925,
+      "sha256": "12389cd0f05a4cccbbf4a0d4d4265ba5713539430b5b2e5ba18cc58fd33c1908",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/core.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/core.py",
+      "bytes": 5164,
+      "sha256": "62f1b83aa07da38a4141e4cb87ea272cad836329c8f5ea491fb49f44cbb7d8bf",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/diagnose.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/diagnose.py",
+      "bytes": 5110,
+      "sha256": "7269376ddcf1f9499a1f98201acc1a24066ad291ddfad4b8e2065807b8cb7bf3",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/events.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/events.py",
+      "bytes": 5436,
+      "sha256": "dd68fe5c463a5d2c94877a517ab33d9fa69a08aed0e741c45a71009d74d27c84",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/freeze.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/freeze.py",
+      "bytes": 2513,
+      "sha256": "a9517c00d2558bc6ac9ba4386c7989784323749a3823f7f07c735b597292446f",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/gates.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/gates.py",
+      "bytes": 2583,
+      "sha256": "0c2977e4c6c2d203872488ad38a5f91d220ba2934fb8231378433f002ef254ac",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/inventory.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/inventory.py",
+      "bytes": 5690,
+      "sha256": "fd7ca641bbae820b10b75db61707475bb89153158a204bf080a918c1b52c190e",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/normal.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/normal.py",
+      "bytes": 9971,
+      "sha256": "cac482e618e7b62754a6bbe696168701dbafd7c6844ee6956af7b7271509d93c",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/prepare_fresh.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/prepare_fresh.py",
+      "bytes": 878,
+      "sha256": "3d9d1f2ce335f46d83e3967183d11097e4072a5e395d753033fd11efe87facbd",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/protect.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/protect.py",
+      "bytes": 3427,
+      "sha256": "16f450878cb5f0ff2d3d2f18c670adb53b8fb486cbdbee002b674bb79e160a6c",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/record.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/record.py",
+      "bytes": 8091,
+      "sha256": "937b2011962aeaf099a8509d80c0e228b3adeb94362412781f4a818c2af215d1",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/report.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/report.py",
+      "bytes": 22314,
+      "sha256": "be93407876c57d59006cb4e74d7d63c984c94217520f00caaec931623c1e91af",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/reproduce.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/reproduce.py",
+      "bytes": 7170,
+      "sha256": "8f470e4f44e43dc0fd98826ebccf719aa51028151783ff468981bb4af399824c",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/seal.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/seal.py",
+      "bytes": 2910,
+      "sha256": "9d1824919e552c29d436aebba60bc84bea00788f6834b0e586f383a48f4e6ce4",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/start.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/start.py",
+      "bytes": 484,
+      "sha256": "0abf062e21643c3a63fb71177a55ca4348e7ecef57fa8b337665cd83280a68f6",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/test_run.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/test_run.py",
+      "bytes": 607,
+      "sha256": "86693ae947ab2c407c7b5d610034b3d8fc1e007eea89c49417de7c92468f1011",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/ties_diag.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/src/ties_diag.py",
+      "bytes": 8049,
+      "sha256": "270918bfd56db3c37dec388d4a56815d62957bb71f57ec9638fdcb5205570017",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/tests/test_protocol.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/tests/test_protocol.py",
+      "bytes": 2965,
+      "sha256": "ea424f63c833c51fb302e4305e5099ef542d2d98ce7dd340606bcd6078eb10af",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/tests/test_readback.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/tests/test_readback.py",
+      "bytes": 5017,
+      "sha256": "2ea86e5413fba9beea87a3f64fff377dae48dec2833834ede0449fce7ba4fa65",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/tests/test_ties_diag.py",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/tests/test_ties_diag.py",
+      "bytes": 2936,
+      "sha256": "e5eb0140eb89486c826034aa9c856e6047158b6e81e951568fa5b2d793b3c1fc",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_140015_p0/ties.csv",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_140015_p0/ties.csv",
+      "bytes": 14507,
+      "sha256": "7b529fff01b93758ee7237653ccff957d340fa9ce09830580ebe9622b643a758",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_135052_p0/run.log",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_135052_p0/run.log",
+      "bytes": 3359,
+      "sha256": "42edd08615487a39c58ecf9faff8467eff2875c74bc83b53d24c5116b69bd761",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_135052_p0/snapshots/03_normal_hai.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_135052_p0/snapshots/03_normal_hai.json",
+      "bytes": 9575,
+      "sha256": "a153a3528570599b95dd94e1b3e4ce9224a346b9708178f59dc71df390230e18",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_135052_p0/snapshots/03_normal_swat.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_135052_p0/snapshots/03_normal_swat.json",
+      "bytes": 6046,
+      "sha256": "8762374fa5661ad0b898bf76f3e923cf216caac356fe18c5bc97d4c1a2977a0a",
+      "byte_identical": true
+    },
+    {
+      "source": "outputs/thesis_diagnostics/residual_fusion/20261228_135052_p0/snapshots/tests_before.json",
+      "published_path": "docs/thesis/evidence/thesis_diagnostics/residual_fusion/20261228_135052_p0/snapshots/tests_before.json",
+      "bytes": 564,
+      "sha256": "18a960a89cf21bee9360f6f78bd2bd5ad9b139a756241999ab318464f4be6255",
+      "byte_identical": true
+    }
+  ]
+}

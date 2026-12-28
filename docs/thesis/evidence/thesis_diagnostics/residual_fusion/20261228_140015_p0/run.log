@@ -1,0 +1,61 @@
+2026-12-28T06:00:38.545114+00:00 RETROSPECTIVE_DIAGNOSTIC command D:\soft\anaconda3\envs\p310\python.exe -B src/inventory.py
+2026-12-28T06:00:38.698097+00:00 RETROSPECTIVE_DIAGNOSTIC inventory.py 20261228_140015_p0
+2026-12-28T06:00:43.167801+00:00 RETROSPECTIVE_DIAGNOSTIC command D:\soft\anaconda3\envs\p310\python.exe -B src/events.py
+2026-12-28T06:00:43.310936+00:00 RETROSPECTIVE_DIAGNOSTIC events.py HAI21 before SWaT
+2026-12-28T06:00:43.340503+00:00 RETROSPECTIVE_DIAGNOSTIC EVENT_TABLE_ONLY saved 258
+2026-12-28T06:00:43.352503+00:00 RETROSPECTIVE_DIAGNOSTIC command D:\soft\anaconda3\envs\p310\python.exe -B src/test_run.py before
+2026-12-28T06:00:45.083013+00:00 RETROSPECTIVE_DIAGNOSTIC before ['D:\\soft\\anaconda3\\envs\\p310\\python.exe', '-B', '-m', 'pytest', '-q', '-p', 'no:cacheprovider', '--basetemp', 'D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\tmp\\before', 'tests'] ..................                                                       [100%]
+18 passed in 1.08s
+
+2026-12-28T06:00:45.097045+00:00 RETROSPECTIVE_DIAGNOSTIC command D:\soft\anaconda3\envs\p310\python.exe -B src/freeze.py
+2026-12-28T06:00:46.209788+00:00 RETROSPECTIVE_DIAGNOSTIC freeze.py normal only
+2026-12-28T06:00:46.422111+00:00 RETROSPECTIVE_DIAGNOSTIC Normal hai {'HISTORICAL': {'RAW_REC': 0.3079403102397919, 'RAW_S3': 40.21198385444111, 'REC_PLUS_S3': 2.3820453461309685, 'RAW_S2': 55.17598696861879}, 'OWN_B_Q99': {'RAW_REC': 0.312553328871727, 'RAW_S3': 41.64131879565869, 'CAL_REC': 2.0948769893117007, 'CAL_S3': 2.094290501063349, 'REC_PLUS_S3': 2.3820453461309685}, 'SHARED_FUSION_TAU': {'CAL_REC': 2.3820453461309685, 'CAL_S3': 2.3820453461309685, 'REC_PLUS_S3': 2.3820453461309685}}
+2026-12-28T06:00:46.475109+00:00 RETROSPECTIVE_DIAGNOSTIC Normal swat {'HISTORICAL': {'RAW_REC': 0.18396227061748505, 'RAW_S3': 226462.91950212093, 'REC_PLUS_S3': 2.3911370739084905, 'RAW_S2': 228703.24328445803}, 'OWN_B_Q99': {'RAW_REC': 0.18869098544120785, 'RAW_S3': 219039.53861246287, 'CAL_REC': 2.0411206175536356, 'CAL_S3': 1.9534339834716072, 'REC_PLUS_S3': 2.3911370739084905}, 'SHARED_FUSION_TAU': {'CAL_REC': 2.3911370739084905, 'CAL_S3': 2.3911370739084905, 'REC_PLUS_S3': 2.3911370739084905}}
+2026-12-28T06:02:31.281314+00:00 RETROSPECTIVE_DIAGNOSTIC binding.py
+2026-12-28T06:02:35.182627+00:00 RETROSPECTIVE_DIAGNOSTIC endpoint freeze hai COMPLETED
+2026-12-28T06:02:37.235849+00:00 RETROSPECTIVE_DIAGNOSTIC endpoint freeze swat COMPLETED
+2026-12-28T06:04:09.547995+00:00 RETROSPECTIVE_DIAGNOSTIC gates.py REC then S3 then 3B
+2026-12-28T06:04:09.787138+00:00 RETROSPECTIVE_DIAGNOSTIC hai RAW_REC 0.5362938177968499 45
+2026-12-28T06:04:09.931191+00:00 RETROSPECTIVE_DIAGNOSTIC hai RAW_S3 0.57019334460984 44
+2026-12-28T06:04:10.347153+00:00 RETROSPECTIVE_DIAGNOSTIC hai diagnostic only {'E2_vs_v6_raw': 396612, 'E2_vs_v6_count_ge': 9253, 'E2_vs_v6_evidence': 9253, 'E2_vs_v6_cal_alarm': 0, 'E2_vs_v6_fused': 1896, 'E2_vs_v6_fusion_alarm': 0, 'v6A_vs_E1A_count_ge': 0, 'v6A_vs_E1A_evidence': 0, 'v6A_vs_E1A_cal_alarm': 0, 'v6A_vs_E1A_fused': 0, 'v6A_vs_E1A_fusion_alarm': 0, 'STAB_vs_v6_fused': 0}
+2026-12-28T06:04:10.470895+00:00 RETROSPECTIVE_DIAGNOSTIC hai REC_PLUS_S3 0.6178966926696478 45
+2026-12-28T06:04:10.481901+00:00 RETROSPECTIVE_DIAGNOSTIC hai reproduction COMPLETED
+2026-12-28T06:04:10.682267+00:00 RETROSPECTIVE_DIAGNOSTIC swat RAW_REC 0.7433527352403178 29
+2026-12-28T06:04:10.797300+00:00 RETROSPECTIVE_DIAGNOSTIC swat RAW_S3 0.16751025188900392 2
+2026-12-28T06:04:11.030199+00:00 RETROSPECTIVE_DIAGNOSTIC swat diagnostic only {'E2_vs_v6_raw': 449793, 'E2_vs_v6_count_ge': 103117, 'E2_vs_v6_evidence': 103117, 'E2_vs_v6_cal_alarm': 0, 'E2_vs_v6_fused': 19256, 'E2_vs_v6_fusion_alarm': 0, 'v6A_vs_E1A_count_ge': 0, 'v6A_vs_E1A_evidence': 0, 'v6A_vs_E1A_cal_alarm': 0, 'v6A_vs_E1A_fused': 0, 'v6A_vs_E1A_fusion_alarm': 0, 'STAB_vs_v6_fused': 19256}
+2026-12-28T06:04:11.108196+00:00 RETROSPECTIVE_DIAGNOSTIC swat Traceback (most recent call last):
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_140015_p0\src\gates.py", line 15, in main
+    row,counts=record(d,k,x,y,'HISTORICAL',nrm,ev,a)
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_140015_p0\src\reproduce.py", line 81, in record
+    h=reproduction(d,k,m,a)
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_140015_p0\src\reproduce.py", line 45, in reproduction
+    a.record(k+'_'+i,src,val,m[i],'1e-6 + v6 round(6)' if k in ('RAW_S3','RAW_S2') else '1e-6',ok,difference=dist)
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_140015_p0\src\core.py", line 81, in record
+    require(status!='FAILED',str(self.checks[-1]))
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_140015_p0\src\common.py", line 49, in require
+    if not ok:raise ValueError(desc)
+ValueError: {'dataset': 'SWaT', 'stage': 'REPRODUCTION', 'check': 'REC_PLUS_S3_auroc', 'source': '3B.cross_dataset_metrics', 'expected': 0.7083750969633809, 'actual': 0.7083902505978713, 'tolerance': '1e-6', 'difference': 1.5153634490450152e-05, 'status': 'FAILED', 'mode': 'DIRECT', 'reason': ''}
+
+2026-12-28T06:04:11.111196+00:00 RETROSPECTIVE_DIAGNOSTIC swat reproduction FAILED
+2026-12-28T06:05:26.826220+00:00 RETROSPECTIVE_DIAGNOSTIC diagnose.py P0-2 only after source/event/Normal and reproduction records
+2026-12-28T06:05:28.318504+00:00 RETROSPECTIVE_DIAGNOSTIC hai P0-2 COMPLETED [('RAW_REC', 0.5362938177968499), ('CAL_REC', 0.5501937003632172), ('RAW_S3', 0.57019334460984), ('CAL_S3', 0.5730994640724413), ('REC_PLUS_S3', 0.6178966926696478)]
+2026-12-28T06:05:28.318504+00:00 RETROSPECTIVE_DIAGNOSTIC hai event change [('T2-E06', 22, 0, 120, 8, 128), ('T2-E14', 0, 0, 0, 0, 0), ('T2-E19', 15, 5, 0, 0, 5)]
+2026-12-28T06:05:28.999211+00:00 RETROSPECTIVE_DIAGNOSTIC swat P0-2 FAILED [('RAW_REC', 0.7433527352403178), ('CAL_REC', 0.20677496537324885), ('RAW_S3', 0.16751025188900392), ('CAL_S3', 0.2162561650903698)]
+2026-12-28T06:05:28.999211+00:00 RETROSPECTIVE_DIAGNOSTIC swat event change []
+2026-12-28T06:06:13.830363+00:00 RETROSPECTIVE_DIAGNOSTIC comparator.py P0-1 after both P0-2 outcomes
+2026-12-28T06:06:14.083509+00:00 RETROSPECTIVE_DIAGNOSTIC hai S2 0.5555409878756119 40 checked pairs 150 BLOCKED_MISSING_NORMAL_S2 BLOCKED_MISSING_NORMAL_S2
+2026-12-28T06:06:14.285190+00:00 RETROSPECTIVE_DIAGNOSTIC swat S2 0.5316228906146874 2 checked pairs 72 BLOCKED_MISSING_NORMAL_S2 BLOCKED_REPRODUCTION
+2026-12-28T06:07:26.837837+00:00 RETROSPECTIVE_DIAGNOSTIC collect.py read-only consolidation
+2026-12-28T06:07:26.892056+00:00 RETROSPECTIVE_DIAGNOSTIC table rows {'metrics': 22, 'decomposition': 32, 'ties': 27, 'event_coverage': 50, 'event_working_points': 544, 'event_pairs_verified': 222, 'event_endpoint_counts': 86, 'event_summary': 6, 'checks': 374, 'archive_differences': 24, 'fusion_comparison': 24, 'missing_inputs': 5}
+2026-12-28T06:08:19.065133+00:00 RETROSPECTIVE_DIAGNOSTIC after ['D:\\soft\\anaconda3\\envs\\p310\\python.exe', '-B', '-m', 'pytest', '-q', '-p', 'no:cacheprovider', '--basetemp', 'D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\tmp\\after', 'tests'] ...........................                                              [100%]
+27 passed in 1.31s
+
+2026-12-28T06:11:45.349466+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/protect.py
+2026-12-28T06:13:04.097103+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/record.py
+2026-12-28T06:13:04.406498+00:00 RETROSPECTIVE_DIAGNOSTIC decision FAILED {'PASS': 328, 'DIAGNOSTIC': 40, 'NOT_AVAILABLE': 5, 'FAILED': 1} initial stop files 22
+2026-12-28T06:15:55.041085+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/report.py
+2026-12-28T06:16:16.701523+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/report.py
+2026-12-28T06:16:16.727529+00:00 RETROSPECTIVE_DIAGNOSTIC report formatting only: support 7-place PowerShell UTC after initial parser error, unchanged source receipts and tables
+2026-12-28T06:16:16.730711+00:00 RETROSPECTIVE_DIAGNOSTIC report c16c239e0c4e883dc0b11a998a2e372f9071eecbf566ab26653c580c8d0eb155 16279
+2026-12-28T06:16:47.515248+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/seal.py
+2026-12-28T06:16:50.834786+00:00 RETROSPECTIVE_DIAGNOSTIC final checks passed: input hashes, reports, 14 CSVs, strict JSON, earlier stop directory, script syntax, git delta. Historical reproduction FAILED remains.
