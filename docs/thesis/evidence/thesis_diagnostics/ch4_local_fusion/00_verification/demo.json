@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "mscad_fusion.py",
+    "--demo"
+  ],
+  "started": 1798482522.532193,
+  "elapsed": 0.15999102592468262,
+  "exit": 0,
+  "stdout": "受控示例，非 HAI21 或 SWaT 结果。两个输入的重构误差均为 2，双预测分歧均为 50。\n正常观测跟随自身历史 时，x=100、150 的校准前分数依次为 [2.0, 52.0]\n正常观测跟随跨变量预测 时，x=100、150 的校准前分数依次为 [52.0, 2.0]\n受控示例通过。\n",
+  "stderr": "",
+  "source_sha": "affef672bc04c8dc011deee8b4d9f914e91c4dd914adb9619271106605014456",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

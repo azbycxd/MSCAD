@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "mscad_fusion.py",
+    "--root",
+    "<THESIS_ROOT>"
+  ],
+  "started": 1798482576.2193754,
+  "elapsed": 13.37393832206726,
+  "exit": 0,
+  "stdout": "结果目录 <THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_local_fusion\\20261229_022936_366922\n正常参数和阈值已冻结。\n逐点分数已写入，开始读取标签。\nHAI21 PURGED64     TP    FP    AP       F1       命中\nstage_REC             5389  2380 0.583971 0.644771 45/50\nS2_conditional        6480  3930 0.651911 0.669525 47/50\nS3_conditional        6550  4002 0.655673 0.671829 47/50\ndirection_constant    6584  3874 0.657429 0.678588 47/50\ndirection_conditional  6532  3954 0.655694 0.672259 47/50\nold_REC_S2            6154  4216 0.627603 0.637159 45/50\nold_REC_S3            6209  4203 0.626652 0.641459 45/50\n相对工段 REC，新增 T2-E06 T2-E16 T5-E09 ，丢失 T2-E20\n预先规定的事件与误报目标 未达到\n",
+  "stderr": "",
+  "source_sha": "affef672bc04c8dc011deee8b4d9f914e91c4dd914adb9619271106605014456",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

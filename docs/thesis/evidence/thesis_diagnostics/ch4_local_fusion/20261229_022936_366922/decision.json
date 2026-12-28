@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETED",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "primary": "direction_conditional",
+  "event_goal": false,
+  "new": "T2-E06 T2-E16 T5-E09",
+  "lost": "T2-E20",
+  "compact_alarm_exact": true,
+  "note": "成功运行与研究目标分开评判。PURGED64 回顾性结果，不是独立外推验证。"
+}

@@ -1,0 +1,30 @@
+{
+  "A": 92067,
+  "B": 92067,
+  "normal_sha": "de42e85010744ae44e632c582495af0517920d3eb89a097f0035a5d9b2ec9b3f",
+  "p0r_sha": "89e037abaf79fa8c895469d98ac2fc2f415f456e48a58391b85eaf941d4b59a6",
+  "thresholds": {
+    "stage_REC": {
+      "q99": 3.0296102577991095,
+      "B_alarm_rate": 0.009818936209499604
+    },
+    "S2_conditional": {
+      "q99": 2.738799427316814,
+      "B_alarm_rate": 0.009981861035984663
+    },
+    "S3_conditional": {
+      "q99": 2.7285802621351283,
+      "B_alarm_rate": 0.009992722691083667
+    },
+    "direction_constant": {
+      "q99": 2.749264860994979,
+      "B_alarm_rate": 0.00997099938088566
+    },
+    "direction_conditional": {
+      "q99": 2.7362220044290035,
+      "B_alarm_rate": 0.009981861035984663
+    }
+  },
+  "normal_file": "a5cea2db4f0d3d257a25c652ead54ce2af561e9a9ddd52a05f09cbe4737949cb",
+  "deploy_file": "d1daf331eb39205f74f5b3de0426a3a1168b5506d5405c7a6ea11ccf20a173e3"
+}

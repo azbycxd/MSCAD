@@ -1,0 +1,20 @@
+{
+  "primary": "direction_conditional",
+  "methods": [
+    "stage_REC",
+    "S2_conditional",
+    "S3_conditional",
+    "direction_constant",
+    "direction_conditional"
+  ],
+  "historical": [
+    "old_REC_S2",
+    "old_REC_S3"
+  ],
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "data": "HAI21 PURGED64",
+  "design": "分解 H 和 C。A 期按目标估计重构误差对应的正常分歧，两侧超出量与重构绝对误差相加。工段内均值，A 期经验上尾，工段间最大值。B 期各自线性 q99，严格大于报警。",
+  "event_goal": "相对工段 REC 无丢失且至少多命中一件、TP 不减、FP 不超过旧 REC+S3。另报所有替代对照的增减。",
+  "source_sha256": "affef672bc04c8dc011deee8b4d9f914e91c4dd914adb9619271106605014456",
+  "numpy": "2.2.5"
+}

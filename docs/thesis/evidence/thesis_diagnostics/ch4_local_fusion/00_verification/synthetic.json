@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "check_cache_io.py"
+  ],
+  "started": 1798482522.6941855,
+  "elapsed": 17.967564344406128,
+  "exit": 0,
+  "stdout": "合成输入生成完毕，开始检查全量维度的运行路径。\n合成缓存端到端测试通过，测试数据和输出将自动清理。\n",
+  "stderr": "",
+  "source_sha": "affef672bc04c8dc011deee8b4d9f914e91c4dd914adb9619271106605014456",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

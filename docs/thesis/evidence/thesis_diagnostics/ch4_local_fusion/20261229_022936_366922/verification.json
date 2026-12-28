@@ -1,0 +1,62 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "HAI21": "COMPLETED",
+  "swat": "BLOCKED_MISSING_NORMAL_PREDICTION_TRIPLET",
+  "tests": {
+    "unit": 12,
+    "demo": true,
+    "synthetic_integration": true
+  },
+  "profiles": {
+    "P1": [
+      38,
+      29
+    ],
+    "P2": [
+      22,
+      10
+    ],
+    "P3": [
+      7,
+      5
+    ],
+    "P4": [
+      12,
+      10
+    ]
+  },
+  "historical": {
+    "stage_REC": "R_real",
+    "old_REC_S2": "REC+S2",
+    "old_REC_S3": "REC+S3"
+  },
+  "events_checked": 350,
+  "event_pairs": 300,
+  "historical_events_checked": 150,
+  "point_values_rechecked": 2509416,
+  "historical_abs_tol_extra_check": 1e-12,
+  "expected_goal": {
+    "higher_hits": true,
+    "no_event_loss": false,
+    "TP_not_lower": true,
+    "FP_within_old_REC_S3": true
+  },
+  "event_goal_passed": false,
+  "purged64": {
+    "n": 358488,
+    "positive": 8947,
+    "negative": 349541
+  },
+  "source": {
+    "sources": 27,
+    "index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "preserved_status_entries": 256,
+    "new_untracked": [
+      "?? scripts/thesis/07_local_fusion/check_cache_io.py",
+      "?? scripts/thesis/07_local_fusion/mscad_fusion.py",
+      "?? scripts/thesis/07_local_fusion/original/MSCAD_local_fusion.zip",
+      "?? scripts/thesis/07_local_fusion/test_fusion.py"
+    ],
+    "original_scripts_intact": true
+  }
+}

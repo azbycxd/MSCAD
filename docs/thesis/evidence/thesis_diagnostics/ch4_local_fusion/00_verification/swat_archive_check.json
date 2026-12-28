@@ -1,0 +1,1121 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "status": "BLOCKED_MISSING_NORMAL_PREDICTION_TRIPLET",
+  "source_hashes": {
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_normal.npz": "8bd599205135e239e384d211593184f1853e987e97ddf32b69ea20b9d29d045b",
+    "outputs/thesis_ablation/innovation2/d2_no_gate/swat/validation_scores.npz": "86608b32e5d83fdafa05b5efc5c08327435b15d7cc582011a7d9e929e64dbe76",
+    "outputs/thesis_validity/p1_residual_controls_v6/shared_predictions_swat.npz": "e32efa1ece7508009af4093910a44a51584c87b348d67faac1c83b652f1a297b",
+    "outputs/thesis_midterm_s1/cache/normal_v1_features.npy": "3bc91dc2d7b0dae7db585fe86c11dbaa1e33772c41d984777b1b7ece6841bbac",
+    "scripts/thesis/06_validity/real_v6.py": "3613e1e64306e871a342c66d2c61f4ccc233e3b39b620b25e1c2a109ca455a24",
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/src/normal_ch4.py": "ed0732854850f389b3560b5364621898cdd63d7d084cf5cc603d6c3e39b32b2a",
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/src/scores.py": "9ef9b919a11c184bbbf7f7986a9045370da02a1435cc21201deca6edfa1f714b",
+    "outputs/thesis_diagnostics/residual_fusion/20261228_154541_p0r/decision.json": "4dd3593e1795aa977503fa10d4a466e94f5737899d4fd53083dc9a6ff3a9cabb"
+  },
+  "normal": {
+    "key": {
+      "shape": [
+        98937,
+        2
+      ],
+      "dtype": "int64"
+    },
+    "time": {
+      "shape": [
+        98937
+      ],
+      "dtype": "int64"
+    },
+    "a": {
+      "shape": [
+        49468
+      ],
+      "dtype": "int64"
+    },
+    "b": {
+      "shape": [
+        49469
+      ],
+      "dtype": "int64"
+    },
+    "R": {
+      "shape": [
+        98937
+      ],
+      "dtype": "float64"
+    },
+    "D": {
+      "shape": [
+        98937
+      ],
+      "dtype": "float64"
+    },
+    "z": {
+      "shape": [
+        98937,
+        15
+      ],
+      "dtype": "float64"
+    },
+    "raw_D": {
+      "shape": [
+        98937,
+        15
+      ],
+      "dtype": "float64"
+    },
+    "r": {
+      "shape": [
+        98937,
+        51
+      ],
+      "dtype": "float32"
+    },
+    "ref_R": {
+      "shape": [
+        49468,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_real": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261228": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261229": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261230": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261231": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261232": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261233": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261234": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261235": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261236": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261237": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261238": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261239": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261240": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261241": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261242": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261243": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261244": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261245": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261246": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_R_20261247": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D": {
+      "shape": [
+        49468,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_real": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261228": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261229": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261230": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261231": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261232": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261233": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261234": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261235": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261236": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261237": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261238": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261239": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261240": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261241": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261242": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261243": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261244": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261245": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261246": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    },
+    "ref_D_20261247": {
+      "shape": [
+        49468,
+        6
+      ],
+      "dtype": "float64"
+    }
+  },
+  "candidate": {
+    "candidate_names": {
+      "shape": [
+        25
+      ],
+      "dtype": "<U7"
+    },
+    "raw_disagreement": {
+      "shape": [
+        98970,
+        25
+      ],
+      "dtype": "float64"
+    },
+    "calibrated_scores": {
+      "shape": [
+        98970,
+        25
+      ],
+      "dtype": "float64"
+    }
+  },
+  "test": {
+    "z": {
+      "shape": [
+        449793,
+        25
+      ],
+      "dtype": "float64"
+    },
+    "pred_self": {
+      "shape": [
+        449793,
+        25
+      ],
+      "dtype": "float64"
+    },
+    "pred_cross": {
+      "shape": [
+        449793,
+        25
+      ],
+      "dtype": "float64"
+    },
+    "target_order": {
+      "shape": [
+        25
+      ],
+      "dtype": "<U7"
+    },
+    "primary_target_order": {
+      "shape": [
+        15
+      ],
+      "dtype": "<U7"
+    },
+    "S3_formal": {
+      "shape": [
+        449793
+      ],
+      "dtype": "float64"
+    },
+    "S3_replay2": {
+      "shape": [
+        449793
+      ],
+      "dtype": "float64"
+    },
+    "S3_shared": {
+      "shape": [
+        449793
+      ],
+      "dtype": "float64"
+    },
+    "S3_formal_raw": {
+      "shape": [
+        449793,
+        15
+      ],
+      "dtype": "float64"
+    },
+    "audit_label": {
+      "shape": [
+        449793
+      ],
+      "dtype": "<U28"
+    },
+    "dataset": {
+      "shape": [
+        449793
+      ],
+      "dtype": "<U4"
+    },
+    "file_id": {
+      "shape": [
+        449793
+      ],
+      "dtype": "<U1"
+    },
+    "segment_id": {
+      "shape": [
+        449793
+      ],
+      "dtype": "<U1"
+    },
+    "local_index": {
+      "shape": [
+        449793
+      ],
+      "dtype": "int64"
+    },
+    "global_index": {
+      "shape": [
+        449793
+      ],
+      "dtype": "int64"
+    },
+    "label": {
+      "shape": [
+        449793
+      ],
+      "dtype": "int8"
+    },
+    "raw_label": {
+      "shape": [
+        449793
+      ],
+      "dtype": "int8"
+    },
+    "timestamp": {
+      "shape": [
+        449793
+      ],
+      "dtype": "int64"
+    },
+    "valid_endpoint": {
+      "shape": [
+        449793
+      ],
+      "dtype": "bool"
+    },
+    "valid_mask": {
+      "shape": [
+        449793
+      ],
+      "dtype": "bool"
+    },
+    "source_hash": {
+      "shape": [
+        449793
+      ],
+      "dtype": "<U64"
+    }
+  },
+  "frozen_targets": [
+    "FIT101",
+    "LIT101",
+    "AIT202",
+    "FIT201",
+    "DPIT301",
+    "LIT301",
+    "AIT402",
+    "FIT401",
+    "AIT502",
+    "AIT504",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT504",
+    "FIT601"
+  ],
+  "A": 49468,
+  "B": 49469,
+  "normal_z_identical_to": "calibrated_scores[33:, primary_target_indices]",
+  "raw_D_identical_to": "raw_disagreement[33:, primary_target_indices]",
+  "test_formal_S3_and_raw_time_index_identical": true,
+  "missing": [
+    "aligned_normal_z_observation",
+    "aligned_normal_pred_self",
+    "aligned_normal_pred_cross"
+  ],
+  "previous_3B": "FAILED_FUSION_REPRODUCTION",
+  "no_generation": true,
+  "inspected_npz": [
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261228_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261229_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261230_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261231_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261232_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261233_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261234_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261235_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261236_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261237_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261238_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261239_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261240_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261241_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261242_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261243_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261244_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261245_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261246_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_20261247_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_D_real_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_normal.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261228_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261229_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261230_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261231_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261232_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261233_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261234_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261235_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261236_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261237_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261238_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261239_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261240_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261241_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261242_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261243_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261244_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261245_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261246_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_20261247_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_R_real_levels.npz",
+    "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_verified.npz",
+    "thesis_diagnostics/residual_fusion/20261228_154541_p0r/normal/train1_validation_predictions.npz",
+    "thesis_diagnostics/residual_fusion/20261228_154541_p0r/normal/train2_validation_predictions.npz",
+    "thesis_diagnostics/residual_fusion/20261228_154541_p0r/normal/train3_validation_predictions.npz",
+    "thesis_diagnostics/ch4_reference/20261229_010137_ref01/cache/GDN.npz",
+    "thesis_diagnostics/ch4_reference/20261229_010137_ref01/cache/LSTM-AE.npz",
+    "thesis_diagnostics/ch4_reference/20261229_010137_ref01/cache/USAD.npz",
+    "thesis_validity/p1_residual_controls_v6/shared_predictions_swat.npz",
+    "thesis_stability/swat/rec/seed_1/test_raw_scores.npz",
+    "thesis_stability/swat/rec/seed_1/validation_raw_scores.npz",
+    "thesis_stability/swat/rec/seed_42/test_raw_scores.npz",
+    "thesis_stability/swat/rec/seed_42/validation_raw_scores.npz",
+    "thesis_stability/swat/rec/seed_43/test_raw_scores.npz",
+    "thesis_stability/swat/rec/seed_43/validation_raw_scores.npz",
+    "thesis_stability/swat/tail/seed_1/calibration.npz",
+    "thesis_stability/swat/tail/seed_1/test_tail_scores.npz",
+    "thesis_stability/swat/tail/seed_1/validation_tail_scores.npz",
+    "thesis_stability/swat/tail/seed_42/calibration.npz",
+    "thesis_stability/swat/tail/seed_42/test_tail_scores.npz",
+    "thesis_stability/swat/tail/seed_42/validation_tail_scores.npz",
+    "thesis_stability/swat/tail/seed_43/calibration.npz",
+    "thesis_stability/swat/tail/seed_43/test_tail_scores.npz",
+    "thesis_stability/swat/tail/seed_43/validation_tail_scores.npz",
+    "thesis_ablation/innovation1/swat/r1/scaler.npz",
+    "thesis_ablation/innovation1/swat/r1/test_raw_scores.npz",
+    "thesis_ablation/innovation1/swat/r1/validation_raw_scores.npz",
+    "thesis_ablation/innovation1/swat/r2/scaler.npz",
+    "thesis_ablation/innovation1/swat/r2/test_raw_scores.npz",
+    "thesis_ablation/innovation1/swat/r2/validation_raw_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-2-short-anomalies-on-2-different-channel_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-2-short-anomalies-on-2-same-channel_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-3-short-anomalies-on-3-different-channel_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-3-short-anomalies-on-3-same-channel_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-large-mode-correlation-on-2_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-large-mode-correlation-on-3_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-large-mode-correlation-on-4_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-medium-mode-correlation-on-2_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-medium-mode-correlation-on-3_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-medium-mode-correlation-on-4_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-short-mode-correlation-on-2_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-short-mode-correlation-on-3_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/comut/rmj-short-mode-correlation-on-4_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/swat/ridge_state.npz",
+    "thesis_ablation/innovation2/d1_short_lag/swat/test_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/swat/validation_scores.npz",
+    "thesis_ablation/innovation2/d1_short_lag/swat_controlled/raw_scores.npz",
+    "thesis_ablation/innovation2/d2_no_gate/swat/ridge_state.npz",
+    "thesis_ablation/innovation2/d2_no_gate/swat/test_scores.npz",
+    "thesis_ablation/innovation2/d2_no_gate/swat/validation_scores.npz",
+    "thesis_ablation/innovation2/d2_no_gate/swat_controlled/raw_scores.npz",
+    "thesis_ablation/innovation2/d3_gate_decomposition/swat/stage_A_scores.npz",
+    "thesis_ablation/innovation2/d3_gate_decomposition/swat/stage_B_scores.npz",
+    "thesis_ablation/innovation2/d3_gate_decomposition/swat/stage_C_scores.npz",
+    "thesis_ablation/innovation2/d3_gate_decomposition/swat/stage_D_scores.npz",
+    "thesis_ablation/innovation3/swat_fusion_scores.npz",
+    "thesis_midterm_s1/a0_rec_baseline/scaler.npz",
+    "thesis_midterm_s1/a0_rec_baseline/test_scores.npz",
+    "thesis_midterm_s1/v3a_incremental_gate/ridge_coefficients.npz",
+    "thesis_midterm_s1/v3a_incremental_gate_float64/ridge_coefficients.npz"
+  ],
+  "candidates": [
+    {
+      "archive": "thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_normal.npz",
+      "keys": [
+        "key",
+        "time",
+        "a",
+        "b",
+        "R",
+        "D",
+        "z",
+        "raw_D",
+        "r",
+        "ref_R",
+        "ref_R_real",
+        "ref_R_20261228",
+        "ref_R_20261229",
+        "ref_R_20261230",
+        "ref_R_20261231",
+        "ref_R_20261232",
+        "ref_R_20261233",
+        "ref_R_20261234",
+        "ref_R_20261235",
+        "ref_R_20261236",
+        "ref_R_20261237",
+        "ref_R_20261238",
+        "ref_R_20261239",
+        "ref_R_20261240",
+        "ref_R_20261241",
+        "ref_R_20261242",
+        "ref_R_20261243",
+        "ref_R_20261244",
+        "ref_R_20261245",
+        "ref_R_20261246",
+        "ref_R_20261247",
+        "ref_D",
+        "ref_D_real",
+        "ref_D_20261228",
+        "ref_D_20261229",
+        "ref_D_20261230",
+        "ref_D_20261231",
+        "ref_D_20261232",
+        "ref_D_20261233",
+        "ref_D_20261234",
+        "ref_D_20261235",
+        "ref_D_20261236",
+        "ref_D_20261237",
+        "ref_D_20261238",
+        "ref_D_20261239",
+        "ref_D_20261240",
+        "ref_D_20261241",
+        "ref_D_20261242",
+        "ref_D_20261243",
+        "ref_D_20261244",
+        "ref_D_20261245",
+        "ref_D_20261246",
+        "ref_D_20261247"
+      ]
+    },
+    {
+      "archive": "thesis_diagnostics/residual_fusion/20261228_154541_p0r/normal/train1_validation_predictions.npz",
+      "keys": [
+        "file_code",
+        "raw_index",
+        "timestamp",
+        "valid",
+        "is_A",
+        "validation_index",
+        "valid_30",
+        "is_B",
+        "z",
+        "pred_self",
+        "pred_cross",
+        "target_order",
+        "source_file",
+        "audit_label",
+        "source_level",
+        "coefficient_sha256"
+      ]
+    },
+    {
+      "archive": "thesis_diagnostics/residual_fusion/20261228_154541_p0r/normal/train2_validation_predictions.npz",
+      "keys": [
+        "file_code",
+        "raw_index",
+        "timestamp",
+        "valid",
+        "is_A",
+        "validation_index",
+        "valid_30",
+        "is_B",
+        "z",
+        "pred_self",
+        "pred_cross",
+        "target_order",
+        "source_file",
+        "audit_label",
+        "source_level",
+        "coefficient_sha256"
+      ]
+    },
+    {
+      "archive": "thesis_diagnostics/residual_fusion/20261228_154541_p0r/normal/train3_validation_predictions.npz",
+      "keys": [
+        "file_code",
+        "raw_index",
+        "timestamp",
+        "valid",
+        "is_A",
+        "validation_index",
+        "valid_30",
+        "is_B",
+        "z",
+        "pred_self",
+        "pred_cross",
+        "target_order",
+        "source_file",
+        "audit_label",
+        "source_level",
+        "coefficient_sha256"
+      ]
+    },
+    {
+      "archive": "thesis_validity/p1_residual_controls_v6/shared_predictions_swat.npz",
+      "keys": [
+        "z",
+        "pred_self",
+        "pred_cross",
+        "target_order",
+        "primary_target_order",
+        "S3_formal",
+        "S3_replay2",
+        "S3_shared",
+        "S3_formal_raw",
+        "audit_label",
+        "dataset",
+        "file_id",
+        "segment_id",
+        "local_index",
+        "global_index",
+        "label",
+        "raw_label",
+        "timestamp",
+        "valid_endpoint",
+        "valid_mask",
+        "source_hash"
+      ]
+    },
+    {
+      "archive": "thesis_ablation/innovation2/d1_short_lag/swat/ridge_state.npz",
+      "keys": [
+        "target_names",
+        "self_coef_0",
+        "self_intercept_0",
+        "cross_coef_0",
+        "cross_intercept_0",
+        "source_indices_0",
+        "self_coef_1",
+        "self_intercept_1",
+        "cross_coef_1",
+        "cross_intercept_1",
+        "source_indices_1",
+        "self_coef_2",
+        "self_intercept_2",
+        "cross_coef_2",
+        "cross_intercept_2",
+        "source_indices_2",
+        "self_coef_3",
+        "self_intercept_3",
+        "cross_coef_3",
+        "cross_intercept_3",
+        "source_indices_3",
+        "self_coef_4",
+        "self_intercept_4",
+        "cross_coef_4",
+        "cross_intercept_4",
+        "source_indices_4",
+        "self_coef_5",
+        "self_intercept_5",
+        "cross_coef_5",
+        "cross_intercept_5",
+        "source_indices_5",
+        "self_coef_6",
+        "self_intercept_6",
+        "cross_coef_6",
+        "cross_intercept_6",
+        "source_indices_6",
+        "self_coef_7",
+        "self_intercept_7",
+        "cross_coef_7",
+        "cross_intercept_7",
+        "source_indices_7",
+        "self_coef_8",
+        "self_intercept_8",
+        "cross_coef_8",
+        "cross_intercept_8",
+        "source_indices_8",
+        "self_coef_9",
+        "self_intercept_9",
+        "cross_coef_9",
+        "cross_intercept_9",
+        "source_indices_9",
+        "self_coef_10",
+        "self_intercept_10",
+        "cross_coef_10",
+        "cross_intercept_10",
+        "source_indices_10",
+        "self_coef_11",
+        "self_intercept_11",
+        "cross_coef_11",
+        "cross_intercept_11",
+        "source_indices_11",
+        "self_coef_12",
+        "self_intercept_12",
+        "cross_coef_12",
+        "cross_intercept_12",
+        "source_indices_12",
+        "self_coef_13",
+        "self_intercept_13",
+        "cross_coef_13",
+        "cross_intercept_13",
+        "source_indices_13",
+        "self_coef_14",
+        "self_intercept_14",
+        "cross_coef_14",
+        "cross_intercept_14",
+        "source_indices_14",
+        "self_coef_15",
+        "self_intercept_15",
+        "cross_coef_15",
+        "cross_intercept_15",
+        "source_indices_15",
+        "self_coef_16",
+        "self_intercept_16",
+        "cross_coef_16",
+        "cross_intercept_16",
+        "source_indices_16",
+        "self_coef_17",
+        "self_intercept_17",
+        "cross_coef_17",
+        "cross_intercept_17",
+        "source_indices_17",
+        "self_coef_18",
+        "self_intercept_18",
+        "cross_coef_18",
+        "cross_intercept_18",
+        "source_indices_18",
+        "self_coef_19",
+        "self_intercept_19",
+        "cross_coef_19",
+        "cross_intercept_19",
+        "source_indices_19",
+        "self_coef_20",
+        "self_intercept_20",
+        "cross_coef_20",
+        "cross_intercept_20",
+        "source_indices_20",
+        "self_coef_21",
+        "self_intercept_21",
+        "cross_coef_21",
+        "cross_intercept_21",
+        "source_indices_21",
+        "self_coef_22",
+        "self_intercept_22",
+        "cross_coef_22",
+        "cross_intercept_22",
+        "source_indices_22",
+        "self_coef_23",
+        "self_intercept_23",
+        "cross_coef_23",
+        "cross_intercept_23",
+        "source_indices_23",
+        "self_coef_24",
+        "self_intercept_24",
+        "cross_coef_24",
+        "cross_intercept_24",
+        "source_indices_24"
+      ]
+    },
+    {
+      "archive": "thesis_ablation/innovation2/d1_short_lag/swat/validation_scores.npz",
+      "keys": [
+        "candidate_names",
+        "raw_disagreement",
+        "calibrated_scores"
+      ]
+    },
+    {
+      "archive": "thesis_ablation/innovation2/d2_no_gate/swat/ridge_state.npz",
+      "keys": [
+        "target_names",
+        "self_coef_0",
+        "self_intercept_0",
+        "cross_coef_0",
+        "cross_intercept_0",
+        "source_indices_0",
+        "self_coef_1",
+        "self_intercept_1",
+        "cross_coef_1",
+        "cross_intercept_1",
+        "source_indices_1",
+        "self_coef_2",
+        "self_intercept_2",
+        "cross_coef_2",
+        "cross_intercept_2",
+        "source_indices_2",
+        "self_coef_3",
+        "self_intercept_3",
+        "cross_coef_3",
+        "cross_intercept_3",
+        "source_indices_3",
+        "self_coef_4",
+        "self_intercept_4",
+        "cross_coef_4",
+        "cross_intercept_4",
+        "source_indices_4",
+        "self_coef_5",
+        "self_intercept_5",
+        "cross_coef_5",
+        "cross_intercept_5",
+        "source_indices_5",
+        "self_coef_6",
+        "self_intercept_6",
+        "cross_coef_6",
+        "cross_intercept_6",
+        "source_indices_6",
+        "self_coef_7",
+        "self_intercept_7",
+        "cross_coef_7",
+        "cross_intercept_7",
+        "source_indices_7",
+        "self_coef_8",
+        "self_intercept_8",
+        "cross_coef_8",
+        "cross_intercept_8",
+        "source_indices_8",
+        "self_coef_9",
+        "self_intercept_9",
+        "cross_coef_9",
+        "cross_intercept_9",
+        "source_indices_9",
+        "self_coef_10",
+        "self_intercept_10",
+        "cross_coef_10",
+        "cross_intercept_10",
+        "source_indices_10",
+        "self_coef_11",
+        "self_intercept_11",
+        "cross_coef_11",
+        "cross_intercept_11",
+        "source_indices_11",
+        "self_coef_12",
+        "self_intercept_12",
+        "cross_coef_12",
+        "cross_intercept_12",
+        "source_indices_12",
+        "self_coef_13",
+        "self_intercept_13",
+        "cross_coef_13",
+        "cross_intercept_13",
+        "source_indices_13",
+        "self_coef_14",
+        "self_intercept_14",
+        "cross_coef_14",
+        "cross_intercept_14",
+        "source_indices_14",
+        "self_coef_15",
+        "self_intercept_15",
+        "cross_coef_15",
+        "cross_intercept_15",
+        "source_indices_15",
+        "self_coef_16",
+        "self_intercept_16",
+        "cross_coef_16",
+        "cross_intercept_16",
+        "source_indices_16",
+        "self_coef_17",
+        "self_intercept_17",
+        "cross_coef_17",
+        "cross_intercept_17",
+        "source_indices_17",
+        "self_coef_18",
+        "self_intercept_18",
+        "cross_coef_18",
+        "cross_intercept_18",
+        "source_indices_18",
+        "self_coef_19",
+        "self_intercept_19",
+        "cross_coef_19",
+        "cross_intercept_19",
+        "source_indices_19",
+        "self_coef_20",
+        "self_intercept_20",
+        "cross_coef_20",
+        "cross_intercept_20",
+        "source_indices_20",
+        "self_coef_21",
+        "self_intercept_21",
+        "cross_coef_21",
+        "cross_intercept_21",
+        "source_indices_21",
+        "self_coef_22",
+        "self_intercept_22",
+        "cross_coef_22",
+        "cross_intercept_22",
+        "source_indices_22",
+        "self_coef_23",
+        "self_intercept_23",
+        "cross_coef_23",
+        "cross_intercept_23",
+        "source_indices_23",
+        "self_coef_24",
+        "self_intercept_24",
+        "cross_coef_24",
+        "cross_intercept_24",
+        "source_indices_24"
+      ]
+    },
+    {
+      "archive": "thesis_ablation/innovation2/d2_no_gate/swat/validation_scores.npz",
+      "keys": [
+        "candidate_names",
+        "raw_disagreement",
+        "calibrated_scores"
+      ]
+    },
+    {
+      "archive": "thesis_midterm_s1/v3a_incremental_gate/ridge_coefficients.npz",
+      "keys": [
+        "full_coef",
+        "full_intercept",
+        "self_coef",
+        "self_intercept",
+        "lags"
+      ]
+    },
+    {
+      "archive": "thesis_midterm_s1/v3a_incremental_gate_float64/ridge_coefficients.npz",
+      "keys": [
+        "full_coef",
+        "full_intercept",
+        "self_coef",
+        "self_intercept",
+        "lags"
+      ]
+    }
+  ],
+  "other_files": [
+    "thesis_midterm_s1/cache/normal_v1_features.npy",
+    "thesis_s6_swat_phenomenon_audit/a0_validation_scores.npy"
+  ],
+  "unreadable": []
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_fusion"
+  ],
+  "started": 1798482522.2683933,
+  "elapsed": 0.26179957389831543,
+  "exit": 0,
+  "stdout": "",
+  "stderr": "test_alarm_boundary (test_fusion.FusionTests) ... ok\ntest_candidate_direction (test_fusion.FusionTests) ... ok\ntest_compact_ties (test_fusion.FusionTests) ... ok\ntest_constant_and_negative_slope (test_fusion.FusionTests) ... ok\ntest_dropout (test_fusion.FusionTests) ... ok\ntest_endpoints_and_outside (test_fusion.FusionTests) ... ok\ntest_equal_predictions (test_fusion.FusionTests) ... ok\ntest_holdout_independence_and_no_target (test_fusion.FusionTests) ... ok\ntest_mask_protection (test_fusion.FusionTests) ... ok\ntest_nonfinite (test_fusion.FusionTests) ... ok\ntest_positive_projection (test_fusion.FusionTests) ... ok\ntest_side_identity (test_fusion.FusionTests) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.078s\n\nOK\n",
+  "source_sha": "affef672bc04c8dc011deee8b4d9f914e91c4dd914adb9619271106605014456",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}
