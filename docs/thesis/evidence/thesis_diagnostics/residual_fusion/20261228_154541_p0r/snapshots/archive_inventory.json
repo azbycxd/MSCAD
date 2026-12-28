@@ -1,0 +1,676 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:47:14.938843+00:00",
+  "archives": [
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\hai\\r1\\scaler.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\hai\\r1\\test_raw_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\hai\\r1\\validation_raw_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\hai\\r2\\scaler.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\hai\\r2\\test_raw_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\hai\\r2\\validation_raw_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\swat\\r1\\scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\swat\\r1\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\swat\\r1\\validation_raw_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\swat\\r2\\scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\swat\\r2\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation1\\swat\\r2\\validation_raw_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-2-short-anomalies-on-2-different-channel_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-2-short-anomalies-on-2-same-channel_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-3-short-anomalies-on-3-different-channel_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-3-short-anomalies-on-3-same-channel_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-large-mode-correlation-on-2_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-large-mode-correlation-on-3_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-large-mode-correlation-on-4_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-medium-mode-correlation-on-2_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-medium-mode-correlation-on-3_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-medium-mode-correlation-on-4_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-short-mode-correlation-on-2_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-short-mode-correlation-on-3_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\comut\\rmj-short-mode-correlation-on-4_scores.npz",
+      "n": 5,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\hai\\ridge_state.npz",
+      "n": 281,
+      "matched": [
+        "self_coef_0",
+        "cross_coef_0",
+        "self_coef_1",
+        "cross_coef_1",
+        "self_coef_2",
+        "cross_coef_2"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\hai\\test_scores.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\hai\\validation_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\swat\\ridge_state.npz",
+      "n": 126,
+      "matched": [
+        "self_coef_0",
+        "cross_coef_0",
+        "self_coef_1",
+        "cross_coef_1",
+        "self_coef_2",
+        "cross_coef_2"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\swat\\test_scores.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\swat\\validation_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d1_short_lag\\swat_controlled\\raw_scores.npz",
+      "n": 12,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\ridge_state.npz",
+      "n": 281,
+      "matched": [
+        "self_coef_0",
+        "cross_coef_0",
+        "self_coef_1",
+        "cross_coef_1",
+        "self_coef_2",
+        "cross_coef_2"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\test_scores.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\validation_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d2_no_gate\\swat\\ridge_state.npz",
+      "n": 126,
+      "matched": [
+        "self_coef_0",
+        "cross_coef_0",
+        "self_coef_1",
+        "cross_coef_1",
+        "self_coef_2",
+        "cross_coef_2"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d2_no_gate\\swat\\test_scores.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d2_no_gate\\swat\\validation_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d2_no_gate\\swat_controlled\\raw_scores.npz",
+      "n": 12,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\hai\\stage_A_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\hai\\stage_B_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\hai\\stage_C_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\hai\\stage_D_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\swat\\stage_A_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\swat\\stage_B_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\swat\\stage_C_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\swat\\stage_D_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation3\\hai21_fusion_scores.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_ablation\\innovation3\\swat_fusion_scores.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_efficiency_final\\hai21_dual_coefficients.npz",
+      "n": 217,
+      "matched": [
+        "t000_self_coef",
+        "t000_cross_coef",
+        "t001_self_coef",
+        "t001_cross_coef",
+        "t002_self_coef",
+        "t002_cross_coef"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_efficiency_final\\hai21_tail_calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_efficiency_final\\swat_dual_coefficients.npz",
+      "n": 61,
+      "matched": [
+        "t000_self_coef",
+        "t000_cross_coef",
+        "t001_self_coef",
+        "t001_cross_coef",
+        "t002_self_coef",
+        "t002_cross_coef"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_efficiency_final\\swat_tail_calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\common_masks\\hai_common_mask.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\common_masks\\swat_common_mask.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\gdn\\test_raw_scores.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\lstm_ae\\test_raw_scores.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\ours_dual\\test_raw_scores.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\ours_rec\\test_raw_scores.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\ours_tail\\test_raw_scores.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\usad\\test_raw_scores.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\gdn\\test_raw_scores.npz",
+      "n": 9,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\gdn\\validation_calibration_reconstructed.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\lstm_ae\\test_raw_scores.npz",
+      "n": 9,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\ours_dual\\test_raw_scores.npz",
+      "n": 9,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\ours_rec\\test_raw_scores.npz",
+      "n": 9,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\ours_tail\\test_raw_scores.npz",
+      "n": 9,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\usad\\test_raw_scores.npz",
+      "n": 9,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\gdn\\reconstructed_scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\gdn\\validation_median_iqr.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\lstm_ae\\reconstructed_scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\ours\\reconstructed_scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\ours_dual\\dual_reference_reconstructed.npz",
+      "n": 5,
+      "matched": [
+        "coefficient_sha256"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\usad\\reconstructed_scaler.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\swat\\gdn\\reconstructed_scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\swat\\gdn\\validation_median_iqr.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\swat\\lstm_ae\\reconstructed_scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\swat\\ours\\reconstructed_scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\swat\\ours_dual\\dual_reference_reconstructed.npz",
+      "n": 5,
+      "matched": [
+        "coefficient_sha256"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\swat\\usad\\reconstructed_scaler.npz",
+      "n": 8,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_midterm_s1\\a0_rec_baseline\\scaler.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_midterm_s1\\a0_rec_baseline\\test_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_midterm_s1\\v3a_incremental_gate\\ridge_coefficients.npz",
+      "n": 5,
+      "matched": [
+        "full_coef",
+        "self_coef"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_midterm_s1\\v3a_incremental_gate_float64\\ridge_coefficients.npz",
+      "n": 5,
+      "matched": [
+        "full_coef",
+        "self_coef"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_1\\scaler.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_1\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_1\\validation_raw_scores.npz",
+      "n": 2,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_42\\scaler.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_42\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_42\\validation_raw_scores.npz",
+      "n": 2,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_43\\scaler.npz",
+      "n": 6,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_43\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\rec\\seed_43\\validation_raw_scores.npz",
+      "n": 2,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_1\\calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_1\\test_tail_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_1\\validation_tail_scores.npz",
+      "n": 1,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_42\\calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_42\\test_tail_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_42\\validation_tail_scores.npz",
+      "n": 1,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_43\\calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_43\\test_tail_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\hai\\tail\\seed_43\\validation_tail_scores.npz",
+      "n": 1,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\rec\\seed_1\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\rec\\seed_1\\validation_raw_scores.npz",
+      "n": 2,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\rec\\seed_42\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\rec\\seed_42\\validation_raw_scores.npz",
+      "n": 2,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\rec\\seed_43\\test_raw_scores.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\rec\\seed_43\\validation_raw_scores.npz",
+      "n": 2,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_1\\calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_1\\test_tail_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_1\\validation_tail_scores.npz",
+      "n": 1,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_42\\calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_42\\test_tail_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_42\\validation_tail_scores.npz",
+      "n": 1,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_43\\calibration.npz",
+      "n": 4,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_43\\test_tail_scores.npz",
+      "n": 3,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_stability\\swat\\tail\\seed_43\\validation_tail_scores.npz",
+      "n": 1,
+      "matched": []
+    },
+    {
+      "path": "outputs\\thesis_validity\\p1_residual_controls_v5\\shared_predictions_hai.npz",
+      "n": 21,
+      "matched": [
+        "pred_self",
+        "pred_cross"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_validity\\p1_residual_controls_v5\\shared_predictions_swat.npz",
+      "n": 21,
+      "matched": [
+        "pred_self",
+        "pred_cross"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_validity\\p1_residual_controls_v6\\shared_predictions_hai.npz",
+      "n": 21,
+      "matched": [
+        "pred_self",
+        "pred_cross"
+      ]
+    },
+    {
+      "path": "outputs\\thesis_validity\\p1_residual_controls_v6\\shared_predictions_swat.npz",
+      "n": 21,
+      "matched": [
+        "pred_self",
+        "pred_cross"
+      ]
+    }
+  ],
+  "scope": "prior ZIP directory scan. Protected preflight replica not used as a historical input"
+}

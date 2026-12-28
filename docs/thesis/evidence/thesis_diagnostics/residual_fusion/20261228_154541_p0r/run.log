@@ -1,0 +1,45 @@
+2026-12-28T07:47:10.594741+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/sources.py sources start
+2026-12-28T07:47:14.943431+00:00 RETROSPECTIVE_DIAGNOSTIC files 217 archive inventories 121
+2026-12-28T07:47:14.943431+00:00 RETROSPECTIVE_DIAGNOSTIC sources complete
+2026-12-28T07:49:24.173125+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/extended.py scope_and_source start
+2026-12-28T07:49:28.409007+00:00 RETROSPECTIVE_DIAGNOSTIC scope_and_source complete
+2026-12-28T07:50:17.764028+00:00 RETROSPECTIVE_DIAGNOSTIC before ..............................................                           [100%]
+46 passed in 1.37s
+
+2026-12-28T07:50:24.921220+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/recover.py normal start
+2026-12-28T07:50:27.132378+00:00 RETROSPECTIVE_DIAGNOSTIC Inputs rechecked 217
+2026-12-28T07:50:30.558996+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/swat_audit.py swat_archive start
+2026-12-28T07:50:30.597327+00:00 RETROSPECTIVE_DIAGNOSTIC swat_archive complete
+2026-12-28T07:50:30.830797+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/swat_details.py swat_details start
+2026-12-28T07:50:30.914926+00:00 RETROSPECTIVE_DIAGNOSTIC swat_details complete
+2026-12-28T07:50:41.233718+00:00 RETROSPECTIVE_DIAGNOSTIC frozen ABL1 state verified structurally. HAI Normal validation, without refitting.
+2026-12-28T07:50:56.199110+00:00 RETROSPECTIVE_DIAGNOSTIC Normal pass 1 complete
+2026-12-28T07:51:10.857460+00:00 RETROSPECTIVE_DIAGNOSTIC Normal pass 2 complete
+2026-12-28T07:51:18.097262+00:00 RETROSPECTIVE_DIAGNOSTIC normal freeze 2.3474654663397034 2.3820453461309685 09262df6b819fc18580e36871c7bfff961e877b791a890c6e4be97f9414aec4f
+2026-12-28T07:51:18.156467+00:00 RETROSPECTIVE_DIAGNOSTIC normal complete
+2026-12-28T07:51:43.168050+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/hai_gate.py formal_gate start
+2026-12-28T07:51:45.682594+00:00 RETROSPECTIVE_DIAGNOSTIC verified frozen inputs 217
+2026-12-28T07:51:50.362506+00:00 RETROSPECTIVE_DIAGNOSTIC formal_gate complete
+2026-12-28T07:51:51.664647+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/compare.py hai_comparison start
+2026-12-28T07:51:54.188967+00:00 RETROSPECTIVE_DIAGNOSTIC pre-comparison inputs 217
+2026-12-28T07:51:54.942766+00:00 RETROSPECTIVE_DIAGNOSTIC HAI comparison {'dataset': 'HAI21', 'metric': 'aupr', 'rec_plus_s2': 0.6186190357342958, 'rec_plus_s3': 0.6178966926696478, 'delta_s3_minus_s2': -0.0007223430646480233, 'status': 'COMPLETED'} {'dataset': 'HAI21', 'base': 'REC_PLUS_S2', 'comparison': 'REC_PLUS_S3', 'BOTH_HIT': 45, 'BOTH_MISS': 5, 'GAIN': 0, 'LOSS': 0, 'base_hits': 45, 'comparison_hits': 45, 'net': 0, 'gains': '', 'losses': ''}
+2026-12-28T07:51:54.948954+00:00 RETROSPECTIVE_DIAGNOSTIC hai_comparison complete
+2026-12-28T07:53:08.362845+00:00 RETROSPECTIVE_DIAGNOSTIC after ........................................................                 [100%]
+56 passed in 2.44s
+
+2026-12-28T07:54:54.138743+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/finalize.py finish start
+2026-12-28T07:55:00.014314+00:00 RETROSPECTIVE_DIAGNOSTIC integrity verified 221 checks {'PASS': 214, 'DIAGNOSTIC': 1, 'NOT_AVAILABLE': 3, 'FAILED': 1, 'BLOCKED': 1}
+2026-12-28T07:55:00.014835+00:00 RETROSPECTIVE_DIAGNOSTIC finish complete
+2026-12-28T07:57:23.218970+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/report_r.py report start
+2026-12-28T07:57:23.225501+00:00 RETROSPECTIVE_DIAGNOSTIC report FAILED Traceback (most recent call last):
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_154541_p0r\src\base_r.py", line 76, in run
+    try:func()
+  File "D:\workspace\python\mscad-thesis\outputs\thesis_diagnostics\residual_fusion\20261228_154541_p0r\src\report_r.py", line 100, in report
+    - 两套 τ 分别为 **{f['tau_2']}** 和 **{f['tau_3']}**。正常产物冻结于北京时间 {cn(f['utc'])}。两套 Test 的 E_R 指纹相同，均为 §{c['output_hashes']['REC_PLUS_S2']['shared_E_R']['sha256']}§。所有新 Test 对照均在正常冻结与既有结果复现后进行。
+NameError: name 'c' is not defined
+
+2026-12-28T07:59:21.918550+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/report_r.py report start
+2026-12-28T07:59:21.926547+00:00 RETROSPECTIVE_DIAGNOSTIC REPORT.md 45d4a75c1b91c6dba9857b1616c6f5165dcd131f977a3c6b5572ef51c31e4af7
+2026-12-28T07:59:21.927547+00:00 RETROSPECTIVE_DIAGNOSTIC report complete
+2026-12-28T08:00:11.690471+00:00 RETROSPECTIVE_DIAGNOSTIC python -B src/seal.py begin local readback
+2026-12-28T08:00:16.598678+00:00 RETROSPECTIVE_DIAGNOSTIC Local delivery checks passed 221 unchanged inputs, index unchanged, 38 report links checked. Prior SWaT failure retained.

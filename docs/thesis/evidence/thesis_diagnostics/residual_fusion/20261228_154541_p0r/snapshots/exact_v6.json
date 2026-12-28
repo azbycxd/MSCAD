@@ -1,0 +1,65 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:51:15.304242+00:00",
+  "status": "COMPLETED",
+  "compared_rows": 162,
+  "fields": [
+    "audit_label",
+    "dataset",
+    "target",
+    "score",
+    "main_frozen_target",
+    "skill_only_target",
+    "scope",
+    "n",
+    "variance_ddof",
+    "var_self",
+    "var_cross",
+    "cov_cross_self",
+    "kappa",
+    "s3_reference_source",
+    "median",
+    "mad",
+    "scaled_mad",
+    "scale",
+    "sigma",
+    "scale_at_floor",
+    "q95",
+    "q99",
+    "q99_over_median",
+    "individual_robust_z_q99",
+    "normal_max_dominance_fraction",
+    "normal_max_tied_fraction",
+    "dominance_tie_policy",
+    "aggregate_q99_threshold",
+    "skill_only_aggregate_q99_threshold"
+  ],
+  "n_comparisons": 9396,
+  "differences": [],
+  "grouped_mad_exact": true,
+  "comparison": "exact Decimal for numeric CSV fields. All common fields including target order, scales, residual diagnostics and thresholds. Table-only supplemental fields outside normal_reference ignored.",
+  "normal_hashes": {
+    "S1": {
+      "shape": [
+        184233
+      ],
+      "dtype": "float64",
+      "sha256": "fdbd3e1c4101e90d4b41ef92a280561b67d7d94c752f5683b11c4ecfa1f640a4"
+    },
+    "S2": {
+      "shape": [
+        184233
+      ],
+      "dtype": "float64",
+      "sha256": "11d25a1e0c7019869475ae84721e9ce3089110ede433e9e70854568b8e88a4b1"
+    },
+    "S3": {
+      "shape": [
+        184233
+      ],
+      "dtype": "float64",
+      "sha256": "4893bb9978fc77726d8ea58cb86e73c710a0633d5d4a53bec39ff55885fbd07b"
+    }
+  },
+  "source": "v6 stats_v5.normal_statistics_v5"
+}

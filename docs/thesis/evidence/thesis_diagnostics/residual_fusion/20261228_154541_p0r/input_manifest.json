@@ -1,0 +1,1386 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:47:14.941431+00:00",
+  "status": "COMPLETED",
+  "files": {
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\archive_differences.csv": {
+      "sha256": "6d498bac3b981514f3c357bc0e3fd3f8c8a3abffddd8691b9545171f984a5048",
+      "bytes": 3671,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\checks.csv": {
+      "sha256": "0496db7b9699bf07fee4e7ee7c2ab2d9a2450d0c7ab7d1b411dca1f9d5df5a70",
+      "bytes": 79909,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\decision.json": {
+      "sha256": "4a05493ab162bb219273226c25fd1736ff4bfcf7d55b8e092cb1ce5e885d1ba2",
+      "bytes": 20893,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\decomposition.csv": {
+      "sha256": "65f7ad5805264819ffa5d0bf018dfecdd34b409c7792082376e8358e2015aa9b",
+      "bytes": 4636,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\event_coverage.csv": {
+      "sha256": "eb387c9c85cd37b60e241feaeaadf2059068fa5c0db71fc72e86d4c7912be519",
+      "bytes": 14858,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\event_endpoint_counts.csv": {
+      "sha256": "35b880ef04eb692f8918e0acba48682122d03898173ccc998664549c0df8b808",
+      "bytes": 14997,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\event_pairs.csv": {
+      "sha256": "bccdbf36de73d44d9dcd34f113ccf123940c6f1a322ba11a20a1e68176f93eec",
+      "bytes": 56342,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\event_pairs_verified.csv": {
+      "sha256": "911ec4e9f4e1d4ebe57a8c0b3ed1a5393df4dd14c7a519b4873955856241af64",
+      "bytes": 55579,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\event_summary.csv": {
+      "sha256": "194e4ff4beb4c7f00007656897fe9de0553270861030227ecef9f728c33dbde6",
+      "bytes": 672,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\event_working_points.csv": {
+      "sha256": "6995462ebd9325dd39d4a811221b4e2e41fb9bdb09f58c8c6341dfdf91d8d80a",
+      "bytes": 82217,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\fusion_comparison.csv": {
+      "sha256": "3d2c9cb98a0d3ee24de40a80b60792e7ea034e371966b7b07a10fb7db4d83468",
+      "bytes": 2709,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\fusion_event_pairs.csv": {
+      "sha256": "74163fb9ecd5a1fc894dfd33e2c0025adbe41824fd1ebb61eb8f5dda163e09f5",
+      "bytes": 193,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\git_before.json": {
+      "sha256": "cd45029391f139d9e3202451422b911f6f669edf7644b281d03a13784c5cdab2",
+      "bytes": 15104,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\input_manifest.json": {
+      "sha256": "95cbfc506e4a00c64fda8895003992688404ed20ee80563cb9968ad9e704dacb",
+      "bytes": 233582,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\integrity.json": {
+      "sha256": "22921ba028a70948f687e13a1abeb5e224e0443af53740bd300eb82fafb97ccd",
+      "bytes": 43957,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\metrics.csv": {
+      "sha256": "257be7a6e2d38b03eb844fd045341d254c9d4a88a5f33d354829eebeb5d1016b",
+      "bytes": 8272,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\missing_inputs.csv": {
+      "sha256": "f2e0a3e685c1334696f2ebb4146cedf1751ec740150db2dce10a4640067b26d7",
+      "bytes": 5348,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\REPORT.md": {
+      "sha256": "c16c239e0c4e883dc0b11a998a2e372f9071eecbf566ab26653c580c8d0eb155",
+      "bytes": 24648,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\run.log": {
+      "sha256": "3c60064f0a0e795997c06f48fdaf74bf23a576d56ba4ca14ac7593b3c63e2d92",
+      "bytes": 8610,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\01_sources.json": {
+      "sha256": "9831ae5c93dbe9aa7e8273b8b4aba289c13dfaedcc46b1f85be09f12dacc640d",
+      "bytes": 105428,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\02_event_check.json": {
+      "sha256": "c769739b7d5b769c494bf4e31e6b58717085491502e8f55a7508b722e11d5dfd",
+      "bytes": 34748,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\02_events_hai.json": {
+      "sha256": "442cb57ac6f64ce5fccdb55b0c2487788e3b3b616239309779102eb6b1870456",
+      "bytes": 10868,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\02_events_swat.json": {
+      "sha256": "88ac15030502d985fd03a1ffe4a7a41060edfb2f1adcf4cc059f54fad98b1afb",
+      "bytes": 21968,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\03_normal_hai.json": {
+      "sha256": "2b65e73971857468f12768164bc28aa29e49133b21ac267a8474b9c990b181df",
+      "bytes": 39730,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\03_normal_swat.json": {
+      "sha256": "df600b22d23c6e596707881431eb9aa56a7c33514954ff81176a266603436978",
+      "bytes": 27803,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\03_search.json": {
+      "sha256": "4313cc19df8c2cb2e4ff05a09d09ce7b3aab83d8dbfe0db7068714ebc2a04966",
+      "bytes": 12887,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\04_binding_hai.json": {
+      "sha256": "ef35a92fbfacf7e605eec490b1f1e1df833ff4b43b2a943a8dd4e67e1c7e77bd",
+      "bytes": 20815,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\04_binding_swat.json": {
+      "sha256": "ba21e7863063183bc418b3e595b245000a2260808aab91695e8f66689a960038",
+      "bytes": 20553,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\05_reproduction_hai.json": {
+      "sha256": "47555da65b07236b61b8800eff8ca1991f6077a15c2db4c3c8b935b848b177d4",
+      "bytes": 50945,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\05_reproduction_swat.json": {
+      "sha256": "8b6e7fecb29d9ae77b5b6ec19a48166e5f39347f27b0dca63aff74683096202b",
+      "bytes": 40381,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\06_P02_hai.json": {
+      "sha256": "38457a1a32191100cf26a1620b2ea4e7feb8f41aa81399e8e80032522968998f",
+      "bytes": 252256,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\06_P02_swat.json": {
+      "sha256": "3b478584d7dc492494bec7fd0e5737c9b95c064c9e8229f22b3cff51b725f056",
+      "bytes": 88900,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\07_P01_hai.json": {
+      "sha256": "6fd04ae8a11f2faa64575a59aae415e5641429df006f24fdd6dd6863d1a217c5",
+      "bytes": 148008,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\07_P01_swat.json": {
+      "sha256": "9bd128d48767c698cd6c470563c8268f5ef4091251cd3fea7f558e796a664a15",
+      "bytes": 77265,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\08_tables.json": {
+      "sha256": "ee0de6423819b97ad03b5b2ab57683847cc0d2844beb9eff3acdc053b526040c",
+      "bytes": 2079,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\source_hashes_3b.json": {
+      "sha256": "787d8462dd550254d4af930d5da2bfd22d258abeb5ddca6a480f58a4c53087b5",
+      "bytes": 1076,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\tests_after.json": {
+      "sha256": "52fdf1968f125f49e18147c08400c43636ac487f8f4774aaa8ba7ea0419b70c5",
+      "bytes": 563,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\snapshots\\tests_before.json": {
+      "sha256": "dab22dfdf4c4bd23931a7b16764407387302eb00621b69ff93d1b8cf308d28c6",
+      "bytes": 564,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\binding.py": {
+      "sha256": "75578ef749396a4dacd44377355af53d6898d735323ed3eaf381a02eb9ce531a",
+      "bytes": 12307,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\collect.py": {
+      "sha256": "50e2ad9bc3d8330e7ecb79d850ecc38e2cf2b94391b79d18145442b086e45d80",
+      "bytes": 5527,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\common.py": {
+      "sha256": "ae2bbbe5e95a4e38c819482b36755a3a3c58f2dc7d703bf78afbed99ba117473",
+      "bytes": 3662,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\comparator.py": {
+      "sha256": "12389cd0f05a4cccbbf4a0d4d4265ba5713539430b5b2e5ba18cc58fd33c1908",
+      "bytes": 4925,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\core.py": {
+      "sha256": "62f1b83aa07da38a4141e4cb87ea272cad836329c8f5ea491fb49f44cbb7d8bf",
+      "bytes": 5164,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\diagnose.py": {
+      "sha256": "7269376ddcf1f9499a1f98201acc1a24066ad291ddfad4b8e2065807b8cb7bf3",
+      "bytes": 5110,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\events.py": {
+      "sha256": "dd68fe5c463a5d2c94877a517ab33d9fa69a08aed0e741c45a71009d74d27c84",
+      "bytes": 5436,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\freeze.py": {
+      "sha256": "a9517c00d2558bc6ac9ba4386c7989784323749a3823f7f07c735b597292446f",
+      "bytes": 2513,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\gates.py": {
+      "sha256": "0c2977e4c6c2d203872488ad38a5f91d220ba2934fb8231378433f002ef254ac",
+      "bytes": 2583,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\inventory.py": {
+      "sha256": "fd7ca641bbae820b10b75db61707475bb89153158a204bf080a918c1b52c190e",
+      "bytes": 5690,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\normal.py": {
+      "sha256": "cac482e618e7b62754a6bbe696168701dbafd7c6844ee6956af7b7271509d93c",
+      "bytes": 9971,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\prepare_fresh.py": {
+      "sha256": "3d9d1f2ce335f46d83e3967183d11097e4072a5e395d753033fd11efe87facbd",
+      "bytes": 878,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\protect.py": {
+      "sha256": "16f450878cb5f0ff2d3d2f18c670adb53b8fb486cbdbee002b674bb79e160a6c",
+      "bytes": 3427,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\record.py": {
+      "sha256": "937b2011962aeaf099a8509d80c0e228b3adeb94362412781f4a818c2af215d1",
+      "bytes": 8091,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\report.py": {
+      "sha256": "be93407876c57d59006cb4e74d7d63c984c94217520f00caaec931623c1e91af",
+      "bytes": 22314,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\reproduce.py": {
+      "sha256": "8f470e4f44e43dc0fd98826ebccf719aa51028151783ff468981bb4af399824c",
+      "bytes": 7170,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\seal.py": {
+      "sha256": "9d1824919e552c29d436aebba60bc84bea00788f6834b0e586f383a48f4e6ce4",
+      "bytes": 2910,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\start.py": {
+      "sha256": "0abf062e21643c3a63fb71177a55ca4348e7ecef57fa8b337665cd83280a68f6",
+      "bytes": 484,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\test_run.py": {
+      "sha256": "86693ae947ab2c407c7b5d610034b3d8fc1e007eea89c49417de7c92468f1011",
+      "bytes": 607,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\src\\ties_diag.py": {
+      "sha256": "270918bfd56db3c37dec388d4a56815d62957bb71f57ec9638fdcb5205570017",
+      "bytes": 8049,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\tests\\test_protocol.py": {
+      "sha256": "ea424f63c833c51fb302e4305e5099ef542d2d98ce7dd340606bcd6078eb10af",
+      "bytes": 2965,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\tests\\test_readback.py": {
+      "sha256": "2ea86e5413fba9beea87a3f64fff377dae48dec2833834ede0449fce7ba4fa65",
+      "bytes": 5017,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\tests\\test_ties_diag.py": {
+      "sha256": "e5eb0140eb89486c826034aa9c856e6047158b6e81e951568fa5b2d793b3c1fc",
+      "bytes": 2936,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\ties.csv": {
+      "sha256": "7b529fff01b93758ee7237653ccff957d340fa9ce09830580ebe9622b643a758",
+      "bytes": 14507,
+      "role": "P0 original receipt"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\delivery_files.json": {
+      "sha256": "1d6e87d5a1b70a57b6a10f243c288cf067fd9d3c8f3df6adea4df71b06387af1",
+      "bytes": 29896,
+      "role": "P0 original inventory"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\MSCAD_P0_Residual_Fusion_Codex.md": {
+      "sha256": "d8ff126abb8d092f66e806f1947777d0011a6b43cc3c36aa1e9298510799762a",
+      "bytes": 30328,
+      "role": "prior P0 only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\02_collaboration\\run_innovation3b_tail_fusion_final.py": {
+      "sha256": "74ad66081ee0f120c735034ec7ed132c18fb22566c91b33c265d243705446191",
+      "bytes": 28251,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\02_collaboration\\run_swat2015_final_unified.py": {
+      "sha256": "d9c1bb5d9fe2ac4abc0e15d73ac5374362bf669e79c12ec85151e0ac59a4e797",
+      "bytes": 26237,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\02_collaboration\\run_hai21_final_unified.py": {
+      "sha256": "90a22e79c9f408f8a8cc9b9353bf117c4346a1d577afd2a8919225173230fd9c",
+      "bytes": 30121,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\03_ablation\\run_innovation3_a2.py": {
+      "sha256": "ff9110f323ccddb6e2e9bb51bc0395ff09dfe7e685b70bd2d2d3537b9dd71b6b",
+      "bytes": 21600,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\03_ablation\\run_innovation2_a1.py": {
+      "sha256": "f54baf90cc1a9258b9b743fa5b0162df0863bf33431506eee5269da7ce871675",
+      "bytes": 46104,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\04_multiseed\\run_stability_p1.py": {
+      "sha256": "381ab0c397bc1e61987d9d98f8340242824394f7a5a05eee7cd8e284d136446d",
+      "bytes": 52692,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\05_efficiency\\run_efficiency_e1.py": {
+      "sha256": "769f862afa9d1055d92ffe3708cf0c201f08d7675ad1ce5f10c1cd650b550396",
+      "bytes": 15098,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\00_audit\\recover_e2_r1d_artifacts.py": {
+      "sha256": "d06e98948250bed39a75c289d586cc539084f3d1932652fab545e9b5ca9f7904",
+      "bytes": 33234,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\run_validity_p1_v6.py": {
+      "sha256": "f5c264cd06460ed267c9b096a99c76e0fbe3fe5c4da8c802bdb26c7dcfb77ca3",
+      "bytes": 18243,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\real_v6.py": {
+      "sha256": "3613e1e64306e871a342c66d2c61f4ccc233e3b39b620b25e1c2a109ca455a24",
+      "bytes": 14026,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\real_helper.py": {
+      "sha256": "cc77fa126ba635db70db8e0fd152f64374287c7ec9335fa89c7279ea896f4465",
+      "bytes": 19226,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\stats_v5.py": {
+      "sha256": "561ac105d5774b560cceb072da731bfcb69a7f81dd32bda223670e98223e287e",
+      "bytes": 4945,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\evaluation_v5.py": {
+      "sha256": "7ceee62a74bb796367e0315cf896d180b7c978e10a72aca746405de20d901fc3",
+      "bytes": 8027,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\02_collaboration\\run_wadi_b1_external.py": {
+      "sha256": "80b150b77400f8f12dcabbde60336d575c618104c97aedbc0b7cbe73e71d3d9d",
+      "bytes": 43629,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\02_collaboration\\run_hai21_b1_real.py": {
+      "sha256": "33bbb9afb3073324d1dfe7cc5e3c4afe72ce8b1331d3f286b66b919232a2da41",
+      "bytes": 32265,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\normal_v6_gate.py": {
+      "sha256": "b1b60316fb1a23b56c855e132e73694fa801522939f21f7a09ab6496081a9915",
+      "bytes": 5171,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\data\\transforms.py": {
+      "sha256": "853e5c9500ce980ed6f9f6886ab30f04406accfae657b63184db41c2e92eed61",
+      "bytes": 2223,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\data\\swat2015_official.py": {
+      "sha256": "1aa999b48f776efd1793cec89c083b78cfbd8c569f07f7c60bdd4ed196745163",
+      "bytes": 14693,
+      "role": "read-only definition"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\dataset\\hai\\hai-21.03\\train1.csv.gz": {
+      "sha256": "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9",
+      "bytes": 30651421,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\dataset\\hai\\hai-21.03\\train2.csv.gz": {
+      "sha256": "c330af06a24f5fe3df864dddc0e9cbbbfd27db2e005bd32dc8ab3eb2ab356337",
+      "bytes": 31430645,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\dataset\\hai\\hai-21.03\\train3.csv.gz": {
+      "sha256": "de09120c617bad5f4f3cab86705137fe7ced4b1123fb67ffdf67fd645f3d1b8f",
+      "bytes": 67961579,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_a0_audit\\variable_schema.csv": {
+      "sha256": "bc6467c03b645a214e26b8c843fb8081eb74c6d4dca45efbe7cb234079f89bc7",
+      "bytes": 6999,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_a0_audit\\process_groups.csv": {
+      "sha256": "c1d5c08717d0934908ba580b631237ce82ef489fb9c5786fe16312af908dbb0f",
+      "bytes": 988,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_final_unified\\dual_targets_unified_frozen.csv": {
+      "sha256": "a78e820567eaa15dd5a0cd2a9f6491d04102c0a50732a4de7aa918f1b20be5bb",
+      "bytes": 22366,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_final_unified\\thresholds.json": {
+      "sha256": "c32a27222b0a0a61bbd3cb027e7ad40daff834d0d69ec3a67a94b1c70a986a15",
+      "bytes": 433,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_final_unified\\global_metrics.csv": {
+      "sha256": "013657fdd213bcc54b38c93f04f9cd8ee03fa540ad25f764e26264b221998bf6",
+      "bytes": 549,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_final_unified\\manifest.json": {
+      "sha256": "93003614031564dd3e76d470e6f8fb8437546c0c656e97ec93813af175905b30",
+      "bytes": 10830,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_a0_audit\\attack_events_50.csv": {
+      "sha256": "e1b05ec4197e424df182610bf36c32cf55aa7bdcb12bdc65237ca17b5ad947fd",
+      "bytes": 12893,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\controlled_helper.py": {
+      "sha256": "0f98b445d8793029a588d3164a345106a01fa125aae9bb1443cc15df6f80c575",
+      "bytes": 13749,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\comut_helper.py": {
+      "sha256": "a5bffd1b843480d74d3889df92b55d9d17e0b7573c887745a1001ac3ffba27ec",
+      "bytes": 10688,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\audit_stats.py": {
+      "sha256": "4ff423feddeaf637335e029f2882374ce748bc0d1a72721f39ae833aadf2ab5d",
+      "bytes": 9286,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\provenance_v6.py": {
+      "sha256": "d6da093a439cac293ed597d8b9ae87817056b49ad0ef20970bbc8c296902b712",
+      "bytes": 2830,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\controlled_v6.py": {
+      "sha256": "7f37fc7db02fb90a67fc93f2f9422f7981b71c42fceb6afa30dd2b58e888030b",
+      "bytes": 6215,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\verify_v5_inputs.py": {
+      "sha256": "b57e6854c6f5dc3ca312aca18a13d2372f5bbe0f6874bac85bc56858689acfdb",
+      "bytes": 7478,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\format_v6_report.py": {
+      "sha256": "e14e4625a5431a4b3aa8498d3432a907185b0a7b1ed57e33f9b587b653804307",
+      "bytes": 3750,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\scripts\\thesis\\06_validity\\validate_v6_artifacts.py": {
+      "sha256": "adedc15290fcee304e61239d02fb7d7de097b232314773080aea9a856912bded",
+      "bytes": 5389,
+      "role": "v6 declared input"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\manifest.json": {
+      "sha256": "e6e9e4702bdb335a258bc6e316a434aa41b825c1fd2f03e5829dd4c3053e682b",
+      "bytes": 3228,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\innovation3b_summary.json": {
+      "sha256": "bae766bcd80a014bbf78b79a4d8c98056c4beb0d2f8a7c862c19a047717930b5",
+      "bytes": 6874,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\cross_dataset_metrics.csv": {
+      "sha256": "dc505b35dffefceae971bbc8f7a03fdd75b02f2819a435ec903e5c6ed8cb3795",
+      "bytes": 2118,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\hai_event_metrics.csv": {
+      "sha256": "e3fa3aa45787e3c0bca87037bca617991edab8f5351d6dc0e0af14844e525b3a",
+      "bytes": 7921,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\branch_dominance_test.csv": {
+      "sha256": "cef57fd4c8377233705b4978a6c75ad4aea6bde0c1b41a8a3afbb4f425e6603c",
+      "bytes": 849,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_a0_audit\\file_manifest.csv": {
+      "sha256": "32c0c60eaa106469fa5652901ff5a12b62d82c463e299f63628bda045a384e16",
+      "bytes": 1960,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_b1_real\\high_collaboration_events_frozen.csv": {
+      "sha256": "cf18da4e5cb64b134fd8e2b54fcc8be34db2e5c195f3296b1f96cc116f401d48",
+      "bytes": 2931,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_tables\\table_1_strict_baselines.csv": {
+      "sha256": "164e27d8c4e83d8e33a56392a974418e8a325b24cc223d3228c48b1ea55af6d8",
+      "bytes": 1867,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation3\\fusion_event_summary.csv": {
+      "sha256": "20ae5f22febc4f4c781c2a7a8aae0664332f98022b3cea923073160ac32c7e1a",
+      "bytes": 1156,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_efficiency_final\\manifest.json": {
+      "sha256": "ee1ca1409fd90365c500c493a2a12470966dfc9c988465645203b37fb085c48c",
+      "bytes": 2977,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\manifest.json": {
+      "sha256": "bbf1738254a9ea027763a6909a7fff8b4863dcc8e4103cc58c6d4a3e18b74376",
+      "bytes": 24627,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\metrics_main.csv": {
+      "sha256": "9290fab64cc2bb5e038b775d7c8e29457ab6b7690a956d589e242b3be151f696",
+      "bytes": 2121,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\replay_check.json": {
+      "sha256": "0d3058a4c3b6a498f88837679d7cd3c5fdd96344fd4a5f470a552660a0b3667a",
+      "bytes": 93351,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\normal_stats.csv": {
+      "sha256": "1abb4803dd2905f288d94a19b55473c9830248cb11e6fe7f71c8bf1f6153d55b",
+      "bytes": 178284,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\normal_stats.sha256": {
+      "sha256": "64478ffbc872d8f1805d54256ad3a2f8b89a9363be3988bed59c09a683bf12a5",
+      "bytes": 114,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\REPORT.md": {
+      "sha256": "614e0a188fc17167a9e7c3a7a3de037195c39a19aec6709fa9bee3427031e9fa",
+      "bytes": 9551,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\sensitivity_skill_only.csv": {
+      "sha256": "cd81537d466f0d9e2ab7aaccff8cb51c2e29bbfdceaebc14a288e9739a18ca2a",
+      "bytes": 800,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\artifact_validation.json": {
+      "sha256": "38aa41f08d6a0e3ce9cb21ec8b0b7df346311a9d38428ed32cc7cac38bc0e5e4",
+      "bytes": 7272,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_hai21_final_unified\\event_metrics_50.csv": {
+      "sha256": "7fa6689d0516e068f463881edf40eba1260f15ed062fa5e480e1b9441bbc9cfa",
+      "bytes": 6313,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\shared_source_hai.json": {
+      "sha256": "50796ab885db0963fdc15b915d597dbfcd926cd14876c6a6b926caf25110ef8f",
+      "bytes": 42096,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\normal_reference_hai.csv": {
+      "sha256": "b46868b8787aa919ed0e3fce5f76892d12944b5fec3730e5b674bb05108bd442",
+      "bytes": 89336,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\scores_hai_S2.parquet": {
+      "sha256": "b938fa3ec17358dae1d07b2832c0a9237712fcf3b22d20166114d9e7a4db3b94",
+      "bytes": 8619166,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\scores_hai_S3.parquet": {
+      "sha256": "faafede7566b22ca85321a3b3687276dab4648fd1384b4836d68dd00a7465413",
+      "bytes": 8619703,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\events_hai.csv": {
+      "sha256": "bd8316ae21b03bf8e8e0e717a406c8012a187ea965f7a4f3a3c7a0838e2f14dd",
+      "bytes": 7181,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\per_target_scores_hai.parquet": {
+      "sha256": "9233884dbda5894b5557697be576590c40bd098fbcd5a85545f5dc820ce25e22",
+      "bytes": 532192649,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\shared_predictions_hai.npz": {
+      "sha256": "59c0191f2670f8b0408b84e45ed276807a0dbb4e0ebd8a9aa67c0c9732f4b674",
+      "bytes": 925503472,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\replay_hai.json": {
+      "sha256": "7def1da77b96d8d88c6094d2735d66cc2818c945a2c19fdf7bbab1f38f7de23f",
+      "bytes": 58470,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\archive_difference_hai.json": {
+      "sha256": "71c82885b1fa6431bc20ed8ee1f9f40cc3a32d5aed5b950db56f10ee97d8f24c",
+      "bytes": 7508,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\checkpoint_reference.json": {
+      "sha256": "d5ff8b38d9914919a94cad78f11ebdbe344c3eae963f528b829b42fc4b9ef709",
+      "bytes": 291,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\event_metrics.csv": {
+      "sha256": "37ae4e5421ae336b0a46012b7be3be67cc293bc6e28d2c6041775e57404edd88",
+      "bytes": 3111,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\feature_order.json": {
+      "sha256": "21678716f2d58b3cacdc11007e506a28265f3a1275a59d6153fcc118c8dfb3df",
+      "bytes": 1461,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\manifest.json": {
+      "sha256": "9e4a973edbbceaa96b513eac105b6745a875836a03111f03b695e4dc8c6e1a39",
+      "bytes": 1429,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\metrics.json": {
+      "sha256": "8312b07f6d47bb8c1bc4b0842e616e7aba710c331d8e9c82a909c7e3d88c6ee6",
+      "bytes": 705,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\protocol.json": {
+      "sha256": "1818ea5894b8754201eb4bc28654f4b6870f025ad21ccdc5991914578837d5f6",
+      "bytes": 2662,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\scaler.npz": {
+      "sha256": "6b40ccf33bfc66e1bdc4725d866c5f2598150dfc525a5f7a2f05d905dce14402",
+      "bytes": 3127,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\scaler_provenance.json": {
+      "sha256": "c7a751ed0514166bf5eef55fb05905fcee5dcfb7e4528e7aced2fe42c4b2ea40",
+      "bytes": 442,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\test_raw_scores.npz": {
+      "sha256": "f6e7965335b42ee01534be02971d63199482200a36756228422d37b4c008c94b",
+      "bytes": 2234166,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\threshold.json": {
+      "sha256": "1dbb98fe344efcd5f879116bf8e346c045fba037e9bd05998147baa6b01a76d5",
+      "bytes": 140,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\rec\\seed_1\\validation_raw_scores.npz": {
+      "sha256": "978cfa39004b943ee561b8e1084be5bcfce97d1f382b0727a86fc42f7e54164b",
+      "bytes": 749875,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\tail\\seed_1\\calibration.npz": {
+      "sha256": "925498d5ff90808221ce72fcd624b2d9fa9dbc8eb0a9b57648f67b5545725702",
+      "bytes": 783676,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\tail\\seed_1\\event_metrics.csv": {
+      "sha256": "3799a9a2840a0c32aed8cca1f36ab251acfe6b5038bc40c4cfcdea64a5844123",
+      "bytes": 3051,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\tail\\seed_1\\manifest.json": {
+      "sha256": "e4262d6f437e2533a8c606c1d8e271e5d08d9ded11d659cdfd2c79997764e31a",
+      "bytes": 1482,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\tail\\seed_1\\metrics.json": {
+      "sha256": "ae6e74c36086c113c2f6d7056809f71d3e3428939ba2b19a7158f15d742c0b98",
+      "bytes": 593,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\tail\\seed_1\\test_tail_scores.npz": {
+      "sha256": "0c2e44b12bb80d027b821de2a99dc00be3aacb0e2d06e8a5f0f0898b11005c94",
+      "bytes": 3374526,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\tail\\seed_1\\threshold.json": {
+      "sha256": "cef6c4c428c58fc5b2e9a7bd191a607ba02370a2835cd5b1fc3e35f74ea7613c",
+      "bytes": 469,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\hai\\tail\\seed_1\\validation_tail_scores.npz": {
+      "sha256": "8c887ec37ab41aa5c84705734092f61c6ce7a27e7caf0b9bf41ba04b7f34c15d",
+      "bytes": 644140,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\hai\\stage_D_scores.npz": {
+      "sha256": "f3c2f6a1387b5d6c817f66fcc9b9e293e15624999062081527509dd13ae21cb6",
+      "bytes": 11517148,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d3_gate_decomposition\\hai\\stage_D_manifest.json": {
+      "sha256": "306a3154938b4fd1475911d64af34125f1cc58a79bee308b8acd9b9e2f9d74fc",
+      "bytes": 8917,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\validation_scores.npz": {
+      "sha256": "62972e54ed1f084da74daf61b0e9cfc6025008f07ea6e203d46d8b84a24835a4",
+      "bytes": 165075822,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\test_scores.npz": {
+      "sha256": "c3b42b6e6ba53885364458bcb938324319c9bf930eecf249b1801c3c50dbe986",
+      "bytes": 369960310,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\calibration_stats.json": {
+      "sha256": "3f085abb6c92f04c7beeb2cb466c7c9aa18216ccad898d68971ceb81dd50b69e",
+      "bytes": 5217,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\manifest.json": {
+      "sha256": "d2b69ac02df26a4e323400ec263927aa6374e70cf0ee68c1b2a4aff6ef8b1fbb",
+      "bytes": 9392,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_efficiency_final\\hai21_tail_calibration.npz": {
+      "sha256": "5b1cbfb89be485a9586e3a90d00277c793a5aa1b414d81d5a566107a34562f51",
+      "bytes": 1474858,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation3\\hai21_fusion_scores.npz": {
+      "sha256": "4526abcec548c88835be3fa2a53490dddb3222afab2c95aaee86c102eb327f2a",
+      "bytes": 16470830,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\ours_rec\\test_raw_scores.npz": {
+      "sha256": "2bf80551643300bee33580f6db2c77c83c8d3499d122d12240bfa5df8fc18502",
+      "bytes": 2899687,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\ours_dual\\test_raw_scores.npz": {
+      "sha256": "35e88f8f01255213c9559ad25adce154b8e083e682a139045c12a7e390b826d4",
+      "bytes": 4363620,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\hai\\ours_tail\\test_raw_scores.npz": {
+      "sha256": "5d6a1194a3e41cc5ac1647f5c613716d27202e8d59c301f172a5bc6dd34c6714",
+      "bytes": 4039835,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-github\\docs\\thesis\\evidence\\thesis_tables\\table_1_strict_baselines.csv": {
+      "sha256": "164e27d8c4e83d8e33a56392a974418e8a325b24cc223d3228c48b1ea55af6d8",
+      "bytes": 1867,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-github\\docs\\thesis\\evidence\\thesis_ablation\\innovation3\\fusion_event_summary.csv": {
+      "sha256": "20ae5f22febc4f4c781c2a7a8aae0664332f98022b3cea923073160ac32c7e1a",
+      "bytes": 1156,
+      "role": "P0 archive or prior evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\ridge_state.json": {
+      "sha256": "bbfb0acac560a9e2700da2ee84537ecdee00e00a25d36644ccc38378538d8bd3",
+      "bytes": 31942,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\ridge_state.npz": {
+      "sha256": "9b5e7dbf85d7102d8faf461a3c8762b00a69396b4035d3270730fc7fdd2e88ac",
+      "bytes": 144658,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation2\\d2_no_gate\\hai\\target_list.json": {
+      "sha256": "5f9b73803b65f8ac9fdbb4f357b54fe029c0647dac051578a868cc643cf32663",
+      "bytes": 73559,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_efficiency_final\\hai21_dual_coefficients.npz": {
+      "sha256": "dbb880c33bd42babf227a07a0728f2ec0a3453a89a1e430f881cd10e82833ce6",
+      "bytes": 594324,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\input_integrity.json": {
+      "sha256": "4e944fa83ea7c1a2eb078c00748d36dbb5ef14f00e2743542f6fad1d75147833",
+      "bytes": 55472,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_validity\\p1_residual_controls_v6\\normal_statistics_v5_comparison.json": {
+      "sha256": "f0c96e7d15a870e5825da02e4293e03bae8e6dbd9377555b98ca4cf2ee393904",
+      "bytes": 4378,
+      "role": "candidate or binding evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\ours_dual\\provenance.json": {
+      "sha256": "8c7157dea43545824b4a235da1b8051cce2f044f2700708c3f3ecc0b39a5d8ad",
+      "bytes": 1259,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\ours_tail\\provenance.json": {
+      "sha256": "40632ec6d6526b9f23b8a147a3c3c86fd25eb25deb347ba459cd9d241bbb7247",
+      "bytes": 992,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\tail\\seed_1\\manifest.json": {
+      "sha256": "bc9f05fb8467b4086c245e2dd6d1355ba5d748c726f48560be1623926b10dd74",
+      "bytes": 1481,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\innovation3\\manifest.json": {
+      "sha256": "081db2c8c59cfb12fc0445dfb096bc4176e70a81d03cf409250db3c388f43da7",
+      "bytes": 9835,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\fusion_gate_results.csv": {
+      "sha256": "5ae448e9947373a56924dcce2b7c50797d829f52493c995eb1a6a952dbbd1c84",
+      "bytes": 229,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\old_vs_tail.csv": {
+      "sha256": "64313f7c25cb99ff52cb5eb1c68e0cee71efaa259b3c099787ecb6a38965c47f",
+      "bytes": 481,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\swat_event_metrics.csv": {
+      "sha256": "6c10c1084fabcd52bda2b23d4326015d92859f548cd2fcaa985641f1e8beaa7e",
+      "bytes": 4978,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_innovation3b_tail_fusion_final\\wadi_event_metrics.csv": {
+      "sha256": "8e72791b391e3579cae3bb8c001cb45fa58a262219d457d14fbd8cf3da46d0c1",
+      "bytes": 1903,
+      "role": "3B archived evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\input_manifest.json": {
+      "sha256": "2531e496588afc90ca493e181b3eb4d5c44671246d55a0eda8b1744c47e35ba0",
+      "bytes": 49199,
+      "role": "preflight metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\snapshots\\archive_inventory.json": {
+      "sha256": "aeeb236bbf77f49e467e1c3c65f66e39cb1cfe0a4fcebc659b3577e352e4f66c",
+      "bytes": 19997,
+      "role": "prior archive search"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\normal_freeze.json": {
+      "sha256": "91023d2344c6aacfffc56d6b4bdd3c1b795e27ce092d300315c92cbf52aa578f",
+      "bytes": 10354,
+      "role": "preflight replica, not historical evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\hai_normal_only.npz": {
+      "sha256": "78ad3c3e466acaaf7cd7a0e2389b7434bc3bc7ba0b0d68b27a6c568a6a3d14d1",
+      "bytes": 22104116,
+      "role": "preflight replica, not historical evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\normal_stats.csv": {
+      "sha256": "23b4e3e872903c5acb2843459fb93cd86ca8d8d63c81e5423fcf50352e4cdf87",
+      "bytes": 20286,
+      "role": "preflight replica, not historical evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\snapshots\\01_coefficients.json": {
+      "sha256": "1433a1e92afad869cef7d08af9f63b2562529f8df79802e0c17c2d02013c4c74",
+      "bytes": 23355,
+      "role": "preflight replica, not historical evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\git_before.json": {
+      "sha256": "c0ffb392b1ca36f2d7dfbf586431291c66359f85adadd08e99745282d1355577",
+      "bytes": 15104,
+      "role": "preflight replica, not historical evidence"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\coefficients.csv": {
+      "sha256": "e2179f1e770994b589b8c5a4104f348f35793732563a6526b8e407115ba72bce",
+      "bytes": 16704,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\event_changes.csv": {
+      "sha256": "dafb530f34805e000e2ab17bf2c39fa4c058dc610be7a55fca07d262b939c52d",
+      "bytes": 1270,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\event_coverage.csv": {
+      "sha256": "62c2df64072d33799ca352cba225f89334c03f2aa894c0bac5adc6295222df66",
+      "bytes": 10505,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\event_pairs.csv": {
+      "sha256": "748fd589d0396d4ceffe4d9234109fa487ef27f7447dc2fe6b16d62b0e087fd4",
+      "bytes": 39334,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\event_summary.csv": {
+      "sha256": "77bf6677e4bde89a942c893f84da8416f24587d1e06f5b246fed6b929314d4aa",
+      "bytes": 350,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\fusion_comparison.csv": {
+      "sha256": "ece04727dd3afa36311499a5d66ae8923b984d72e92b38d466a27a4c1f664147",
+      "bytes": 1136,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\fusion_event_pairs.csv": {
+      "sha256": "bb36d912438a8c3487b2cd1795d6bc9ca855be3c0bb47ee7a8370f4205b634c8",
+      "bytes": 13257,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\hai_comparison.json": {
+      "sha256": "a8c6db33c4a750322dbda19ebdac18f95d95772707de5d95063d7d538e609010",
+      "bytes": 5580,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\metrics.csv": {
+      "sha256": "686036923839e2b6f4ef7f689cce4ea36b6178ac8c335a85aeec6d4a9eafa4c2",
+      "bytes": 820,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\replay_check.json": {
+      "sha256": "7148b8328d32366501344773867b1ed6bbbfb26b6572a43b90c86f0493f6f399",
+      "bytes": 87999,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\reproduction_checks.csv": {
+      "sha256": "b8d9aa04269704ae80e9bcaee266fd4061ae8ed44f6d73e0f1a75eb903731531",
+      "bytes": 30167,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\run.log": {
+      "sha256": "d4827df6ca52be618415408b92155191108bd956bd6544f9527553818d56a601",
+      "bytes": 2353,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\swat_archive_audit.json": {
+      "sha256": "910a2e9b2ca65ea7b1d6d25bb245075af98b3b6bbf98b7d101a9b4719c8b6f15",
+      "bytes": 8576,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\swat_code_paths.csv": {
+      "sha256": "b97d684b8b242cbf8d9355fea2ae33db116586d00bd59ff34f901387cea7b791",
+      "bytes": 1468,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\snapshots\\02_normal_statistics.json": {
+      "sha256": "315ef444c897219114a79bc14b3c1908e17ec0adf7f770af493057316d32afde",
+      "bytes": 221,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\snapshots\\tests_before.json": {
+      "sha256": "f6d41adaef60baa6d820180cce5f05079203198bfbd882a54050c78e5368f469",
+      "bytes": 793,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\src\\base_r.py": {
+      "sha256": "7ad0ddd4a276da7ac4dd90a5fe182d0cadc789efa53b7f227b2e788d82d7096a",
+      "bytes": 4156,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\src\\compare.py": {
+      "sha256": "51ba4ed1d4ed8c6ba38cb00643e04cf3bb8a6f1fe44d36fb71120333db1151bb",
+      "bytes": 5127,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\src\\hai_gate.py": {
+      "sha256": "7f0ab43bbbf758ca41fc593fde6e21426b6ef59f46bdc75c6ba992ca8259df0e",
+      "bytes": 4393,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\src\\recover.py": {
+      "sha256": "36966a3db8d56e15d9aebe2c41a8c747147df56fdf40080bbf583d93bafb97ca",
+      "bytes": 13191,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\src\\sources.py": {
+      "sha256": "0da32d29977889885d69b9d07f666c35dd136732f4c152a6faa81de5946fbf68",
+      "bytes": 5135,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\src\\swat_audit.py": {
+      "sha256": "f653a40ec0d377f25fe3af5e21ae3e3ed2303aedffd3f6a4811a66415d72afe0",
+      "bytes": 3012,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\src\\testsuite.py": {
+      "sha256": "b24d1484d04b00c20f896806280bced6bd661bf8ea9f0a87932fa308b0da3cc4",
+      "bytes": 739,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r\\tests\\test_recovery.py": {
+      "sha256": "b04d72735bcd6f5e25e81fc7517c9b87fb0b845c540a1fd785af3697bb129ca2",
+      "bytes": 2245,
+      "role": "protected preflight file, excluded as a scoring source"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_154541_p0r\\protocol\\MSCAD_P0R_正常期S2恢复与复现排查.md": {
+      "sha256": "d72f06e6705cf3b30242f3820e8f6245a236520888e04a7c587e80e2ee978429",
+      "bytes": 15446,
+      "role": "P0-R instruction"
+    },
+    "%USERPROFILE%\\Downloads\\MSCAD_P0R_正常期S2恢复与复现排查.md": {
+      "sha256": "d72f06e6705cf3b30242f3820e8f6245a236520888e04a7c587e80e2ee978429",
+      "bytes": 15446,
+      "role": "P0-R instruction"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\ours_dual\\dual_reference_reconstructed.json": {
+      "sha256": "c195c4426f9f36a19ec0e86b1abc0ef4c9548ae42bf0509c1495b94f3ef18a9f",
+      "bytes": 1007,
+      "role": "reference or metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\hai\\ours_dual\\dual_reference_reconstructed.npz": {
+      "sha256": "cb7624392dc4f4eb0a55add1a37280bb67838e2d578a42a342710ff2dad10c55",
+      "bytes": 3409,
+      "role": "reference or metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_ablation\\ablation_git_inventory.csv": {
+      "sha256": "fea7841bb393efaef95b45d4e4fbbff3e2f63381529d59c4e9ebaa4b9a86e9cf",
+      "bytes": 32223,
+      "role": "reference or metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_stability\\swat\\rec\\seed_1\\scaler_provenance.json": {
+      "sha256": "6a7ba592fd9e78a2556bb310f473a5ff764275c3c5eb5c47732415e643da9ca0",
+      "bytes": 625,
+      "role": "reference or metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_midterm_s1\\cache\\cache_manifest.json": {
+      "sha256": "aceb64295407ee51c91a99e55e6eb28c26a8bd354f5426bba44aac431fffe5ae",
+      "bytes": 3679,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_midterm_s1\\a0_rec_baseline\\scaler.npz": {
+      "sha256": "b90abe2421d2632d13a0848ba2a93ee0a2b850d3b364f8077ceb2eb45766f239",
+      "bytes": 2672,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_t25_swat2015_protocol\\segment_manifest.json": {
+      "sha256": "d11182b5b73ff23536af028b99e8ce9256ca3e8bbf890dcc0d1f10370343b30f",
+      "bytes": 1235,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_swat_final_unified\\dual_targets_unified_frozen.csv": {
+      "sha256": "af9f9aac9cb8b369015a94d4b88a4729d817c219d305eb3276050c5d33ad31bf",
+      "bytes": 4611,
+      "role": "SWaT archive metadata only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\ours_dual\\test_raw_scores.npz": {
+      "sha256": "f6a31375ce5df5684e6feaf5f4677cbb58311e6e1fee8bee5573ea76be6233dc",
+      "bytes": 4077261,
+      "role": "SWaT hash only"
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\raw_scores\\swat\\ours_tail\\test_raw_scores.npz": {
+      "sha256": "4001a2dbfa9ac1cac7f8a955570198a8ce0fabed5d4b6cfc5d554701c2b82379",
+      "bytes": 2355116,
+      "role": "SWaT hash only"
+    },
+    "D:\\workspace\\python\\mscad-github\\docs\\thesis\\evidence\\thesis_diagnostics\\residual_fusion\\publication_manifest.json": {
+      "sha256": "3cfcc6ae77762c7289fbbde1ea1ee4f3bfe265ae9fae65f0224500e9d25d0475",
+      "bytes": 26051,
+      "role": "published P0 evidence"
+    }
+  },
+  "repo": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+  "source_reference": "a4640a3ed09b02fcd36eb791cb4adcdddce25b1b",
+  "prior_diagnostic": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0",
+  "user_scope": "HAI_NORMAL_REFIT only if no proven frozen coefficients. Test arrays only. SWaT archive/code only.",
+  "specification": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_154541_p0r\\protocol\\MSCAD_P0R_正常期S2恢复与复现排查.md",
+  "prior_preflight": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_153743_p0r",
+  "publication_commit": "b8be598c71d98f2032116d4500592f6b640f3eee",
+  "run_id": "20261228_154541_p0r",
+  "git_index_sha256": "EF3436268BE7E9E33238A936BD31D6485CB244336BABEDB521D5B7A427027994",
+  "before": {
+    "branch": "thesis-clean",
+    "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "status": [
+      "?? MSCAD_P0_Residual_Fusion_Codex.md",
+      "?? docs/thesis/ablation_a1_innovation2_results.md",
+      "?? docs/thesis/ablation_a2_innovation3_results.md",
+      "?? docs/thesis/ablation_a3_innovation1_final_findings.md",
+      "?? docs/thesis/ablation_a3a_innovation1_swat_results.md",
+      "?? docs/thesis/ablation_a3b_innovation1_hai_results.md",
+      "?? docs/thesis/ablation_final_thesis_wording.md",
+      "?? docs/thesis/ablation_git_boundary_plan.md",
+      "?? docs/thesis/ablation_gitignore_recommendations.txt",
+      "?? docs/thesis/ablation_p0_design.md",
+      "?? docs/thesis/ablation_tables_latex.tex",
+      "?? docs/thesis/baseline_b1_lstm_ae.md",
+      "?? docs/thesis/baseline_b2_usad.md",
+      "?? docs/thesis/baseline_b2_usad_normalization_policy.md",
+      "?? docs/thesis/baseline_b3_gdn.md",
+      "?? docs/thesis/baseline_b4_latentflow_2026.md",
+      "?? docs/thesis/baseline_b4_latentflow_2026_protocol.md",
+      "?? docs/thesis/baseline_b4_park_shim_2026_protocol.md",
+      "?? docs/thesis/baseline_b5_madtcn_2026_protocol.md",
+      "?? docs/thesis/baseline_b6_ccmtad_2026_protocol.md",
+      "?? docs/thesis/baseline_protocol.md",
+      "?? docs/thesis/chapter4_algorithm_source_audit.csv",
+      "?? docs/thesis/chapter4_draft_audit.md",
+      "?? docs/thesis/chapter4_final_correctness_review.md",
+      "?? docs/thesis/chapter4_formula_registry.csv",
+      "?? docs/thesis/chapter4_formula_source_audit.csv",
+      "?? docs/thesis/chapter5_algorithm_source_audit.csv",
+      "?? docs/thesis/chapter5_draft_audit.md",
+      "?? docs/thesis/chapter5_final_correctness_review.md",
+      "?? docs/thesis/chapter5_formula_registry.csv",
+      "?? docs/thesis/chapter5_formula_source_audit.csv",
+      "?? docs/thesis/chapter6_3_result_trace.csv",
+      "?? docs/thesis/chapter6_4_efficiency_trace.csv",
+      "?? docs/thesis/chapter6_5_result_trace.csv",
+      "?? docs/thesis/chapter6_6_result_trace.csv",
+      "?? docs/thesis/chapter6_7_result_trace.csv",
+      "?? docs/thesis/chapter6_part1_audit.md",
+      "?? docs/thesis/chapter6_part2_audit.md",
+      "?? docs/thesis/chapter6_part3_audit.md",
+      "?? docs/thesis/chapter6_part4_audit.md",
+      "?? docs/thesis/chapter6_part5_audit.md",
+      "?? docs/thesis/chapter6_part6_audit.md",
+      "?? docs/thesis/chapter6_protocol_registry.csv",
+      "?? docs/thesis/chapters/chapter4_dual_view.md",
+      "?? docs/thesis/chapters/chapter5_tail_calibration.md",
+      "?? docs/thesis/chapters/chapter6_experiments_part1.md",
+      "?? docs/thesis/chapters/chapter6_experiments_part2.md",
+      "?? docs/thesis/chapters/chapter6_experiments_part3.md",
+      "?? docs/thesis/chapters/chapter6_experiments_part4.md",
+      "?? docs/thesis/chapters/chapter6_experiments_part5.md",
+      "?? docs/thesis/chapters/chapter6_experiments_part6.md",
+      "?? docs/thesis/comut_d1_relation_diagnostic.md",
+      "?? docs/thesis/comut_d1a_alignment_audit.md",
+      "?? docs/thesis/comut_d1r_historical_relation_diagnostic.md",
+      "?? docs/thesis/comut_d2_pointwise_consistency.md",
+      "?? docs/thesis/comut_n0r_compatibility_reproduction.md",
+      "?? docs/thesis/comut_n1_historical_reproduction.md",
+      "?? docs/thesis/comut_p0_protocol.md",
+      "?? docs/thesis/comut_s0_sanity.md",
+      "?? docs/thesis/defense/defense_key_numbers.md",
+      "?? docs/thesis/defense/defense_risk_questions.md",
+      "?? docs/thesis/defense/defense_script_15min.md",
+      "?? docs/thesis/defense/defense_script_8min.md",
+      "?? docs/thesis/efficiency_e1_final_method.md",
+      "?? docs/thesis/evaluation_e2_literature_compatible.md",
+      "?? docs/thesis/evaluation_e2_r1_raw_score_persistence.md",
+      "?? docs/thesis/evaluation_e2_r1d_artifact_recovery.md",
+      "?? docs/thesis/evaluation_e2_r2_complete_literature_compatible.md",
+      "?? docs/thesis/evaluation_e3_2026_literature_comparison.md",
+      "?? docs/thesis/experimental_phase_freeze.md",
+      "?? docs/thesis/figures_src/dual_view_method_flow.mmd",
+      "?? docs/thesis/figures_src/tail_calibration_method_flow.mmd",
+      "?? docs/thesis/final_claim_audit.md",
+      "?? docs/thesis/final_comparison_tables.md",
+      "?? docs/thesis/final_contribution_structure.md",
+      "?? docs/thesis/final_contribution_wording.md",
+      "?? docs/thesis/final_experiment_findings.md",
+      "?? docs/thesis/final_thesis_outline.md",
+      "?? docs/thesis/git_artifact_policy.md",
+      "?? docs/thesis/git_commit_boundary_plan.md",
+      "?? docs/thesis/hai21_a0_dataset_attack_audit.md",
+      "?? docs/thesis/hai21_attack_scenario_catalog.md",
+      "?? docs/thesis/hai21_b1_rec_dual_fusion_real_attack.md",
+      "?? docs/thesis/hai21_final_unified_dual_view.md",
+      "?? docs/thesis/innovation2a2_stage_joint_lagged_dependency.md",
+      "?? docs/thesis/innovation2a_stage_local_lagged_dependency.md",
+      "?? docs/thesis/innovation2b2_a0_score_decomposition.md",
+      "?? docs/thesis/innovation2b2_relation_breaking_controlled.md",
+      "?? docs/thesis/innovation2b_controlled_collaboration.md",
+      "?? docs/thesis/innovation2b_effective_corruption_audit.md",
+      "?? docs/thesis/innovation2b_effective_corruption_audit_refit.md",
+      "?? docs/thesis/innovation2c0a_dynamic_dependency_signature.md",
+      "?? docs/thesis/innovation2c0b_comut_dynamic_dependency_structure.md",
+      "?? docs/thesis/innovation2d0_dual_view_comut.md",
+      "?? docs/thesis/innovation2d1_swat_controlled_dual_view.md",
+      "?? docs/thesis/innovation2d2_real_swat_dual_view.md",
+      "?? docs/thesis/innovation3a_normal_tail_evidence_calibration.md",
+      "?? docs/thesis/innovation3b_tail_calibrated_fusion_final.md",
+      "?? docs/thesis/method_figure_audit.md",
+      "?? docs/thesis/midterm_sprint_s4_oracle_diagnostic.md",
+      "?? docs/thesis/paper_figure_integration_plan.md",
+      "?? docs/thesis/paper_table_integration_plan.md",
+      "?? docs/thesis/paper_table_layout_draft.md",
+      "?? docs/thesis/pre_ablation_worktree_review.md",
+      "?? docs/thesis/rec_architecture_trace.md",
+      "?? docs/thesis/s6_swat_attack_phenomenon_audit.md",
+      "?? docs/thesis/stability_final_thesis_wording.md",
+      "?? docs/thesis/stability_multiseed_results.md",
+      "?? docs/thesis/swat_final_unified_rec_dual_fusion.md",
+      "?? docs/thesis/swat_pcc1_stage_local_consistency.md",
+      "?? docs/thesis/thesis_claim_risk_review.md",
+      "?? docs/thesis/v3b_controlled_validation.md",
+      "?? docs/thesis/v3i_innovation_collaboration.md",
+      "?? docs/thesis/v3r_selective_cross_only.md",
+      "?? docs/thesis/wadi_a05_missingness_binding_freeze.md",
+      "?? docs/thesis/wadi_a0_dataset_attack_audit.md",
+      "?? docs/thesis/wadi_attack_taxonomy.md",
+      "?? docs/thesis/wadi_b0_unified_dual_view_reliability.md",
+      "?? docs/thesis/wadi_b1_final_external_validation.md",
+      "?? docs/thesis/wadi_b1_rec_dual_fusion_external.md",
+      "?? external/baselines/CCM-TAD/",
+      "?? external/baselines/LatentFlow/",
+      "?? external/baselines/MAD-TCN/",
+      "?? external/baselines/plugin-mtsad/",
+      "?? scripts/thesis/00_audit/audit_comut_d1a_alignment.py",
+      "?? scripts/thesis/00_audit/audit_comut_n0r.py",
+      "?? scripts/thesis/00_audit/audit_comut_n1_historical.py",
+      "?? scripts/thesis/00_audit/audit_comut_p0_protocol.py",
+      "?? scripts/thesis/00_audit/audit_hai21_a0.py",
+      "?? scripts/thesis/00_audit/audit_swat2015_attack_phenomena.py",
+      "?? scripts/thesis/00_audit/audit_wadi_a0.py",
+      "?? scripts/thesis/00_audit/build_claim_evidence_matrix.mjs",
+      "?? scripts/thesis/00_audit/evaluate_e2_r2_complete.py",
+      "?? scripts/thesis/00_audit/evaluate_literature_compatible.py",
+      "?? scripts/thesis/00_audit/freeze_wadi_a05_protocol.py",
+      "?? scripts/thesis/00_audit/persist_e2_r1_raw_scores.py",
+      "?? scripts/thesis/00_audit/plot_swat2015_s6_representatives.py",
+      "?? scripts/thesis/00_audit/prepare_comut_n0r_compat.py",
+      "?? scripts/thesis/00_audit/recover_e2_r1d_artifacts.py",
+      "?? scripts/thesis/00_audit/run_comut_d1_relation_diagnostic.py",
+      "?? scripts/thesis/00_audit/run_comut_d1r_historical.py",
+      "?? scripts/thesis/00_audit/run_comut_d2_pcc.py",
+      "?? scripts/thesis/00_audit/run_comut_s0r_official_kmeans.py",
+      "?? scripts/thesis/00_audit/score_swat2015_s6_a0_validation.py",
+      "?? scripts/thesis/01_baseline/diagnose_swat2015_a0_oracle_f1.py",
+      "?? scripts/thesis/01_baseline/finalize_gdn_tables.mjs",
+      "?? scripts/thesis/01_baseline/resume_lstm_ae_hai.py",
+      "?? scripts/thesis/01_baseline/resume_lstm_ae_hai_exact.py",
+      "?? scripts/thesis/01_baseline/run_gdn_unified.py",
+      "?? scripts/thesis/01_baseline/run_latentflow_unified.py",
+      "?? scripts/thesis/01_baseline/run_lstm_ae_unified.py",
+      "?? scripts/thesis/01_baseline/run_usad_unified.py",
+      "?? scripts/thesis/02_collaboration/audit_innovation2b2_a0_decomposition.py",
+      "?? scripts/thesis/02_collaboration/audit_innovation2b_effective_corruption_refit.py",
+      "?? scripts/thesis/02_collaboration/audit_innovation2c0a_dynamic_signature.py",
+      "?? scripts/thesis/02_collaboration/audit_innovation3a_tail_calibration.py",
+      "?? scripts/thesis/02_collaboration/audit_wadi_b0_unified_reliability.py",
+      "?? scripts/thesis/02_collaboration/run_hai21_b1_real.py",
+      "?? scripts/thesis/02_collaboration/run_hai21_final_unified.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2a2_joint_lagged.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2a_lagged_dependency.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2b2_relation_breaking.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2b_controlled.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2c0b_comut_structure.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2d0_dual_view_comut.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2d1_swat_controlled.py",
+      "?? scripts/thesis/02_collaboration/run_innovation2d2_real_swat.py",
+      "?? scripts/thesis/02_collaboration/run_innovation3b_tail_fusion_final.py",
+      "?? scripts/thesis/02_collaboration/run_swat2015_final_unified.py",
+      "?? scripts/thesis/02_collaboration/run_swat2015_pcc1.py",
+      "?? scripts/thesis/02_collaboration/run_swat2015_v3b_controlled.py",
+      "?? scripts/thesis/02_collaboration/run_swat2015_v3i1_innovation.py",
+      "?? scripts/thesis/02_collaboration/run_swat2015_v3r_cross_only.py",
+      "?? scripts/thesis/02_collaboration/run_wadi_b1_external.py",
+      "?? scripts/thesis/02_collaboration/run_wadi_b1_final_external.py",
+      "?? scripts/thesis/03_ablation/build_ablation_final_csvs.mjs",
+      "?? scripts/thesis/03_ablation/build_ablation_final_package.py",
+      "?? scripts/thesis/03_ablation/build_innovation1_a3b_csvs.mjs",
+      "?? scripts/thesis/03_ablation/run_innovation1_a3a_swat.py",
+      "?? scripts/thesis/03_ablation/run_innovation1_a3b_hai.py",
+      "?? scripts/thesis/03_ablation/run_innovation2_a1.py",
+      "?? scripts/thesis/03_ablation/run_innovation3_a2.py",
+      "?? scripts/thesis/04_multiseed/run_stability_p1.py",
+      "?? scripts/thesis/05_efficiency/build_efficiency_tables.mjs",
+      "?? scripts/thesis/05_efficiency/run_efficiency_e1.py",
+      "?? scripts/thesis/06_validity/annotate_v5_stop.py",
+      "?? scripts/thesis/06_validity/audit_stats.py",
+      "?? scripts/thesis/06_validity/comut_helper.py",
+      "?? scripts/thesis/06_validity/controlled_helper.py",
+      "?? scripts/thesis/06_validity/controlled_v6.py",
+      "?? scripts/thesis/06_validity/evaluation_v5.py",
+      "?? scripts/thesis/06_validity/finalize_stopped_audit.py",
+      "?? scripts/thesis/06_validity/format_v5_report.py",
+      "?? scripts/thesis/06_validity/format_v6_report.py",
+      "?? scripts/thesis/06_validity/normal_v6_gate.py",
+      "?? scripts/thesis/06_validity/provenance_report.json",
+      "?? scripts/thesis/06_validity/provenance_v6.py",
+      "?? scripts/thesis/06_validity/real_evaluation.py",
+      "?? scripts/thesis/06_validity/real_helper.py",
+      "?? scripts/thesis/06_validity/real_v5.py",
+      "?? scripts/thesis/06_validity/real_v6.py",
+      "?? scripts/thesis/06_validity/run_validity_p1.py",
+      "?? scripts/thesis/06_validity/run_validity_p1_v5.py",
+      "?? scripts/thesis/06_validity/run_validity_p1_v6.py",
+      "?? scripts/thesis/06_validity/stats_v5.py",
+      "?? scripts/thesis/06_validity/validate_v5_artifacts.py",
+      "?? scripts/thesis/06_validity/validate_v6_artifacts.py",
+      "?? scripts/thesis/06_validity/verify_v5_inputs.py",
+      "?? tests/test_ablation_a1_innovation2.py",
+      "?? tests/test_ablation_a2_innovation3.py",
+      "?? tests/test_ablation_a3a_innovation1_swat.py",
+      "?? tests/test_ablation_a3b_innovation1_hai.py",
+      "?? tests/test_ablation_final_package.py",
+      "?? tests/test_baseline_protocol.py",
+      "?? tests/test_ccmtad_b6_protocol_audit.py",
+      "?? tests/test_comut_n0r.py",
+      "?? tests/test_efficiency_e1.py",
+      "?? tests/test_evaluation_e2_literature_compatible.py",
+      "?? tests/test_evaluation_e2_r1_raw_scores.py",
+      "?? tests/test_evaluation_e2_r1d_artifact_recovery.py",
+      "?? tests/test_evaluation_e2_r2_complete.py",
+      "?? tests/test_gdn_unified.py",
+      "?? tests/test_hai21_a0_audit.py",
+      "?? tests/test_hai21_b1_real.py",
+      "?? tests/test_hai21_final_unified.py",
+      "?? tests/test_innovation2a2_joint_lagged.py",
+      "?? tests/test_innovation2a_lagged_dependency.py",
+      "?? tests/test_innovation2b2_relation_breaking.py",
+      "?? tests/test_innovation2b_controlled.py",
+      "?? tests/test_innovation2c0a_dynamic_signature.py",
+      "?? tests/test_innovation2c0b_comut_structure.py",
+      "?? tests/test_innovation2d0_dual_view_comut.py",
+      "?? tests/test_innovation2d1_swat_controlled.py",
+      "?? tests/test_innovation2d2_real_swat.py",
+      "?? tests/test_innovation3a_tail_calibration.py",
+      "?? tests/test_innovation3b_tail_fusion_final.py",
+      "?? tests/test_lstm_ae_unified.py",
+      "?? tests/test_madtcn_b5_protocol_audit.py",
+      "?? tests/test_stability_p1.py",
+      "?? tests/test_swat2015_final_unified.py",
+      "?? tests/test_swat2015_midterm_s4_oracle.py",
+      "?? tests/test_swat2015_pcc1.py",
+      "?? tests/test_swat2015_s6_phenomenon_audit.py",
+      "?? tests/test_swat2015_v3b_controlled.py",
+      "?? tests/test_swat2015_v3i1_innovation.py",
+      "?? tests/test_swat2015_v3r_cross_only.py",
+      "?? tests/test_usad_normalization_policy.py",
+      "?? tests/test_usad_unified.py",
+      "?? tests/test_validity_p1_stop_guard.py",
+      "?? tests/test_wadi_a05_protocol.py",
+      "?? tests/test_wadi_a0_audit.py",
+      "?? tests/test_wadi_b0_unified_reliability.py",
+      "?? tests/test_wadi_b1_external.py",
+      "?? tests/test_wadi_b1_final_external.py",
+      "?? tests/test_wadi_b1_target_gate.py"
+    ],
+    "work": [],
+    "index": [],
+    "remote": [
+      "origin\t<research-remote> (fetch)",
+      "origin\t<research-remote> (push)"
+    ]
+  },
+  "all_paths_checked_no_writer": true,
+  "hash_algorithm": "SHA256 on file bytes. Array hashes on C-order bytes, dtype and shape separately.",
+  "environment": {
+    "python": "3.10.19 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 16:41:31) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.2.5",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.7.2",
+    "pyarrow": "19.0.1"
+  },
+  "first_choice": "ABL1 d2_no_gate HAI. Same fit universe as v6, grouping and Normal prefixes. Must verify all source, normal and replay gates. E1 fits a different output matrix.",
+  "gates": {
+    "coefficient_order": "by target and lag",
+    "Normal S2 reference": "exact all target values, full validation, original q99",
+    "S3": "v6 exact array hash and grouped references",
+    "test": "P0 saved hash per score + binding, A2 1e-6 and saved exact P0 values",
+    "new_comparison": "only after HAI dependencies; no SWaT evaluation"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:49:28.408452+00:00",
+  "files": {
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_evaluation\\literature_compatible\\recovery\\reconstructed_artifacts\\swat\\ours\\reconstructed_scaler.npz": {
+      "sha256": "1d344a7d4fa60725c68a1ea14a7a6cb895756e6b0dc82c01d0f979a1f23718e9",
+      "bytes": 1628
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_efficiency_final\\swat_dual_coefficients.npz": {
+      "sha256": "e98162c30d5a1bb80aaca1f12d9f8c3e21480b9f3324f3422f4a41877154159a",
+      "bytes": 68436
+    },
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_midterm_s1\\cache\\attack_v0_features.npy": {
+      "sha256": "0616f1a8d7e066d336a245355fb53386e4be9bbedffc5cfc4622baffbcae23c7",
+      "bytes": 91783604
+    },
+    "D:\\workspace\\python\\mscad.zip": {
+      "sha256": "a1005c01882c0525a9ec7f7e7d9c3a4fd3f6c5972123a37027b232d98a597222",
+      "bytes": 2086172285
+    }
+  },
+  "hash_algorithm": "SHA256 over file bytes; SWaT checksums and headers only",
+  "swat_primary_names": [
+    "FIT101",
+    "LIT101",
+    "AIT202",
+    "FIT201",
+    "DPIT301",
+    "LIT301",
+    "AIT402",
+    "FIT401",
+    "AIT502",
+    "AIT504",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT504",
+    "FIT601"
+  ],
+  "swat_mapping": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10,
+    11,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    24
+  ],
+  "E2_reference_comparison": {
+    "median": {
+      "count": 48,
+      "max_abs": 2.5646151868841116e-14,
+      "max_target": "P1_PIT02"
+    },
+    "scale": {
+      "count": 49,
+      "max_abs": 1.5382140006181544e-13,
+      "max_target": "P1_PIT02"
+    }
+  },
+  "feature_hash": "5acc82ca9d6c3430611acac398c93f93050706b6015444cb2ec8f2edf4f4e130",
+  "E2_R1D_binding": {
+    "coefficients": "dbb880c33bd42babf227a07a0728f2ec0a3453a89a1e430f881cd10e82833ce6",
+    "tail": "5b1cbfb89be485a9586e3a90d00277c793a5aa1b414d81d5a566107a34562f51",
+    "reference": "cb7624392dc4f4eb0a55add1a37280bb67838e2d578a42a342710ff2dad10c55",
+    "raw_test": "35e88f8f01255213c9559ad25adce154b8e083e682a139045c12a7e390b826d4",
+    "targets": "a78e820567eaa15dd5a0cd2a9f6491d04102c0a50732a4de7aa918f1b20be5bb"
+  },
+  "source_copies": {
+    "real_helper.py.txt": "cc77fa126ba635db70db8e0fd152f64374287c7ec9335fa89c7279ea896f4465",
+    "real_v6.py.txt": "3613e1e64306e871a342c66d2c61f4ccc233e3b39b620b25e1c2a109ca455a24",
+    "run_efficiency_e1.py.txt": "769f862afa9d1055d92ffe3708cf0c201f08d7675ad1ce5f10c1cd650b550396",
+    "run_hai21_b1_real.py.txt": "33bbb9afb3073324d1dfe7cc5e3c4afe72ce8b1331d3f286b66b919232a2da41",
+    "run_hai21_final_unified.py.txt": "90a22e79c9f408f8a8cc9b9353bf117c4346a1d577afd2a8919225173230fd9c",
+    "run_innovation2_a1.py.txt": "f54baf90cc1a9258b9b743fa5b0162df0863bf33431506eee5269da7ce871675",
+    "run_innovation3b_tail_fusion_final.py.txt": "74ad66081ee0f120c735034ec7ed132c18fb22566c91b33c265d243705446191",
+    "run_stability_p1.py.txt": "381ab0c397bc1e61987d9d98f8340242824394f7a5a05eee7cd8e284d136446d",
+    "run_wadi_b1_external.py.txt": "80b150b77400f8f12dcabbde60336d575c618104c97aedbc0b7cbe73e71d3d9d",
+    "stats_v5.py.txt": "561ac105d5774b560cceb072da731bfcb69a7f81dd32bda223670e98223e287e"
+  },
+  "use": "E1 tail ECDF only. E1 coefficients and E2 reference excluded for v6 Normal."
+}

@@ -1,3 +1,5 @@
+> 后续排查见 [P0-R](20261228_154541_p0r/README.md)。HAI21 已完成两套融合对照，SWaT 仍未通过历史复现门槛。下文保留首次 P0 记录。
+
 # Residual fusion diagnostics · P0
 
 **RETROSPECTIVE_DIAGNOSTIC · FAILED**

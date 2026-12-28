@@ -1,0 +1,20 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:50:17.765022+00:00",
+  "status": "COMPLETED",
+  "passed": 46,
+  "command": [
+    "D:\\soft\\anaconda3\\envs\\p310\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_154541_p0r\\tmp\\before",
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_140015_p0\\tests",
+    "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_154541_p0r\\tests"
+  ],
+  "output": "..............................................                           [100%]\n46 passed in 1.37s\n"
+}

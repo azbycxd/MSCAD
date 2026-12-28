@@ -1,0 +1,23 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:47:14.938292+00:00",
+  "scope": "HAI_NORMAL_REFIT",
+  "source": "explicit user message, not the example",
+  "protocol": "D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_154541_p0r\\protocol\\MSCAD_P0R_正常期S2恢复与复现排查.md",
+  "sha256": "d72f06e6705cf3b30242f3820e8f6245a236520888e04a7c587e80e2ee978429",
+  "original_p0_sha256": "d8ff126abb8d092f66e806f1947777d0011a6b43cc3c36aa1e9298510799762a",
+  "use": "frozen coefficients for HAI Normal only",
+  "refit_exercised": false,
+  "raw_test_access": false,
+  "swat": "archive + code only",
+  "blocked": [
+    "Test prediction",
+    "new fitting if coefficients are usable",
+    "deep training",
+    "SWaT replay",
+    "target selection",
+    "test tuning",
+    "write official assets",
+    "Git staging, commit or push"
+  ]
+}

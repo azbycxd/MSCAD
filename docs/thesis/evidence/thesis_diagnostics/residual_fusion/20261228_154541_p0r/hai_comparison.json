@@ -1,0 +1,226 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:51:54.942254+00:00",
+  "status": "COMPLETED",
+  "dataset": "HAI21",
+  "freeze_sha256": "09262df6b819fc18580e36871c7bfff961e877b791a890c6e4be97f9414aec4f",
+  "reproduction_sha256": "76c5f4a28edaadab4e406ca83970b7e625b96187ffd395757eebea67c22f3ff3",
+  "test_source": "existing saved P0 and v6 arrays only",
+  "output_hashes": {
+    "REC_PLUS_S3": {
+      "shared_E_R": {
+        "shape": [
+          401690
+        ],
+        "dtype": "float64",
+        "sha256": "dc1aa33ed5005cb70aeb6be68c539e0118e4676ce63299b81a578ab7467a791b"
+      },
+      "branch_E": {
+        "shape": [
+          401690
+        ],
+        "dtype": "float64",
+        "sha256": "e725365525a9bf1ef69c83b64bd6be258146d28511f452fb2c704d0feb418d89"
+      },
+      "score": {
+        "shape": [
+          401690
+        ],
+        "dtype": "float64",
+        "sha256": "21bd706200fc7fc7eebb7492b071ff00366ba641d4a5994ee319dd77f7afdb25"
+      },
+      "alarm": {
+        "shape": [
+          401690
+        ],
+        "dtype": "bool",
+        "sha256": "336fb1b5e78ba0b52916ecbdfb5d962309824c7c881d19241df921d9f3d2302c"
+      },
+      "B_keys": {
+        "shape": [
+          92067,
+          2
+        ],
+        "dtype": "int64",
+        "sha256": "b03dcd015e173f437a7625a5311d96abe22555c011bfe48b9a5d7c21112a3657"
+      },
+      "A_keys": {
+        "shape": [
+          92067,
+          2
+        ],
+        "dtype": "int64",
+        "sha256": "074df1700ab09a27100637d399b4db8a6e41806d7c0d0759672cd723510fa42f"
+      },
+      "exact_OR": true
+    },
+    "REC_PLUS_S2": {
+      "shared_E_R": {
+        "shape": [
+          401690
+        ],
+        "dtype": "float64",
+        "sha256": "dc1aa33ed5005cb70aeb6be68c539e0118e4676ce63299b81a578ab7467a791b"
+      },
+      "branch_E": {
+        "shape": [
+          401690
+        ],
+        "dtype": "float64",
+        "sha256": "686e60838baa99a4b8cdba34a25618565bead1e80ecab65cd032abe3c031b1cf"
+      },
+      "score": {
+        "shape": [
+          401690
+        ],
+        "dtype": "float64",
+        "sha256": "4fc74a75cfb3103bf633fcd233f07fbf410bb36c09b2e5a46490e8be049a6a65"
+      },
+      "alarm": {
+        "shape": [
+          401690
+        ],
+        "dtype": "bool",
+        "sha256": "0df2464ce00a20e9cbeb9cd317e3eb06c102236c6f9efcce6ee4aee45ba28790"
+      },
+      "B_keys": {
+        "shape": [
+          92067,
+          2
+        ],
+        "dtype": "int64",
+        "sha256": "b03dcd015e173f437a7625a5311d96abe22555c011bfe48b9a5d7c21112a3657"
+      },
+      "A_keys": {
+        "shape": [
+          92067,
+          2
+        ],
+        "dtype": "int64",
+        "sha256": "074df1700ab09a27100637d399b4db8a6e41806d7c0d0759672cd723510fa42f"
+      },
+      "exact_OR": true
+    }
+  },
+  "metrics": {
+    "REC_PLUS_S3": {
+      "dataset": "HAI21",
+      "score": "REC_PLUS_S3",
+      "threshold_mode": "OWN_PAIRED_B_Q99",
+      "threshold": 2.3820453461309685,
+      "endpoint_count": 401690,
+      "aupr": 0.6178966926696478,
+      "auroc": 0.9018497935613681,
+      "precision": 0.5559634670487106,
+      "recall": 0.6939756342908238,
+      "f1": 0.6173502361421824,
+      "fpr": 0.012626577685662124,
+      "tp": 6209,
+      "fp": 4959,
+      "tn": 387784,
+      "fn": 2738,
+      "event_hits": 45,
+      "event_total": 50,
+      "high19_hits": 19,
+      "high19_median": 0.8388625592417062,
+      "high19_total": 19,
+      "source_level": "ARCHIVED",
+      "status": "COMPLETED"
+    },
+    "REC_PLUS_S2": {
+      "dataset": "HAI21",
+      "score": "REC_PLUS_S2",
+      "threshold_mode": "OWN_PAIRED_B_Q99",
+      "threshold": 2.3474654663397034,
+      "endpoint_count": 401690,
+      "aupr": 0.6186190357342958,
+      "auroc": 0.9038973591175486,
+      "precision": 0.5509893455098934,
+      "recall": 0.6878283223426847,
+      "f1": 0.6118512626764764,
+      "fpr": 0.012769164568178172,
+      "tp": 6154,
+      "fp": 5015,
+      "tn": 387728,
+      "fn": 2793,
+      "event_hits": 45,
+      "event_total": 50,
+      "high19_hits": 19,
+      "high19_median": 0.8372093023255814,
+      "high19_total": 19,
+      "source_level": "RECONSTRUCTED_NORMAL_V6",
+      "status": "COMPLETED"
+    },
+    "RAW_REC": {
+      "dataset": "HAI21",
+      "score": "RAW_REC",
+      "threshold_mode": "HISTORICAL",
+      "threshold": 0.3079403102397919,
+      "endpoint_count": 401690,
+      "aupr": 0.5362938177968499,
+      "auroc": 0.8528994386388824,
+      "precision": 0.4591087587502134,
+      "recall": 0.6010953392198503,
+      "f1": 0.5205943565171095,
+      "fpr": 0.016132687278958505,
+      "tp": 5378,
+      "fp": 6336,
+      "tn": 386407,
+      "fn": 3569,
+      "event_hits": 45,
+      "event_total": 50,
+      "high19_hits": 18,
+      "high19_median": 0.6501901140684411,
+      "high19_total": 19,
+      "source_level": "ARCHIVED",
+      "status": "COMPLETED"
+    }
+  },
+  "events": [
+    {
+      "dataset": "HAI21",
+      "base": "REC_PLUS_S2",
+      "comparison": "REC_PLUS_S3",
+      "BOTH_HIT": 45,
+      "BOTH_MISS": 5,
+      "GAIN": 0,
+      "LOSS": 0,
+      "base_hits": 45,
+      "comparison_hits": 45,
+      "net": 0,
+      "gains": "",
+      "losses": ""
+    },
+    {
+      "dataset": "HAI21",
+      "base": "RAW_REC",
+      "comparison": "REC_PLUS_S2",
+      "BOTH_HIT": 44,
+      "BOTH_MISS": 4,
+      "GAIN": 1,
+      "LOSS": 1,
+      "base_hits": 45,
+      "comparison_hits": 45,
+      "net": 0,
+      "gains": "T2-E06",
+      "losses": "T2-E19"
+    },
+    {
+      "dataset": "HAI21",
+      "base": "RAW_REC",
+      "comparison": "REC_PLUS_S3",
+      "BOTH_HIT": 44,
+      "BOTH_MISS": 4,
+      "GAIN": 1,
+      "LOSS": 1,
+      "base_hits": 45,
+      "comparison_hits": 45,
+      "net": 0,
+      "gains": "T2-E06",
+      "losses": "T2-E19"
+    }
+  ],
+  "primary_delta_AP": -0.0007223430646480233,
+  "direction": "REC_PLUS_S3 minus REC_PLUS_S2",
+  "changes_in_primary_comparison": []
+}

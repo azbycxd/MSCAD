@@ -1,0 +1,7 @@
+audit_label,component,path,lines,sha256,finding
+RETROSPECTIVE_DIAGNOSTIC,3B,02_collaboration/run_innovation3b_tail_fusion_final.py,"91-109,132-137,150-180,257-261,291",74ad66081ee0f120c735034ec7ed132c18fb22566c91b33c265d243705446191,3B 原始单支行来自 Final Unified。3B 内部在原精度上先做标准化，后转 float64。正常参考按组计算。目录内仅表格和摘要。
+RETROSPECTIVE_DIAGNOSTIC,Final Unified,02_collaboration/run_swat2015_final_unified.py,233-244,d9c1bb5d9fe2ac4abc0e15d73ac5374362bf669e79c12ec85151e0ac59a4e797,先转 float64 再做标准化。单支复现不保证 3B 内部路径等价。
+RETROSPECTIVE_DIAGNOSTIC,v6,06_validity/real_v6.py,"59,94-95",3613e1e64306e871a342c66d2c61f4ccc233e3b39b620b25e1c2a109ca455a24,先将分段观测转为 float64 再做标准化。
+RETROSPECTIVE_DIAGNOSTIC,E2-R1D,00_audit/recover_e2_r1d_artifacts.py,"321-323,346-375",d06e98948250bed39a75c289d586cc539084f3d1932652fab545e9b5ca9f7904,原精度标准化后转 float64，使用 E1 系数按目标重建参考。重建不能替代缺失的同次原档。
+RETROSPECTIVE_DIAGNOSTIC,A2,03_ablation/run_innovation3_a2.py,"81-100,181-186",ff9110f323ccddb6e2e9bb51bc0395ff09dfe7e685b70bd2d2d3537b9dd71b6b,复用 E2 的 D3 / F4，非独立证据。
+RETROSPECTIVE_DIAGNOSTIC,STAB,04_multiseed/run_stability_p1.py,"262-269,672-684,714-719",381ab0c397bc1e61987d9d98f8340242824394f7a5a05eee7cd8e284d136446d,引用 E2 的 D3，非独立原始档。

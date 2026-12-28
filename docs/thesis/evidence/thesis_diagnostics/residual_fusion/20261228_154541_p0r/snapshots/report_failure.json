@@ -1,0 +1,7 @@
+{
+  "audit_label": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T07:57:23.226125+00:00",
+  "status": "FAILED",
+  "message": "name 'c' is not defined",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_154541_p0r\\src\\base_r.py\", line 76, in run\n    try:func()\n  File \"D:\\workspace\\python\\mscad-thesis\\outputs\\thesis_diagnostics\\residual_fusion\\20261228_154541_p0r\\src\\report_r.py\", line 100, in report\n    - 两套 τ 分别为 **{f['tau_2']}** 和 **{f['tau_3']}**。正常产物冻结于北京时间 {cn(f['utc'])}。两套 Test 的 E_R 指纹相同，均为 §{c['output_hashes']['REC_PLUS_S2']['shared_E_R']['sha256']}§。所有新 Test 对照均在正常冻结与既有结果复现后进行。\nNameError: name 'c' is not defined\n"
+}
