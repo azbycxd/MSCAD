@@ -1,0 +1,93 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "at": "2026-12-29T14:05:29.573597+08:00",
+  "normal_sha": "a3d1f7c6de421617f663c3fd21256d78a8154a199eee6c46788839dc86eeede6",
+  "scores_sha": "ba9afa1d5bd1fba1e1c8dd889883999d3e2c5486fe740d640979081a96eed20a",
+  "labels": {
+    "hai": "60dd0380d3ae041602cae542d6385e890ea7f34e087e18048a35802b28a0c801",
+    "swat": "5c1847e6e6b5cb1a20c3d55dc06c24dbfea6d176a7f581b0db8a6fb1e20c4087"
+  },
+  "reproduced": [
+    {
+      "dataset": "hai",
+      "method": "stage_REC",
+      "points": 358488,
+      "events": 50,
+      "exact_flags": true,
+      "exact_event_records": true,
+      "exact_threshold": true,
+      "max_metric_difference": 0.0
+    },
+    {
+      "dataset": "hai",
+      "method": "S3_constant",
+      "points": 358488,
+      "events": 50,
+      "exact_flags": true,
+      "exact_event_records": true,
+      "exact_threshold": true,
+      "max_metric_difference": 1.1102230246251565e-16
+    },
+    {
+      "dataset": "swat",
+      "method": "stage_REC",
+      "points": 449793,
+      "events": 36,
+      "exact_flags": true,
+      "exact_event_records": true,
+      "exact_threshold": true,
+      "max_metric_difference": 0.0
+    },
+    {
+      "dataset": "swat",
+      "method": "S3_constant",
+      "points": 449793,
+      "events": 36,
+      "exact_flags": true,
+      "exact_event_records": true,
+      "exact_threshold": true,
+      "max_metric_difference": 0.0
+    }
+  ],
+  "goals": {
+    "hai": {
+      "retained_constant": 47,
+      "retained_REC": 44,
+      "lost_constant": "",
+      "new_constant": "",
+      "lost_REC": "T2-E20",
+      "new_REC": "T2-E06 T2-E16 T5-E09",
+      "missed": "T2-E05 T2-E14 T2-E20",
+      "gates": {
+        "over_45": true,
+        "retains_45": false,
+        "TP_ge_5389": true,
+        "FP_le_4203": true
+      },
+      "goal": false
+    },
+    "swat": {
+      "retained_constant": 20,
+      "retained_REC": 20,
+      "lost_constant": "1 13 16 21 25 26 29 30 32 35 41",
+      "new_constant": "",
+      "lost_REC": "1 2 3 13 14 16 21 25 26 29 30 32 35 41",
+      "new_REC": "",
+      "missed": "1 2 3 4 7 13 14 16 21 25 26 29 30 32 35 41",
+      "coverage_joint_exact": "14882224446161629333362986212275955908913144255009/32481629712501375345730500232272749455516484929050",
+      "coverage_constant_exact": "10328095387917397/12420163712683440",
+      "gates": {
+        "FP_lt_40929": false,
+        "retains_31": false,
+        "coverage_ge_constant": false
+      },
+      "goal": false
+    }
+  },
+  "total_rows": 15,
+  "total_events": 652,
+  "locked_events": 430,
+  "pairs": 15,
+  "point_changes": 1383,
+  "eval_sha": "2c5bd25d1cb505327514c5e62bc59bc8d8bbd491431b50b6542576eb061e804a"
+}

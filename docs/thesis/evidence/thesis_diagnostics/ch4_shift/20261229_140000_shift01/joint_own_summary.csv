@@ -1,0 +1,6 @@
+﻿nature,dataset,boundary,change,TP,FP
+RETROSPECTIVE_DIAGNOSTIC,hai,common,added,84,59
+RETROSPECTIVE_DIAGNOSTIC,hai,own_B,added,66,86
+RETROSPECTIVE_DIAGNOSTIC,hai,own_B,removed,2,22
+RETROSPECTIVE_DIAGNOSTIC,swat,common,added,194,168
+RETROSPECTIVE_DIAGNOSTIC,swat,own_B,added,103,599

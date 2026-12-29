@@ -1,0 +1,3 @@
+﻿nature,dataset,source,method,FP,hits,mean_coverage,delta_FP,delta_hits
+RETROSPECTIVE_DIAGNOSTIC,swat,CH4-REF-01 cap_metrics.csv,R,282586,29,0.7624947739676275,-235169,-9
+RETROSPECTIVE_DIAGNOSTIC,swat,CH4-REF-01 cap_metrics.csv,cap,40929,20,0.36891488322816784,6488,0

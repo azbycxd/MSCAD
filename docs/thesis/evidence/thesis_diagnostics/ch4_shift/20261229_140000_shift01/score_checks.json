@@ -1,0 +1,155 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "datasets": {
+    "hai": {
+      "methods": {
+        "stage_REC": {
+          "saturation_count": 3689,
+          "points": 358488,
+          "score_sha": "b3c60b3125f8c72ec18568081a947a02e2f3c87ac69fa7a61c72432f5079e701",
+          "flag_sha": "f42e673c329205e7a74e7da8b5a277932b07832af39fe11a8d0c8cedd8dc01d7"
+        },
+        "S3_constant": {
+          "saturation_count": 4860,
+          "points": 358488,
+          "score_sha": "80db9c2895d659ded008f96b8671e4f4dd8a0d99defe74661916fe6faed0f873",
+          "flag_sha": "eeabb0ccec80fc27184fd7b8315919a97b64d3af8076607205596366db22638e"
+        },
+        "S3_free": {
+          "saturation_count": 2852,
+          "points": 358488,
+          "score_sha": "21d467ef28f5b2362080f119e42ae3605547d7e1f2f0fc92ed111c43afdee3e9",
+          "flag_sha": "c9ca064148734499fe5d584a8310a3b5618e19be994993980d461cd2c66dd1fc"
+        },
+        "S3_own": {
+          "saturation_count": 4538,
+          "points": 358488,
+          "score_sha": "7094b7fb28925eb6615c01e0e1a9769c39948d29a3da1f8e68cd056fb6a52813",
+          "flag_sha": "24a5e937275159c469df6f0bcd33cca96cb6b30e48d1c1c8e74e871ef2ec73f5"
+        },
+        "S3_catchup": {
+          "saturation_count": 4575,
+          "points": 358488,
+          "score_sha": "5562d5a7b7f35619049fab06f2073f02cc160be5c95ae2a26b73168b9a215b73",
+          "flag_sha": "8133086ab351e38e51a3912b4f1375c1223f3d6c1dcdcaddb4b4ccd91dccf3ab"
+        },
+        "S3_joint": {
+          "saturation_count": 4622,
+          "points": 358488,
+          "score_sha": "9f76dcf1a352bb1481647365cd81629141fb9dc1113bb4354bd425882e18ae2e",
+          "flag_sha": "bc799749147ca5fca1cc0f6e4e10933b4eb7e123fd463eed3603606eca8b6fe8"
+        },
+        "REC_own": {
+          "saturation_count": 3540,
+          "points": 358488,
+          "score_sha": "70a1bf3788d2ee89f00576c84d19f6d56f41757b44eaf989f5bdd1e8fcfbd0d6",
+          "flag_sha": "d745df056d79ffcd1c18b453999035f2451b8af9983b7b19687e58edd13ba8eb"
+        },
+        "S2_joint": {
+          "saturation_count": 4655,
+          "points": 358488,
+          "score_sha": "86558184630dfaf6149835161a386290a25d55e8f69d6d3eebe2d0fa7d1bd0f2",
+          "flag_sha": "7c8d618a384742ed7c67222b3ee5c0aacc8bab4f9a46066ad8ed72822f0c96ac"
+        }
+      },
+      "chain": [
+        {
+          "lower": "S3_free",
+          "upper": "S3_own",
+          "raw_reversals": 0,
+          "max_excess": 0.0,
+          "alarm_reversals": 0
+        },
+        {
+          "lower": "S3_own",
+          "upper": "S3_joint",
+          "raw_reversals": 0,
+          "max_excess": 0.0,
+          "alarm_reversals": 0
+        },
+        {
+          "lower": "S3_joint",
+          "upper": "S3_constant",
+          "raw_reversals": 0,
+          "max_excess": 0.0,
+          "alarm_reversals": 0
+        }
+      ],
+      "prefix_tests": 282
+    },
+    "swat": {
+      "methods": {
+        "stage_REC": {
+          "saturation_count": 322113,
+          "points": 449793,
+          "score_sha": "271c972452143b5b958e31f2cb53027b2f41f321c8d9f70fdc1bdc70fef73325",
+          "flag_sha": "24358f922b4fffbecd3d0712f6b0d6e52726ef80a78cdd107f3282e3aab18f5a"
+        },
+        "S3_constant": {
+          "saturation_count": 342413,
+          "points": 449793,
+          "score_sha": "4359b2e8ee752c800ff27b4921b41a6682e72cf5af3ebf950c0ead7e85d689bd",
+          "flag_sha": "c3e7dd8d348815f06fe61eeab1938954981ab4a77cb69fe5ddde3c26e7837f3a"
+        },
+        "S3_free": {
+          "saturation_count": 2753,
+          "points": 449793,
+          "score_sha": "5769710abb6f769f70dee5edea838bdf6041a06437bc30783f465a00f90603a7",
+          "flag_sha": "217e05b900a1351832de815a7f1d3eafd1091ee50cc8bf026d9618ae0b392a40"
+        },
+        "S3_own": {
+          "saturation_count": 63719,
+          "points": 449793,
+          "score_sha": "fa22b32ade8c8404af09710692f11aeff4ca467da662734358600c31def879fc",
+          "flag_sha": "3cf41b68f4bc1f7bba28d2b0bc6c0377e482b0d258ce358cea7b99e7b5d7e87f"
+        },
+        "S3_catchup": {
+          "saturation_count": 25923,
+          "points": 449793,
+          "score_sha": "26c6bcbe316a063c376cfcd443034202657d7be61b4a9c53b11b9abd0bb8687c",
+          "flag_sha": "2c55a21b9997df0016b337b3265ef99a461a6acc81f5e221d5876e78d082cd3d"
+        },
+        "S3_joint": {
+          "saturation_count": 64056,
+          "points": 449793,
+          "score_sha": "03431298e3cf7a90eaad68fec06e4ea17309f939b129247037846202cca455d0",
+          "flag_sha": "849e624b78b9d0e0d6f6daede69520fc00b6770ae8c86391f1cb31bd84e79e63"
+        },
+        "REC_own": {
+          "saturation_count": 61260,
+          "points": 449793,
+          "score_sha": "e13b906a9e4514242e3b50b58d55de7333aa082c9b67a9dec469054ed02fec16",
+          "flag_sha": "8554a069bf512bd8ebf2fa8e1d38988123ac9ce78e5c4e5c0d40946aaab05e6c"
+        }
+      },
+      "chain": [
+        {
+          "lower": "S3_free",
+          "upper": "S3_own",
+          "raw_reversals": 0,
+          "max_excess": 0.0,
+          "alarm_reversals": 0
+        },
+        {
+          "lower": "S3_own",
+          "upper": "S3_joint",
+          "raw_reversals": 0,
+          "max_excess": 0.0,
+          "alarm_reversals": 0
+        },
+        {
+          "lower": "S3_joint",
+          "upper": "S3_constant",
+          "raw_reversals": 0,
+          "max_excess": 0.0,
+          "alarm_reversals": 0
+        }
+      ],
+      "prefix_tests": 98
+    }
+  },
+  "score_lock": "ba9afa1d5bd1fba1e1c8dd889883999d3e2c5486fe740d640979081a96eed20a",
+  "label_access": false,
+  "script_sha": "bde46d7485e9ebca54e0c327551ee441656194e709e7254220bc793a4596c8e5",
+  "at": "2026-12-29T14:04:07.046631+08:00"
+}

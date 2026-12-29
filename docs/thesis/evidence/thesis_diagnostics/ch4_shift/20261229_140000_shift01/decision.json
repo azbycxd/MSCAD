@@ -1,0 +1,283 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "task": "CH4-SHIFT-01",
+  "status": "COMPLETED",
+  "rows": 15,
+  "main": "S3_joint",
+  "hai_event_goal": false,
+  "swat_goal": false,
+  "details": {
+    "hai": {
+      "retained_constant": 47,
+      "retained_REC": 44,
+      "lost_constant": "",
+      "new_constant": "",
+      "lost_REC": "T2-E20",
+      "new_REC": "T2-E06 T2-E16 T5-E09",
+      "missed": "T2-E05 T2-E14 T2-E20",
+      "gates": {
+        "over_45": true,
+        "retains_45": false,
+        "TP_ge_5389": true,
+        "FP_le_4203": true
+      },
+      "goal": false
+    },
+    "swat": {
+      "retained_constant": 20,
+      "retained_REC": 20,
+      "lost_constant": "1 13 16 21 25 26 29 30 32 35 41",
+      "new_constant": "",
+      "lost_REC": "1 2 3 13 14 16 21 25 26 29 30 32 35 41",
+      "new_REC": "",
+      "missed": "1 2 3 4 7 13 14 16 21 25 26 29 30 32 35 41",
+      "coverage_joint_exact": "14882224446161629333362986212275955908913144255009/32481629712501375345730500232272749455516484929050",
+      "coverage_constant_exact": "10328095387917397/12420163712683440",
+      "gates": {
+        "FP_lt_40929": false,
+        "retains_31": false,
+        "coverage_ge_constant": false
+      },
+      "goal": false
+    }
+  },
+  "boundary_change": {
+    "hai": {
+      "refrozen_vs_locked_gain": [
+        "T5-E09"
+      ],
+      "refrozen_vs_locked_loss": []
+    },
+    "swat": {
+      "refrozen_vs_locked_gain": [
+        "17",
+        "19",
+        "33",
+        "34",
+        "36"
+      ],
+      "refrozen_vs_locked_loss": []
+    }
+  },
+  "paired": {
+    "hai": {
+      "pairs": [
+        {
+          "right": "S3_constant",
+          "delta_TP": -276.0,
+          "delta_FP": -546.0,
+          "delta_avg_coverage": -0.02871683524972024,
+          "delta_second_coverage": -0.04166112051378934,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "S3_free",
+          "delta_TP": 2390.0,
+          "delta_FP": 843.0,
+          "delta_avg_coverage": 0.20567465281448682,
+          "delta_second_coverage": 0.3314411292768929,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "S3_own",
+          "delta_TP": 64.0,
+          "delta_FP": 64.0,
+          "delta_avg_coverage": 0.005350784782404694,
+          "delta_second_coverage": 0.009127995481778672,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "S3_catchup",
+          "delta_TP": 15.0,
+          "delta_FP": 50.0,
+          "delta_avg_coverage": 0.0010552954468308062,
+          "delta_second_coverage": 0.0032460268821398186,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "REC_own",
+          "delta_TP": 1178.0,
+          "delta_FP": 897.0,
+          "delta_avg_coverage": 0.1278245354829799,
+          "delta_second_coverage": 0.1380333446871117,
+          "new": "T2-E06 T5-E09",
+          "lost": "T2-E20"
+        },
+        {
+          "right": "stage_REC",
+          "delta_TP": 917.0,
+          "delta_FP": 933.0,
+          "delta_avg_coverage": 0.10599879621656672,
+          "delta_second_coverage": 0.09240388075829542,
+          "new": "T2-E06 T2-E16 T5-E09",
+          "lost": "T2-E20"
+        },
+        {
+          "right": "S2_joint",
+          "delta_TP": 41.0,
+          "delta_FP": -289.0,
+          "delta_avg_coverage": 0.007244580338774509,
+          "delta_second_coverage": 0.00546529003128271,
+          "new": "",
+          "lost": ""
+        }
+      ],
+      "locked_pairs": [
+        {
+          "right": "S3_constant",
+          "delta_TP": -477.0,
+          "delta_FP": -1392.0,
+          "delta_avg_coverage": -0.04858887199836248,
+          "delta_second_coverage": -0.06026240182767406,
+          "new": "",
+          "lost": "T5-E09"
+        },
+        {
+          "right": "S3_own",
+          "delta_TP": 84.0,
+          "delta_FP": 59.0,
+          "delta_avg_coverage": 0.007682744822793963,
+          "delta_second_coverage": 0.01217170610015117,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "S3_free",
+          "delta_TP": 2439.0,
+          "delta_FP": 815.0,
+          "delta_avg_coverage": 0.20954608004072445,
+          "delta_second_coverage": 0.32881273451932197,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "S3_catchup",
+          "delta_TP": 33.0,
+          "delta_FP": 77.0,
+          "delta_avg_coverage": 0.002538793687230978,
+          "delta_second_coverage": 0.005072871369742771,
+          "new": "",
+          "lost": ""
+        }
+      ]
+    },
+    "swat": {
+      "pairs": [
+        {
+          "right": "S3_constant",
+          "delta_TP": -11634.0,
+          "delta_FP": -270386.0,
+          "delta_avg_coverage": -0.3733851396789021,
+          "delta_second_coverage": -0.36676574369451403,
+          "new": "",
+          "lost": "1 13 16 21 25 26 29 30 32 35 41"
+        },
+        {
+          "right": "S3_free",
+          "delta_TP": 35428.0,
+          "delta_FP": 38772.0,
+          "delta_avg_coverage": 0.26996241913759883,
+          "delta_second_coverage": 0.3288783308858697,
+          "new": "27 28 36",
+          "lost": ""
+        },
+        {
+          "right": "S3_own",
+          "delta_TP": 103.0,
+          "delta_FP": 599.0,
+          "delta_avg_coverage": 0.007098475837661156,
+          "delta_second_coverage": 0.009272238088613105,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "S3_catchup",
+          "delta_TP": 15115.0,
+          "delta_FP": 33582.0,
+          "delta_avg_coverage": 0.052580964498281646,
+          "delta_second_coverage": 0.08968029394005839,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "REC_own",
+          "delta_TP": 1415.0,
+          "delta_FP": 1291.0,
+          "delta_avg_coverage": 0.0675418364624234,
+          "delta_second_coverage": 0.0662482069205258,
+          "new": "36",
+          "lost": ""
+        },
+        {
+          "right": "stage_REC",
+          "delta_TP": -11921.0,
+          "delta_FP": -284399.0,
+          "delta_avg_coverage": -0.3676842123133218,
+          "delta_second_coverage": -0.3687630254958358,
+          "new": "",
+          "lost": "1 2 3 13 14 16 21 25 26 29 30 32 35 41"
+        }
+      ],
+      "locked_pairs": [
+        {
+          "right": "S3_constant",
+          "delta_TP": -13209.0,
+          "delta_FP": -285219.0,
+          "delta_avg_coverage": -0.46215951360388535,
+          "delta_second_coverage": -0.4714800141565303,
+          "new": "",
+          "lost": "1 13 16 17 19 21 25 26 29 30 32 33 34 35 36 41"
+        },
+        {
+          "right": "S3_own",
+          "delta_TP": 194.0,
+          "delta_FP": 168.0,
+          "delta_avg_coverage": 0.004999174438066412,
+          "delta_second_coverage": 0.006346683931216457,
+          "new": "",
+          "lost": ""
+        },
+        {
+          "right": "S3_free",
+          "delta_TP": 35661.0,
+          "delta_FP": 31399.0,
+          "delta_avg_coverage": 0.23821461615358477,
+          "delta_second_coverage": 0.2834662639712701,
+          "new": "8 23 27 28",
+          "lost": ""
+        },
+        {
+          "right": "S3_catchup",
+          "delta_TP": 14966.0,
+          "delta_FP": 28303.0,
+          "delta_avg_coverage": 0.03313620317395555,
+          "delta_second_coverage": 0.0512370397773495,
+          "new": "27",
+          "lost": ""
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "background": "误报明显减少，同时损失攻击覆盖。SWaT 未通过全部三项。",
+    "joint_vs_own": "两套数据共同边界都多保留攻击点和误报，均没有增加事件。独立作用限于点级。",
+    "joint_vs_catchup": "事件后半覆盖均增加，SWaT 点级收益集中在 28，代价为更多误报。各自定阈两套事件身份均不变。",
+    "joint_vs_REC": "两套各净增一件。HAI 丢失 T2-E20。",
+    "joint_vs_S2": "HAI 点级有增量，无额外事件。SWaT 不适用。"
+  },
+  "recommend_independent_confirmation": false,
+  "recommend_formal_candidate": false,
+  "scientific_decision": "不推荐当前方案作为第四章正式候选。保留点级与持续性机制证据，不追加变体。",
+  "old_3B": "FAILED_FUSION_REPRODUCTION",
+  "skipped_required": [],
+  "training": false,
+  "inference": false,
+  "ridge_fit": false,
+  "tuning": false,
+  "pa": false,
+  "git_write": false
+}
