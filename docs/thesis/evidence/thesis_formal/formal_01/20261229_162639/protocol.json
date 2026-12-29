@@ -1,0 +1,293 @@
+{
+  "task": "FORMAL-01",
+  "run_id": "20261229_162639",
+  "time": "2026-12-29T16:29:54.241105+08:00",
+  "nature": "RETROSPECTIVE_FIXED_PROTOCOL",
+  "history": "H: retained archive verification only",
+  "independent": "I: eligibility only; no new test read",
+  "old_3B": "FAILED_FUSION_REPRODUCTION",
+  "source": "ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4",
+  "git_head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+  "git_index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+  "start_sha256": "8a188a5441e33edc0717351ea61a518ba049130264b9b419d6763a5a656e9903",
+  "inputs": {
+    "AGENTS.md": "a2a4c72a4a82178d37586b228ce4927f8589c6242e4a3852bc099c410a57ede0",
+    "configs/thesis/swat2015_midterm_seed1.yaml": "3cb2e38c5687ac6999b194a1e1a2e7fa3dd605e3b4649f2032ef31ec113f9a4d",
+    "dataset/hai/hai-21.03/test1.csv.gz": "532de41bed372206941609d05b763958f59abecfd63c8c123649f823452e445e",
+    "dataset/hai/hai-21.03/test2.csv.gz": "c5572e0ed19906107ceb56c4b4f40e165153fc7ba87b3506230d53d2478c29bb",
+    "dataset/hai/hai-21.03/test3.csv.gz": "bff835894baff0c73871bc01ece4f5cf759d455a049e808b012128767420caaf",
+    "dataset/hai/hai-21.03/test4.csv.gz": "51380fd28fd985b94a10cae3d8b80926becb3af9f233f2d3a38ab8be9482a482",
+    "dataset/hai/hai-21.03/test5.csv.gz": "f0d59308b167ed95d0e81fb3e27c906682c9b21d3dba0ab4c4d696565df35179",
+    "dataset/hai/hai-21.03/train1.csv.gz": "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9",
+    "dataset/hai/hai-21.03/train2.csv.gz": "c330af06a24f5fe3df864dddc0e9cbbbfd27db2e005bd32dc8ab3eb2ab356337",
+    "dataset/hai/hai-21.03/train3.csv.gz": "de09120c617bad5f4f3cab86705137fe7ced4b1123fb67ffdf67fd645f3d1b8f",
+    "dataset/Swat_2015/Physical/SWaT_Dataset_Attack_v0.xlsx": "6cc72c24425453879bac1565cae4c6f35ad585a578510ab2a27b325d1bac2e8d",
+    "dataset/Swat_2015/Physical/SWaT_Dataset_Normal_v1.xlsx": "fb7bb0a9c10f86ad29d8f2ae4fd09284e7db70c76350f5b2afcca58d9ace6c49",
+    "MSCAD_FORMAL_01/archive_hashes.json": "a4c21e859b5c5c77e5a47df1965fa2521569069bab0d6a5f9c8d7e1d954fa144",
+    "MSCAD_FORMAL_01/audit_history.py": "060cc625bec8adaee662d484c6585df6870dd9bac4f49b3055a5b457f0f54860",
+    "MSCAD_FORMAL_01/CHECKS.md": "52dec38814e25c6ae2815f3e26374d75485e04874d0618cac174ecc3b43e22a4",
+    "MSCAD_FORMAL_01/formal_core.py": "575ad532383b1458f7ae6af737a12d3bbefafc5ffc2578b5b82002c5309b6983",
+    "MSCAD_FORMAL_01/MSCAD_FORMAL_01.md": "61ff0d69662dda662055152fcf7ee6eed1c87a1a51310061b787bd7349f1d347",
+    "MSCAD_FORMAL_01/SHA256SUMS.txt": "79d8215676a8923e879a1760c81eb84260c185dd139aaba9ac0607adebd26010",
+    "MSCAD_FORMAL_01/START.txt": "36934b9ffef8b613c2a59a2fa43106c4c8529d3577762651615c0dfb24203d78",
+    "MSCAD_FORMAL_01/test_formal.py": "db411a9f53fdce716eee4b85532ded70fb57cde76dd1aab680b9a457928a20c4",
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/receipts/hai_binding.json": "be0523e6e6e1590f4d5b4e67809e41c216fafa3f441bdccc6a22d0e4246c7130",
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/receipts/swat_binding.json": "69bf66e7b9db523c60487648efce27bf210457dff272ce255cb646ef9ff7fe16",
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/delivery_files.json": "efeda8313e6719c123be28c58ea2962b094947cf5b1a0ea3f99b83b0da70bdb1",
+    "outputs/thesis_diagnostics/ch4_stage_pair/20261229_151946/delivery_files.json": "dcfe7bc95ecfa061b2522a8a694d7604010cca009d94e20bb43e457382fab2c7",
+    "outputs/thesis_diagnostics/ch4_stage_pair/20261229_151946/src/guard.py": "f2abab5487ce4b354bd51b58cc34fa9eb8a51a64604021c8a11077bdf865db8b",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fm.py": "a10e3a719de1a160c09772817beec68e87caea83822aaec400d95a70d5b82dbd",
+    "outputs/thesis_hai21_a0_audit/attack_events_50.csv": "e1b05ec4197e424df182610bf36c32cf55aa7bdcb12bdc65237ca17b5ad947fd",
+    "outputs/thesis_t25_swat2015_protocol/canonical_attack_events.csv": "8afec0b5282a7f220fc988b996b2ea8beb59231df4e408f05fa72e14918aaa25",
+    "outputs/thesis_validity/p1_residual_controls_v6/artifact_validation.json": "38aa41f08d6a0e3ce9cb21ec8b0b7df346311a9d38428ed32cc7cac38bc0e5e4",
+    "outputs/thesis_validity/p1_residual_controls_v6/comut.csv": "8b58bfbce43444537f35fd2655dcdb915513d976c04a4f76e6109833d16cd49d",
+    "outputs/thesis_validity/p1_residual_controls_v6/comut_replay.json": "e95341342b51578fa54ed9370f0acdcef182b6f70af304190b347908747daeca",
+    "outputs/thesis_validity/p1_residual_controls_v6/controlled_consistency.json": "f93071ab41ed6fabd0212c1732afc477d1f63c833f919b7072aa7806d3d08cfc",
+    "outputs/thesis_validity/p1_residual_controls_v6/controlled_swat.csv": "5bb7c9a2ebbce16ef4cf2583f364990fd6c3b03ab517e94c17eeb813dc59104a",
+    "outputs/thesis_validity/p1_residual_controls_v6/donor_manifest_audit.json": "9aa86ec0cfba70bb17e95411fb11287078d7ece71fb41e27372877397bf3eaac",
+    "outputs/thesis_validity/p1_residual_controls_v6/manifest.json": "bbf1738254a9ea027763a6909a7fff8b4863dcc8e4103cc58c6d4a3e18b74376",
+    "outputs/thesis_validity/p1_residual_controls_v6/normal_stats.csv": "1abb4803dd2905f288d94a19b55473c9830248cb11e6fe7f71c8bf1f6153d55b",
+    "outputs/thesis_validity/p1_residual_controls_v6/REPORT.md": "614e0a188fc17167a9e7c3a7a3de037195c39a19aec6709fa9bee3427031e9fa",
+    "outputs/thesis_validity/p1_residual_controls_v6/shared_predictions_hai.npz": "59c0191f2670f8b0408b84e45ed276807a0dbb4e0ebd8a9aa67c0c9732f4b674",
+    "outputs/thesis_validity/p1_residual_controls_v6/shared_predictions_swat.npz": "e32efa1ece7508009af4093910a44a51584c87b348d67faac1c83b652f1a297b",
+    "scripts/thesis/00_audit/audit_hai21_a0.py": "b7278f4bce9787072cc38056100248b925612df9155724bdb67baefcb2b9550c",
+    "scripts/thesis/01_baseline/run_gdn_unified.py": "6d78fb91440b21e5bde48f1a3ffae81af2729384be3a54e8afefd70a8866e6e9",
+    "scripts/thesis/01_baseline/run_latentflow_unified.py": "8eca8f712f1f2ea8b994855cc0b0c451d04868f5ee90357d92b619dedb89294c",
+    "scripts/thesis/01_baseline/run_lstm_ae_unified.py": "c1559cce03e52b9df8488f32d92455e87343bc60a19518ef7eb2242d015a9df5",
+    "scripts/thesis/01_baseline/run_usad_unified.py": "594ee8f16e7ad890134c636c7eabde9025a4536848f07a70f1b93db705194e68",
+    "scripts/thesis/02_collaboration/run_hai21_b1_real.py": "33bbb9afb3073324d1dfe7cc5e3c4afe72ce8b1331d3f286b66b919232a2da41",
+    "scripts/thesis/02_collaboration/run_hai21_final_unified.py": "90a22e79c9f408f8a8cc9b9353bf117c4346a1d577afd2a8919225173230fd9c",
+    "scripts/thesis/02_collaboration/run_swat2015_final_unified.py": "d9c1bb5d9fe2ac4abc0e15d73ac5374362bf669e79c12ec85151e0ac59a4e797",
+    "scripts/thesis/02_collaboration/run_wadi_b1_external.py": "80b150b77400f8f12dcabbde60336d575c618104c97aedbc0b7cbe73e71d3d9d",
+    "scripts/thesis/03_ablation/run_innovation2_a1.py": "f54baf90cc1a9258b9b743fa5b0162df0863bf33431506eee5269da7ce871675",
+    "scripts/thesis/06_validity/controlled_v6.py": "7f37fc7db02fb90a67fc93f2f9422f7981b71c42fceb6afa30dd2b58e888030b",
+    "scripts/thesis/06_validity/format_v6_report.py": "e14e4625a5431a4b3aa8498d3432a907185b0a7b1ed57e33f9b587b653804307",
+    "scripts/thesis/06_validity/normal_v6_gate.py": "b1b60316fb1a23b56c855e132e73694fa801522939f21f7a09ab6496081a9915",
+    "scripts/thesis/06_validity/provenance_v6.py": "d6da093a439cac293ed597d8b9ae87817056b49ad0ef20970bbc8c296902b712",
+    "scripts/thesis/06_validity/real_v6.py": "3613e1e64306e871a342c66d2c61f4ccc233e3b39b620b25e1c2a109ca455a24",
+    "scripts/thesis/06_validity/run_validity_p1_v6.py": "f5c264cd06460ed267c9b096a99c76e0fbe3fe5c4da8c802bdb26c7dcfb77ca3",
+    "scripts/thesis/06_validity/validate_v6_artifacts.py": "adedc15290fcee304e61239d02fb7d7de097b232314773080aea9a856912bded"
+  },
+  "task_text": "# MSCAD 正式对比实验方案与本地 Codex 任务书\n\n**FORMAL-01　｜　2026 年 12 月 29 日　｜　轻量化多变量时序协同异常检测方法研究**\n\n第三章固定局部滞后双视角协同检测方法（DUAL）。第四章固定工段级背景校正、突变幅度保护与双路径融合方法（STAGE）。本轮只验证这两个方法。两套数据执行同一个版本，不根据数据集、攻击编号或测试结果选择算法。\n\n## 1　执行目标与权限\n\n在本地项目 `D:/workspace/python/mscad-thesis` 内完成清点、实现、测试、实测、回读和中文报告。先读项目说明及适用的仓库要求。老版本的第 4、5、6 章编号只用于定位代码。按当前五章结构交付第三章和第四章的图表。不要仅给执行计划，也不要在盘点结束后等人确认常规实现细节。\n\n**优先交付一张可比较的表。** 先用种子 1 在 HAI21 和 SWaT 上对齐 STAGE、GDN、LSTM-AE、USAD、原始重构 REC 和独立协同分数 DUAL。同步保留第三章 S1/S2/S3 和第四章 STAGE 与 STAGE_S2 的对照。随后补齐消融、实际开销、稳定性与预先指定的敏感性。每项完成即落盘，长任务可恢复。\n\n本任务书在用户明确交办执行后生效。使用本机已有的两套授权数据和本地环境。允许新建隔离程序、重建正常期元数据、按冻结公式拟合岭回归、恢复检查点并做必要的前向计算。只有缺少同源可用权重，或历史训练不满足第 4 节的复用条件时，才按原配置补训 R0、LSTM-AE、USAD、GDN 对应的缺失单元。禁止为改善指标重新抽种子或改模型。P1 的 42、43 只涉及 R0 及其下游。不得启动任何额外候选模型、付费计算、外部上传、Git 暂存、提交或推送。\n\n- 只写 `outputs/thesis_formal/formal_01/<新时间戳>/`，下设 src、manifests、cache、scores、tables、figures、logs、tests。输出目录须为空或以已验证的同协议续跑。保留现有工作树、原数据、检查点、论文和全部历史结果。不要直接执行写死历史 OUT 路径的入口。\n- 数据分为历史复核 H、新协议主实验 F、独立验证 I。三类结果各自成表。F 是在已多轮观察过的数据上做冻结方案的统一对比，标记 `RETROSPECTIVE_FIXED_PROTOCOL`。不得写成盲测、独立留出或前向部署效果。H 的任何失败不能通过改写 F 的结果消除。\n- 先保留输入、程序与协议的 SHA-256、Git HEAD 和工作区状态。旧文件有差异时查明来源，保留证据，只隔离受影响的任务。资源中断保存进度、随机状态、采样顺序和恢复命令。工程错误在新目录修复并重跑受影响的步骤，不放宽判据。\n- 不选测试最优阈值，不做点调整、未来平滑、跨缺口插值、测试期重标定、按事件调参、选择最佳种子。分数或覆盖率下降仍完整报告。SWaT 旧 3B 的 `FAILED_FUSION_REPRODUCTION` 状态保持不变。\n\n## 2　先确认历史证据能支持什么\n\n代码依据为 [MSCAD 快照 ce6b08a4](https://github.com/azbycxd/MSCAD/tree/ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4)。公开快照与本地研究仓库有各自的提交历史，不要求两个 HEAD 相等。核对实际使用的代码、数据和状态文件。\n\n| 证据 | 已确认的内容 | 本轮处理 |\n|---|---|---|\n| [CH4-STAGE-PAIR](https://github.com/azbycxd/MSCAD/tree/ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4/docs/thesis/evidence/thesis_diagnostics/ch4_stage_pair/20261229_151946) | 工段级配对、两种阈值解释、逐事件记录 | 校验旧表和评分核心。按 F 重估参考与阈值 |\n| [CH4-REF-01](https://github.com/azbycxd/MSCAD/blob/ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4/docs/thesis/evidence/thesis_diagnostics/ch4_reference/20261229_010137_ref01/REPORT.md) | HAI 共享行、历史元数据依赖、GDN 前缀问题 | 首先独立重建去重表与训练段特征表 |\n| [P1 v6](https://github.com/azbycxd/MSCAD/blob/ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4/docs/thesis/evidence/thesis_validity/p1_residual_controls_v6/REPORT.md) | 三判据、6 个受控目标、13 个 CoMuT 案例 | 同源受控实验可复用。真实数据的 S1/S2/S3 重新按 F 评价 |\n| [三种统一基线](https://github.com/azbycxd/MSCAD/tree/ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4/scripts/thesis/01_baseline) | LSTM-AE、USAD、GDN 已有实现和种子 1 记录 | 权重先验源。旧阈值、GDN 累计和、旧排行榜均不直接进入 F |\n| [历史效率与性能](https://github.com/azbycxd/MSCAD/tree/ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4/docs/thesis/evidence/thesis_tables) | 旧 FULL 使用 TAIL，已有 R0/R1/R2 的结构证据 | 保留旧结构对照。STAGE 的内存、状态和时延必须重新测量 |\n\n**H 复核值仅用来发现读错版本。** 下列 F1、AP 为显示值，精确数用原表。不可把历史值设为 F 的验收线。\n\n| 数据与原掩码 | 方法 | TP | FP | F1 | AP | 命中 |\n|---|---|---:|---:|---:|---:|---:|\n| HAI21 PURGED64 | STAGE | 6,098 | 2,777 | 0.684323 | 0.643192 | 47/50 |\n| 同上 | STAGE_LIVE | 3,982 | 2,284 | 0.523500 | 0.452641 | 46/50 |\n| 同上 | STAGE_REC_ONLY | 5,233 | 2,633 | 0.622494 | 0.566648 | 45/50 |\n| SWaT FULL | STAGE | 38,878 | 6,895 | 0.774508 | 0.757164 | 19/36 |\n| 同上 | STAGE_LIVE | 2,559 | 4,331 | 0.083205 | 0.117289 | 13/36 |\n| 同上 | STAGE_REC_ONLY | 38,318 | 8,732 | 0.753765 | 0.754024 | 18/36 |\n\nH 文件在 `outputs/thesis_diagnostics/` 下找 `ch4_stage_pair/20261229_151946/` 与 `ch4_guard/20261229_144752_guard01/`。读取前者 protocol.json 中的 datasets、package 和 source_files，定位后者的 A/B/T、states、pred、src 与 attempt02。使用原清单核验。能找到相同输入与原冻结状态时，用前者 src/stage_pair.py 的 fit、evaluate_blind 在新目录逐项验证参数、键、分数和报警。既有验证记录完整且全部相关哈希一致时可直接引用，并标明本次核验层级。只有表格就写 TABLE_ONLY，不能据此声称逐点复现。H 原始分数有差异时暂停依赖该缓存的单元，F 可从无污染的原数据和核实的模型另行计算。\n\n## 3　统一时间线和校准规则\n\n### 3.1　正常数据\n\n保持原模型的训练和正常验证选模范围。各文件先按原始行号划分 Train 与 V，V 内按原始行数前 floor(n/2) 为 A，其余为 B。全部区间左闭右开，行号从 0 开始。模型训练、标准化器及候选变量的取值统计仅用 Train。正常验证 V 仍用于原定的早停及双视角可靠性筛选。**B 参与正常验证选模，因此不把 B 称为独立留出集。** 本轮 A 用于估计评分参考，B 用于确定统一运行点。校准时先分原始行再建窗，不沿用旧版先生成重叠窗口再平分端点的方式。\n\n| 数据文件 | Train | A | B |\n|---|---|---|---|\n| SWaT Normal v1 | [0,396000) | [396000,445500) | [445500,495000) |\n| HAI train1 | [0,172800) | [172800,194400) | [194400,216001) |\n| HAI train2 | [0,181440) | [181440,204120) | [204120,226801) |\n| HAI train3 | [0,383040) | [383040,430920) | [430920,478801) |\n\n在正常验证选模时保持原 V loss / Gate 的定义。评分参考、背景跟踪、滚动统计及判定阈值另起独立的 A、B 回放，不传递窗口或状态。A 上各方法使用其自然合法的评分端点。所有方法在同一批 B 端点上各取一次系统分数线性 99% 分位数，严格大于才报警。相同的是校准样本和分位规则，各自阈值的数值可以不同。记录阈值、超过数、等于数、实际上尾率、最高分并列数与饱和标志。禁止用测试集使实际 FPR 相等。\n\n### 3.2　测试期去重及状态\n\n- HAI 21.03 保留官方 79 列和五个测试文件。从时间戳和 79 列原始特征核对开发集与测试集的共享观测，排除标签。预期 train1 第 0 行与 test2 第 118800 行相同，train1 第 172800 至 216000 行与 test3 第 0 至 43200 行相同。共 43,202 行。先在测试侧去掉这些原始行，再对余下连续片段从空状态构造特征。不能只删 43,138 个完全重复的窗口。遇到同秒异值、缺失或版本冲突，保存差异并隔离该数据集，不能靠行数裁剪。\n- SWaT 2015 Official Physical 使用 Normal v1 和 Attack v0 的 51 列。Attack 两段分别有 298,837 和 151,082 行，82 秒间隔为硬边界。保留官方点标签映射，包括 `A ttack`。段间不补值、不继承状态。\n- 每个文件、划分、断点与剔除区间后的新段都从头计算。以数据集、原始文件、连续段、原始行号、原始采集秒核验唯一性和顺序。随包 test_spans 中 SWaT 两段使用段内下标，第二段还原为工作簿全局下标时加 298837。无标签键表与标签表分离。不得把剔除后重新编号的行号当原始键。\n\n### 3.3　共同端点\n\n设一段的第一个保留原始行局部下标为 0。DUAL 从 30 起有预测，REC、STAGE 从 63 起有合法输入。GDN 用前 64 行估计当前量，再对四个预测误差作后向均值，因此首个完整分数在 67。保留原 GDN 分段计算顺序，按新片段重建累计和，前 3 个占位零不参与阈值和主表。\n\n**先按自然端点运行方法，再对已经算出的输出取共同键。** STAGE 从 63 开始分块，63 至 66 的四个合法端点参与背景更新，禁止把第 67 个下标当作新块起点。区分真实断点和仅为比较所作的过滤。B 和 Test 的共同集合都固定为保留段内局部下标 ≥67 的全部端点，即使某基线失败也不改变集合。缺键按方法报错，不能悄悄缩小所有方法的分母。\n\n| 数据 | A 自然 STAGE | B 自然 STAGE | B 共同定阈 | Test 自然 STAGE | Test 共同评价 |\n|---|---:|---:|---:|---:|---:|\n| HAI21 | 91,971 | 91,974 | 91,962 | 358,488 | **358,468** |\n| SWaT | 49,437 | 49,437 | 49,433 | 449,793 | **449,785** |\n\n表中数值由文件长度和边界推算，需用原始键复核。HAI test3 首个合法 REC 端点为原行 43264，首个共同端点为 43268。历史 COMMON68、PURGED64 和 F 不是同一掩码。去重后 HAI 的部分训练文件仍在测试时间之后，不能称作从过去向未来的预测验证。\n\n## 4　复用规则和冻结实现\n\n### 4.1　权重与缓存\n\n建立 `asset_inventory.csv`，每行写清方法、种子、数据版本、训练与选模范围、标准化器、通道顺序、依赖的变量表、源代码、原始键、文件哈希和处理决定。依次选用同源权重、满足新时间线的未校准原始误差、按权重重做只读前向、按原配置补训。能复用原始误差时无需再次前向。不得从汇总指标或标量均分反推逐变量误差。\n\n- 模型权重可复用的条件为训练源、数据划分、列序、数值预处理、结构、损失、种子与正常验证选模相同，特征选择未受测试取值影响。仅取官方固定列名与使用全文件统计筛选变量须分别判断。清点测试使用记录时不凭旧文件名认定合格或失效。\n- 缓存还要满足原始输入窗口完全相同、无跨界依赖、可逐键验证。GDN 可复用逐通道未平滑的预测误差，重新拟合 A 的中位数与 IQR 并按新片段平滑。旧累计和、保护状态及经验尾数组不复用。DUAL 改变目标或来源后，受影响的预测从新系数计算。\n- HAI 的 `scripts/thesis/00_audit/audit_hai21_a0.py` 汇集八文件取值形成 variable_kind 和 nonconstant。新流程只用三个训练前缀，保留原手册 Boolean 清单和分类次序。常量优先，手册布尔量或不超过 20 种整数状态归为离散，超过 20 种数值归为连续，其余不确定。按原代码执行，输出训练表和相对旧表的差异。SWaT 原 normal_profiles 也要按 Train 重建取值统计，工段归属按原工艺表。两套数据不得强行恢复历史 54、15 个目标。完整重构与三种基线仍读取全部过程列。\n- 数据层只把真实测试特征交给专用去重程序与冻结后的评分器。去重程序仅输出保留键和审计记录。无标签评分和有标签评价分离。先写定协议、超参数、实验行、键和代码哈希，再冻结各单元正常参数、阈值和状态，保存逐点无标签结果，最后接入标签。测试结果不反馈到任何已定义或尚待执行的单元。\n\n### 4.2　统一基线\n\n依据 `scripts/thesis/01_baseline/run_{lstm_ae,usad,gdn}_unified.py` 与 `docs/thesis/baseline_b*.md`。只抽取模型、训练及原生评分函数。原入口可能提前加载测试标签或写旧路径。新协议统一校准，不修改三个模型的原始误差含义。\n\n| 方法 | 固定配置与分数 |\n|---|---|\n| LSTM-AE | 隐层 64，窗口 64，全窗 MSE 训练，末端逐通道平方误差均值。batch 128，上限 100 轮，耐心 10 |\n| USAD | 保留双解码和双优化器顺序，Train-only MinMax、clip=False。末端第一与级联重构平方误差各半，通道均值。batch 256，上限 100 轮，耐心 10 |\n| GDN | 历史 64，隐维 64，邻居 5，逐通道绝对预测误差。A 全部合法预测误差上估中位数和 IQR，加 0.01 作尺度修正，分段四点后向均值再跨通道取最大。batch 32，上限 30 轮，耐心 10 |\n| REC | R0，BackboneAE(C,64,32,0.1)，窗口 64，三处深度可分离卷积核长 3，末端绝对误差通道均值。SmoothL1，Adam，学习率 0.001，权重衰减 0.0001，batch 256，上限 15 轮，耐心 4 |\n\n前三种 Adam 学习率 0.001、权重衰减 0，均按原验证损失选模。R0 依据 `configs/thesis/swat2015_midterm_seed1.yaml` 和 `scripts/thesis/02_collaboration/run_hai21_b1_real.py`。各自保留原训练的精度和 scaler 实现。不得把 USAD 改用其他基线的标准化器。种子 1 为主表。模型必须处于推理模式。\n\n旧 LatentFlow 未完成完整种子，MAD-TCN 的旧审计缺少可执行依据，另两项近期方法的旧审计涉及测试选参或未来信息。只记录仓库中已有的审计状态，不把它们填入统一实测表，也不宣称覆盖了最新方法。此处不扩展基线搜索。\n\n### 4.3　第三章 DUAL\n\n以 `scripts/thesis/02_collaboration/` 下两个 final_unified 脚本、`run_wadi_b1_external.py` 中的中心化求解函数及 P1 v6 同源预测检查为依据。只读取对应函数，不运行 WADI 数据实验。\n\n1. 连续、非常量、训练期可用且有同工段其他可用来源的变量作候选目标。Self 使用自身滞后 1、5、10、20、30。Cross 使用同工段其他非常量测点的 0、1、5、10、20、30 步，排除目标整列。离散量可作来源。二者使用带截距岭回归，平方和损失，α=1，截距不惩罚。\n2. 每个 Train 段前 80% 初拟合、后 20% 检验。之后在完整 Train 重拟合。分区内独立建滞后，按原程序汇总合法预测。相对拟合段目标中位数常数预测，以 1−MAE模型/MAE常数 计改善，分母非正记 0。两路在初筛、V 整体及 V 前后两半共八项均须为正。V 整体依原实现独立计算，半段各自重置。两半绝对分歧的中位数及 q95 满足双向比值上限 2 和 3。比值按原实现 max(u/max(v,1e−12),v/max(u,1e−12))。空集合报告不可用，不降低要求。\n3. 对同一目标，记当前标准化观测 z、自身预测 a、跨变量估计 c。保存原始 S1=|z−a|，S2=|z−c|，S3=|a−c|。每种判据在 A 的自然预测端点分别估计逐目标中位数 m 和尺度 max(1.4826 MAD,1e−6)。将 (S−m)/尺度 的负值截为 0 后取跨目标最大值。每一行在共同 B 独立取阈值。DUAL 即完整门控的 S3，同一分数只算一次。\n4. 记录每个工段的候选、保留与剔除名单、原因、源变量顺序、回归系数与精度。确认逐目标的 S3=|(z−c)−(z−a)| 及 |S3−S2|≤S1，原始尺度允许浮点舍入。只改当前目标值时，同一目标当期 S3 保持不变。不得扩展到其他目标和之后的时刻。\n\n### 4.4　第四章 STAGE\n\n逐点实现以 [guard.py](https://github.com/azbycxd/MSCAD/blob/ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4/docs/thesis/evidence/thesis_diagnostics/ch4_stage_pair/20261229_151946/src/guard.py) 的 pack、aggregate、estimate、replay、routes、assess、calibrate 和 Streaming 为准。本包 formal_core.py 仅在核对其 SHA-256 后调用。旧 run_guard.py、stage_pair.py 硬编码旧规模并要求旧模型逐项一致，仅用于 H。\n\n- 输入是 R0 各通道末端绝对误差 r，以及 DUAL 入选目标的**原始**分歧 d=|a−c|。对每目标在 A 上使用与 REC 对齐的自然端点计算均值 μ。不要传入第三章的标准化最大值。\n- 工段 g 有 n_g 个过程测点。先求 R_g=Σr/n_g 与 D_g=Σ[d−μ]₊/n_g。两项分母均为该工段全部通道数。没有可靠目标的工段保留 R，D 为 0。分别对这两条工段序列校正。不得换成逐测点先校正的 MAIN。\n- 每 16 个合法端点成块，先评分，块完成后才更新下一块。正常 A 的完整块确定中位数、0.99 上界和五块仿射对比绝对值的 0.99 分位数。三块持续水平给出可抵扣背景 b。五块形成的保护区间 (l,h] 将抵扣量限制为 min(b,l)+max(b−h,0)。先释放后替换，保留强度更大的单条记录。段首和不足整块的尾部照常评分，断点清空历史。\n- 校正后保留 R′ 与 R′+D′ 两条路径。对 A 的每一列单独排序，证据为 −log₁₀((1+#{A列值≥待测值})/(|A|+1))。每个时刻跨路径、工段取最大，系统只定一个 B 阈值。检查并列、饱和、严格大于的方向及所有列紧凑界限的报警等价性。紧凑界限只能替代二值报警，不能用于计算连续排序。\n- STAGE_S2 只把 d 替换为同一个 c 对应的 |z−c|。目标、来源、预测器、R0、分组、切分、键、背景公式和全部超参数不动。用替换后的 A 重估 μ、D 及其背景统计、路径参考，并由 B 重定系统阈值。检查 R′ 逐点相同。不要沿用 S3 的 μ、联合路径分布或阈值。若以相同矩阵同时输入 S2/S3 接口，两条实现必须完全一致。\n\n## 5　实验矩阵与回答方式\n\n### 5.1　P0 必做\n\n| 编号 | 每个数据集的行或操作 | 能得出的判断 |\n|---|---|---|\n| E1 主表 | LSTM-AE、USAD、GDN、REC、DUAL、STAGE | 同一时间线的排序、固定阈值报警质量、事件命中与开销 |\n| E2 三判据 | 同一完整目标集的 S1、S2、S3。再以仅八项预测能力筛选的目标集配对比较 S2、S3 | 分歧相对跨变量残差的增益是否依赖 S3 专属稳定性条件 |\n| E3 第三章组件 | S3 短滞后（自身 1，跨变量 0 和 1）、全部合格候选无门控、仅八项筛选、完整门控。短滞后按同样流程重新筛选，比较时同键 | 给出目标集合变化。短滞后包含重筛的整体效应，不把差值全归给单一滞后项 |\n| E4 第四章消融 | STAGE_STATIC、STAGE_LIVE、STAGE_REC_ONLY、STAGE_JOINT_ONLY、STAGE_S2、STAGE | 分别核对背景、保护、联合路径、独立 R 和 S3 替代价值 |\n| E5 机制复核 | 用同一 STAGE 原始路径界限审计嵌套与独有报警，去除 SWaT 28 号后再评价 | 解释阈值变化、路径新增与长事件影响 |\n| E6 轻量化 | E1 六行，另测 STAGE 的仅报警模式 | 查明参数、存储、时延与运行时内存各自的优势及代价 |\n\n各表共享的模型、原始预测和同名行只生成一次，表间使用同一 run_id 和结果哈希。短滞后在训练与筛选时沿用原 A1 消融实现的有效起点并登记。若起点与主方法不同，只在共同评价键配对。统计受控 SWaT 和 CoMuT 时复用 P1 v6 的同源结果并核对样本、目标、干预及指标。与真实攻击结果分表列示，不把人为扰动当真实攻击证据。\n\n**E4 的指定差值方向**\n\n| 差值 | 只回答这一项 |\n|---|---|\n| LIVE − STATIC | 无保护背景跟踪减少了多少误报，丢失多少异常响应 |\n| STAGE − STATIC | 含保护的动态校正整体收益。STATIC 仍保留完全相同的两条原始路径和校准规则 |\n| STAGE − LIVE | 突变保护挽回多少后半覆盖，增加多少误报 |\n| STAGE − REC_ONLY | 引入联合路径的净收益 |\n| STAGE − JOINT_ONLY | 保留独立重构路径能否补回遗漏事件 |\n| STAGE − S2 | 固定联合结构后双预测分歧相对跨变量残差的增量 |\n\n表中短名均指 STAGE 同工段对照。各行独立按 A、B 校准，报告相同键上的新增和减少 TP、FP 及净差，不能只看 F1。S3 优于 REC_ONLY 仅说明增加一路有作用。只有最后一行能回答将 S2 换成 S3 的问题，且结论限定在同一筛选条件下。\n\nE5 另列固定界限结果。用 STAGE 从自身 A 和 B 推出的各列原始界限，核验 LIVE 报警 ⊆ STAGE 报警 ⊆ STATIC 报警，且 STAGE 报警逐点等于 R 与 J 的并集。列出 R 独有、J 独有、共同报警以及保护新增的 TP、FP 和事件变化。保护新增可能与路径独有重叠，不能相加。独立定阈下的净变化与锁定界限下的新增量分开解释。不要把这套界限套到量纲变化的 S2 上。\n\n**E6 的测量边界**\n\n- 固定同机同环境、batch=1，记录 CPU、线程数、GPU、软件版本、精度和设备路径。每数据集从首个足够长的正常 B 连续段按相同起点取样。先完成各自自然历史，统一预热 100 个共同端点，再连续计时 1,000 个，重复 5 轮。每轮重置状态并回放相同历史，GPU 同步计时。报告每轮原始记录及总体 mean、median、p95。保留块结束时的更新成本。\n- 从已在内存的原始新观测进入开始，计入标准化、窗口维护、CPU/GPU 传输、网络、岭回归、工段更新、校准、报警与必要同步。排除读盘、标签、日志、绘图。含缓存误差或批量离线回放的耗时不能充当在线时延。优先全方法 CPU 及同硬件下实际部署路径分别列示，设备不同时明确标注。\n- 分报神经网络可训练参数、岭回归系数含截距、非训练统计、经验参考数组、序列化推理文件字节、滚动状态和进程内存。每个方法在独立进程测 CPU 峰值 RSS 及相对空载增量、GPU 峰值 allocated 和 reserved。GPU 不适用记 NA，不能填 0。参数个数、文件大小和运行时内存不得互相替代。\n- 完整排序版和仅报警版分表。验证 A、B、Test 每个合法端点在两种实现下二值报警一致，才允许把紧凑界限作为等价报警实现报告。不得用它的存储配上完整版的 AP。R0 与同宽稠密卷积 R2 的参数差可引用旧结构表，时延须同机重测才可与新结果并排。R1 曾在部分排序上更好，不能把 R0 写成最优核长。\n\n### 5.2　P1 接续执行\n\n1. 固定种子 1、42、43。R0 每个种子分别生成 REC、STAGE、LIVE、REC_ONLY、STAGE_S2。每个种子重估对应的正常参数和阈值，列出逐种子差、均值、样本标准差和范围。种子 1 直接复用。DUAL 为确定性预测，无需重复。只对自身稳定性作结论，不与单种子基线作统计显著性比较。\n2. 只对种子 1 做两项单因素敏感性。其一为块长 8、16、32，变动时重建整套正常状态。其二为系统 B 分位数 0.985、0.990、0.995，固定分数、只变报警界限。块长 16 和 0.990 始终为主版本，不做笛卡尔积、不据结果改配置。块长试验在进程隔离的派生副本运行，仅替换 W，保存最小差异，确认 W=16 时逐点一致。其他分位点另算等价界限或直接比较分数，不复用 0.99 的 cuts。\n3. I 只接收来源可证、此前未参与本方法开发与测试分析、无共享原始记录的带标签外部数据。先清点已有授权数据的版本、来源、访问记录、工段映射与划分依据。旧 HAI21、SWaT、已分析 WADI、CoMuT 和随机种子均不具备新留出资格。没有可验证的新数据就明确 `PENDING_INDEPENDENT_DATA`，交付一份可执行的独立验证清单。若已有合格且获准使用的独立集，先封存其划分、特征、工段、原模型与对照、标签、事件定义、时间边界和运行计划。本轮数据授权仅覆盖上述两套已用数据，保持新留出集封存，独立实测另行执行。结果不得影响 F 是否交付。\n\n## 6　指标、图表和停止条件\n\n- 点级主指标为平均精确率 AP（average_precision_score）与正常 B 固定阈值下的 F1。并列报 AUROC、Precision、Recall、FPR、TP、FP、TN、FN、样本数和 B 实际越线率。使用带并列的原始连续分数。若分母为零注明，禁止把梯形积分面积混作 AP。\n- 事件级使用官方事件身份。HAI 50 件及 HIGH19 子集。SWaT 36 个官方攻击事件和 Physical 点标签形成的 35 个区间分别保留。10、11 号共用一秒，27、28 号相邻。点级指标只按唯一端点和点标签计算，禁止对事件表求和代替 TP。事件按原时间闭区间与共同键求交。有效端点 n、报警 k，10k≥n 为命中。n=0 单列无有效端点。报告命中分子与有效事件分母、总事件数、每件覆盖率、等权均值、后半覆盖率、首次报警延迟，以及命中和丢失的事件 ID。后半段从零基 floor(n/2) 开始。不要把命中率称作事件 F1。\n- 保留攻击前等长连续正常窗口的可用长度、报警比例、攻击前一秒是否已报警及跨界持续报警，遇缺口或上一攻击停止。无正常前窗记 NA。首次报警时间与攻击前已有报警分开解释。SWaT 所有基线与关键消融均做去掉 28 号的配对表，只移除其评价端点，其他状态、分数、阈值和前窗保持原样。不得用删后结果取代完整测试。\n- 先给一张两数据集主表，再给第三章三判据和筛选表、第四章成对消融与各路径贡献表、逐事件表、去 28 号表、轻量化表、稳定性及敏感性表。配图只做三组主要问题。各数据集共同端点 PR 曲线，按原事件编号排序的覆盖率对照图，以及存储、时延与检测性能对照图。中文图例，含单位、阈值依据、数据集、方法和种子，保留矢量文件及制图数据。\n- 验收逐项检查前缀因果、状态重置、键唯一和一一对齐、相同输入 S2/S3 替换恒等、各自阈值与共同界限、计数守恒、保存回读和输入哈希。对照组缺失时保留已有各行，不在缺失组上作判断。计数与布尔结果精确一致。浮点核对保留原容差，不能依据测试结果放宽。输出失败与修复日志。\n- 报告按四个问题写结论。相对于每个基线，在哪套数据上改变了多少 AP、F1、误报和事件覆盖。S3 对 S2 是否有可重复的增量。背景与保护各自付出了什么代价，去 28 号后是否仍成立。哪些开销更低，哪些开销更高。若点级与事件级、不同数据集或种子间结论相反，逐项列出。不要人为合成总分或宣称全面领先。\n- `REPORT.md` 用中文，首页写关键结果及影响结论的未完成项。另交 `status.json`、`protocol.json`、`asset_inventory.csv`、`split_audit.csv`、`target_diff.csv`、`thresholds.csv`、`main.csv`、`ch3.csv`、`ch4_pairs.csv`、`locked.csv`、`events.csv`、`swat_no28.csv`、`efficiency.csv`、`seeds.csv`、`sensitivity.csv`、`independent.md`、`REPLAY.md`、`SHA256SUMS.txt` 及所需源码和测试。P0、P1、独立验证分别报告执行状态。记录每项是原样复用、重新评分还是补训。另列研究假设的支持、混合、不支持或未决，执行成功与实验支持假设分开。\n- 给用户返回一段可直接粘贴的中文摘要及只含报告、审阅表、图和核验记录的小包，不包含原始数据、模型、密钥或逐点大型数组。若缺文件，指明具体路径、用途及被阻断的行。完成后停止，不启动 GUARD-02，不改方法，不写论文，不操作远端。\n\n## 附　随包工具与启动\n\n若只收到本文，可依第 1 至 6 节实现全部步骤。收到完整包时，先从项目根目录用现有 Python 环境执行以下命令。路径可换成解压位置。\n\n~~~powershell\npython -B MSCAD_FORMAL_01/audit_history.py .\npython -B MSCAD_FORMAL_01/test_formal.py .\n~~~\n\n前一项从本地原实验或发布证据读取四张原表。文件字节与发布版本有差异时，先查换行、编码和来源，再决定该表是否可用。后一项直接核对原 guard.py 并在合成输入上验证公式。两项均不训练模型。新实验的训练、缓存适配、完整评价、效率与报告由本地 Codex 依本任务书实现。对原核心的修改不得伪装成同源复现。\n\n~~~python\nimport formal_core as f\ng = f.guard(repo_root)\n# a、b、t 是按本协议新建的 Batch，包含无标签 r、d、target、group、\n# names 和 (seg,row,sec)。seg 唯一标识一个连续段，row 为原文件行号。\n# b_mask 是从核实过的共同 B 键得到的布尔掩码。对齐索引可用 f.pick_positions。\nmodel = f.fit_stage(g, a, b, b_mask, \"STAGE\")\n# 冻结并保存参数、映射和来源哈希后再接入 t。\nscore, alarm, routes = f.score_stage(g, t, model)\neffects = f.locked_effects(g, t, model)\n# S2 需传入 kind=\"S2\" 的 Batch，d 换成 |z-c|，并重新 fit_stage。\n~~~\n\n若使用本包，当前核验记录见 CHECKS.md，启动文字见 START.txt。执行时先完成能独立运行的单元。若主版本效果不佳，按同一评价协议报告，不开启下一轮搜索。\n",
+  "P0": [
+    "LSTM-AE",
+    "USAD",
+    "GDN",
+    "REC",
+    "DUAL",
+    "STAGE",
+    "S1",
+    "S2",
+    "S2_SKILL",
+    "S3_SKILL",
+    "S3_ALL",
+    "S3_SHORT",
+    "STAGE_LIVE",
+    "STAGE_REC_ONLY",
+    "STAGE_JOINT_ONLY",
+    "STAGE_STATIC",
+    "STAGE_S2"
+  ],
+  "main": [
+    "LSTM-AE",
+    "USAD",
+    "GDN",
+    "REC",
+    "DUAL",
+    "STAGE"
+  ],
+  "dual": [
+    "S1",
+    "S2",
+    "DUAL",
+    "S2_SKILL",
+    "S3_SKILL",
+    "S3_ALL",
+    "S3_SHORT"
+  ],
+  "alias": "DUAL=S3 full",
+  "stage": [
+    "STAGE",
+    "STAGE_LIVE",
+    "STAGE_REC_ONLY",
+    "STAGE_JOINT_ONLY",
+    "STAGE_STATIC",
+    "STAGE_S2"
+  ],
+  "E4_directions": [
+    [
+      "STAGE_LIVE",
+      "STAGE_STATIC"
+    ],
+    [
+      "STAGE",
+      "STAGE_STATIC"
+    ],
+    [
+      "STAGE",
+      "STAGE_LIVE"
+    ],
+    [
+      "STAGE",
+      "STAGE_REC_ONLY"
+    ],
+    [
+      "STAGE",
+      "STAGE_JOINT_ONLY"
+    ],
+    [
+      "STAGE",
+      "STAGE_S2"
+    ]
+  ],
+  "E2_E3_directions": [
+    [
+      "DUAL",
+      "S1"
+    ],
+    [
+      "DUAL",
+      "S2"
+    ],
+    [
+      "S3_SKILL",
+      "S2_SKILL"
+    ],
+    [
+      "DUAL",
+      "S3_SHORT"
+    ],
+    [
+      "DUAL",
+      "S3_ALL"
+    ],
+    [
+      "DUAL",
+      "S3_SKILL"
+    ]
+  ],
+  "P1": {
+    "rows": [
+      "REC",
+      "STAGE",
+      "STAGE_LIVE",
+      "STAGE_REC_ONLY",
+      "STAGE_S2"
+    ],
+    "seeds": [
+      1,
+      42,
+      43
+    ],
+    "block": [
+      8,
+      16,
+      32
+    ],
+    "q": [
+      0.985,
+      0.99,
+      0.995
+    ],
+    "cartesian": false
+  },
+  "key_fields": [
+    "seg",
+    "row",
+    "sec"
+  ],
+  "raw_splits": {
+    "hai": [
+      [
+        [
+          0,
+          172800
+        ],
+        [
+          172800,
+          194400
+        ],
+        [
+          194400,
+          216001
+        ]
+      ],
+      [
+        [
+          0,
+          181440
+        ],
+        [
+          181440,
+          204120
+        ],
+        [
+          204120,
+          226801
+        ]
+      ],
+      [
+        [
+          0,
+          383040
+        ],
+        [
+          383040,
+          430920
+        ],
+        [
+          430920,
+          478801
+        ]
+      ]
+    ],
+    "swat": [
+      [
+        [
+          0,
+          396000
+        ],
+        [
+          396000,
+          445500
+        ],
+        [
+          445500,
+          495000
+        ]
+      ]
+    ]
+  },
+  "expected": {
+    "hai": {
+      "T_raw": 358803,
+      "T_stage": 358488,
+      "T_common": 358468,
+      "A_stage": 91971,
+      "A_common": 91959,
+      "B_stage": 91974,
+      "B_common": 91962
+    },
+    "swat": {
+      "T_raw": 449919,
+      "T_stage": 449793,
+      "T_common": 449785,
+      "A_stage": 49437,
+      "A_common": 49433,
+      "B_stage": 49437,
+      "B_common": 49433
+    }
+  },
+  "natural": {
+    "DUAL": 30,
+    "REC": 63,
+    "STAGE": 63,
+    "GDN": 64
+  },
+  "common": 67,
+  "q": 0.99,
+  "strict": true,
+  "block": 16,
+  "labels": "open only after per-unit blind score sealing",
+  "program_hashes": "each step records adapter hashes before scoring; initial attachment and historical dependencies anchored here"
+}

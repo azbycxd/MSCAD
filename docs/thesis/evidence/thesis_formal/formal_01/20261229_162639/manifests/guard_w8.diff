@@ -1,0 +1,11 @@
+--- guard.py
++++ fguard_w8.py
+@@ -5,7 +5,7 @@
+ from dataclasses import dataclass
+ import numpy as np
+ 
+-W = 16
++W = 8
+ ROWS = ("MAIN", "LIVE", "STAGE", "REC")
+ LOCKED = ("raw", "live", "main", "rec_route", "joint_route")
+ 

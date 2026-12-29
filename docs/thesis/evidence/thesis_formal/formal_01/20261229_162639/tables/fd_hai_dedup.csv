@@ -1,0 +1,3 @@
+﻿nature,dev,dev_start,dev_stop,test,test_start,test_stop,n,equal,different,feature_hash
+RETROSPECTIVE_FIXED_PROTOCOL,train1.csv.gz,0,1,test2.csv.gz,118800,118801,1,1,0,629e89a6989627eba6b7c16935d5148e02f66e66ca0ea400d647b527eb2dacad
+RETROSPECTIVE_FIXED_PROTOCOL,train1.csv.gz,172800,216001,test3.csv.gz,0,43201,43201,43201,0,bf7bf8415e8e9f046a74d67f99964e377fcbd607d2f96791fc46e37709b16703

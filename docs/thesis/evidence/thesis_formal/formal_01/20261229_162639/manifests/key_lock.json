@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/hai_A_keys.npz": "2729aff8cbd0cea5918cc386e3e28fc5e8c7cd2de03dce916a389ff8da9ab3df",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/hai_B_keys.npz": "9f148e1423fda0e7a01e935264323fe9ea6c98f8e2a287491e5642dcd663af83",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/hai_T_keys.npz": "78ba1b7eed526fde3cd26ab010279536ee32867c3c2d16eb9d696545389347d4",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/swat_A_keys.npz": "6bbaa775b2968940f99240dc2ebc6228b406315023f89aa13c3466b302634b72",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/swat_B_keys.npz": "3fa95cd8008b5c456a8cdc98212a413db58913cb42153531238c5f17ca608936",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/swat_T_keys.npz": "40d8eab3b24952ce92472357ccd3a3748dcdc3294c43eb1825c2400d3d97b573",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/split_audit.csv": "8e998311da6aff777bb4b47c017d55a2903c9ed2da4a6a1d39d5761fc55fa855",
+    "outputs/thesis_midterm_s1/cache/attack_v0_labels.npy": "4fc0e339d5ef4a77e4a93f69c098dd42372040542d179f6a04e361b184d408d0",
+    "outputs/thesis_midterm_s1/cache/attack_v0_timestamps.npy": "c52d71e584a26d1e210339d25a39e510772dd07261f44a54cfae7aea18fb8112",
+    "outputs/thesis_midterm_s1/cache/cache_manifest.json": "aceb64295407ee51c91a99e55e6eb28c26a8bd354f5426bba44aac431fffe5ae",
+    "outputs/thesis_t25_swat2015_protocol/point_label_policy.json": "89a4b765086666314cd51032d180a683e98e108520f6871f9bc55399a4590b28"
+  },
+  "at": "2026-12-29T16:31:46.865759+08:00",
+  "program": "84f79ef402b7e668a027143040785dbd2e488bb9192fa580e6d95b11dc9a05f5",
+  "status": "PASS"
+}

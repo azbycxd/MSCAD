@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-29T16:39:38.806901+08:00",
+  "sha": "652e6a5fcd3cf11d84d8985d462a328410b1b3b90a8912ed90cdb11b07b1461c",
+  "cause": "fc.locked_effects uses jf internally but returns j matrix; restore jf via any(axis=1), no rescore or test adjustment",
+  "original": "0c6fd9ff83744dea9b258c918ec2ad9f2519e4ca5c0d30104f92d4343ebe27f2"
+}

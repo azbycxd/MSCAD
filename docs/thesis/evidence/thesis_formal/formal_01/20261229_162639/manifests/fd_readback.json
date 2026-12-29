@@ -1,0 +1,280 @@
+{
+  "at": "2026-12-29T16:37:24.937291+08:00",
+  "program_sha256": "8ec9be6a7eb6969a60dfb93355007bcfa3a61803c8e7ca445b3cc7999604cddf",
+  "results": {
+    "swat": {
+      "scores_exact": 3841593,
+      "keys_exact": true,
+      "no_label_access": true,
+      "raw_residual_reference_threshold_flags": "PASS",
+      "normal_tail": {
+        "DUAL": {
+          "B_at_or_above": 495,
+          "channels_attaining_max_including_ties": [
+            {
+              "target": "FIT601",
+              "n": 495,
+              "median_A": 0.0004523925188869571,
+              "scale_A": 1e-06
+            }
+          ],
+          "n_scale_floor": 1
+        },
+        "S1": {
+          "B_at_or_above": 495,
+          "channels_attaining_max_including_ties": [
+            {
+              "target": "FIT601",
+              "n": 495,
+              "median_A": 0.0010349097337744306,
+              "scale_A": 1e-06
+            }
+          ],
+          "n_scale_floor": 1
+        },
+        "S2": {
+          "B_at_or_above": 521,
+          "channels_attaining_max_including_ties": [
+            {
+              "target": "FIT601",
+              "n": 521,
+              "median_A": 0.0005825172148874735,
+              "scale_A": 1e-06
+            }
+          ],
+          "n_scale_floor": 1
+        }
+      },
+      "checks": {
+        "A": {
+          "natural": 49470,
+          "common": 49433,
+          "prefix": 200,
+          "identity_max": 1.7763568394002505e-15,
+          "reverse_violation_max": 8.881784197001252e-16
+        },
+        "B": {
+          "natural": 49470,
+          "common": 49433,
+          "prefix": 200,
+          "identity_max": 1.7763568394002505e-15,
+          "reverse_violation_max": 8.881784197001252e-16
+        },
+        "T": {
+          "natural": 449859,
+          "common": 449785,
+          "prefix": 400,
+          "identity_max": 7.105427357601002e-15,
+          "reverse_violation_max": 2.7977620220553945e-14
+        }
+      }
+    },
+    "hai": {
+      "scores_exact": 3799572,
+      "keys_exact": true,
+      "no_label_access": true,
+      "raw_residual_reference_threshold_flags": "PASS",
+      "normal_tail": {
+        "DUAL": {
+          "B_at_or_above": 920,
+          "channels_attaining_max_including_ties": [
+            {
+              "target": "P1_B2004",
+              "n": 90,
+              "median_A": 0.0007031813112612362,
+              "scale_A": 0.0006266142419135682
+            },
+            {
+              "target": "P1_B3004",
+              "n": 29,
+              "median_A": 0.012413801991642548,
+              "scale_A": 0.011204767570090932
+            },
+            {
+              "target": "P1_B3005",
+              "n": 7,
+              "median_A": 0.0042928484752986495,
+              "scale_A": 0.003845458703204835
+            },
+            {
+              "target": "P1_B4002",
+              "n": 216,
+              "median_A": 4.220284718758904e-05,
+              "scale_A": 3.765529574096217e-05
+            },
+            {
+              "target": "P1_B400B",
+              "n": 14,
+              "median_A": 0.003909480007763699,
+              "scale_A": 0.004315322161323777
+            },
+            {
+              "target": "P1_FCV02D",
+              "n": 2,
+              "median_A": 0.042367668300288486,
+              "scale_A": 0.050656650857741105
+            },
+            {
+              "target": "P1_FT01",
+              "n": 54,
+              "median_A": 0.043866101317659834,
+              "scale_A": 0.03913328377421672
+            },
+            {
+              "target": "P1_FT01Z",
+              "n": 182,
+              "median_A": 0.05619336131382946,
+              "scale_A": 0.050756706024828076
+            },
+            {
+              "target": "P1_FT02Z",
+              "n": 1,
+              "median_A": 0.0042628500372567935,
+              "scale_A": 0.004359457722658786
+            },
+            {
+              "target": "P1_FT03Z",
+              "n": 13,
+              "median_A": 0.006903097245114953,
+              "scale_A": 0.00634908150894118
+            },
+            {
+              "target": "P1_LIT01",
+              "n": 13,
+              "median_A": 0.009788544896824791,
+              "scale_A": 0.008742339762076865
+            },
+            {
+              "target": "P4_HT_FD",
+              "n": 273,
+              "median_A": 0.12826911297387827,
+              "scale_A": 0.13348050447491927
+            },
+            {
+              "target": "P4_HT_LD",
+              "n": 19,
+              "median_A": 0.010572740676710657,
+              "scale_A": 0.009647815140087574
+            },
+            {
+              "target": "P4_HT_PO",
+              "n": 6,
+              "median_A": 0.008492561519197528,
+              "scale_A": 0.009646440658217795
+            },
+            {
+              "target": "P4_ST_PO",
+              "n": 1,
+              "median_A": 0.011822756662664413,
+              "scale_A": 0.010680881026603584
+            }
+          ],
+          "n_scale_floor": 0
+        },
+        "S1": {
+          "B_at_or_above": 972,
+          "channels_attaining_max_including_ties": [
+            {
+              "target": "P1_FCV02D",
+              "n": 972,
+              "median_A": 0.0068639849489561255,
+              "scale_A": 1e-06
+            }
+          ],
+          "n_scale_floor": 2
+        },
+        "S2": {
+          "B_at_or_above": 920,
+          "channels_attaining_max_including_ties": [
+            {
+              "target": "P1_B2004",
+              "n": 91,
+              "median_A": 0.0007100652501629834,
+              "scale_A": 0.0006351849941044794
+            },
+            {
+              "target": "P1_B3004",
+              "n": 15,
+              "median_A": 0.012415116871979402,
+              "scale_A": 0.011209111415148125
+            },
+            {
+              "target": "P1_B4002",
+              "n": 160,
+              "median_A": 4.206586554479641e-05,
+              "scale_A": 3.7576190434885506e-05
+            },
+            {
+              "target": "P1_B4022",
+              "n": 54,
+              "median_A": 5.462497963573676e-05,
+              "scale_A": 4.857978039602614e-05
+            },
+            {
+              "target": "P1_FCV02D",
+              "n": 1,
+              "median_A": 0.04319478361176421,
+              "scale_A": 0.04917803889724446
+            },
+            {
+              "target": "P1_FT01",
+              "n": 1,
+              "median_A": 0.05101293687025282,
+              "scale_A": 0.045378022566086036
+            },
+            {
+              "target": "P1_FT01Z",
+              "n": 39,
+              "median_A": 0.034177246146570445,
+              "scale_A": 0.030490445563398968
+            },
+            {
+              "target": "P1_FT03Z",
+              "n": 1,
+              "median_A": 0.006040999192122198,
+              "scale_A": 0.005455467364439669
+            },
+            {
+              "target": "P1_LIT01",
+              "n": 5,
+              "median_A": 0.01073174156166104,
+              "scale_A": 0.00954488601248144
+            },
+            {
+              "target": "P4_HT_FD",
+              "n": 553,
+              "median_A": 0.08763383539190892,
+              "scale_A": 0.07946083852419394
+            }
+          ],
+          "n_scale_floor": 0
+        }
+      },
+      "checks": {
+        "A": {
+          "natural": 92070,
+          "common": 91959,
+          "prefix": 1320,
+          "identity_max": 3.552713678800501e-15,
+          "reverse_violation_max": 1.4432899320127035e-15
+        },
+        "B": {
+          "natural": 92073,
+          "common": 91962,
+          "prefix": 1320,
+          "identity_max": 7.105427357601002e-15,
+          "reverse_violation_max": 8.881784197001252e-16
+        },
+        "T": {
+          "natural": 358653,
+          "common": 358468,
+          "prefix": 2200,
+          "identity_max": 5.684341886080802e-14,
+          "reverse_violation_max": 5.684341886080802e-14
+        }
+      }
+    }
+  },
+  "status": "PASS",
+  "nature": "RETROSPECTIVE_FIXED_PROTOCOL"
+}

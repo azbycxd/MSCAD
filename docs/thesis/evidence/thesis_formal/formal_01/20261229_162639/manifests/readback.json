@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-29T16:52:24.715074+08:00",
+  "checks": {
+    "hai": {
+      "rows": 40,
+      "ledger": 2000,
+      "contrasts": 33,
+      "AP_AUROC_exact": true,
+      "all_alarms": true,
+      "event_prechecks": true
+    },
+    "swat": {
+      "rows": 80,
+      "ledger": 2840,
+      "contrasts": 66,
+      "AP_AUROC_exact": true,
+      "all_alarms": true,
+      "event_prechecks": true
+    }
+  },
+  "full_precision": true,
+  "thresholds": 62,
+  "inputs_verified": 56,
+  "index_unchanged": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+  "scope": "Read normal/calibration, scores, keys, raw labels, independently recount all official events, subgroup and prewindows, confusion, AUROC/AP, treatment contrasts including NO28.",
+  "result": "PASS"
+}

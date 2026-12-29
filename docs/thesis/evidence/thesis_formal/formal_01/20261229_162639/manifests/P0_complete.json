@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETED",
+  "at": "2026-12-29T16:49:06.751606+08:00",
+  "P1": {
+    "rows": [
+      "REC",
+      "STAGE",
+      "STAGE_LIVE",
+      "STAGE_REC_ONLY",
+      "STAGE_S2"
+    ],
+    "seeds": [
+      1,
+      42,
+      43
+    ],
+    "block": [
+      8,
+      16,
+      32
+    ],
+    "q": [
+      0.985,
+      0.99,
+      0.995
+    ],
+    "cartesian": false
+  },
+  "dependencies": {
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/P0_blind.json": "b9dc31675d9ef02eedf33ccf6c34cbaa120751b51d68927cfda0270f562263b1",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fp.py": "04224efc8f45cf9469f97638da3ff553ee5caee4a2b9b49627431f1e3d0fbc87",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/ch3.csv": "a80bb71627fa9e7ef3e030b9db6f2c08343add73f58156cd962a28b3438c2fd2",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/ch4_pairs.csv": "725d87b431d1cfc768884d2847c343d7a40fe19876ef82d20ba3bbdd99d881ab",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/efficiency.csv": "55ff2a46e62c1fe2ba19e7bc1d44e9fe6fea4f3a8ee66f4a89703e14bff0e19d",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_alarm.csv": "c4b62ea3b91a869b09b7bc02fa6c966b136466eff83c925ba91edc7b86134788",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_repetitions.csv": "b0f8ddd88dd649f5c0aea6692cc7c5b03aa21999c26a160ba41b638bbf68bf4f",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/main.csv": "504c344bcc0c4377b0c48bf0c166d53292e069cb8277ab0354ed7ebd4cbccf79",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/P0_metrics.csv": "19681b0c4b42bbdb4bb69b5fb44cf75582a8c77e3e6c053f4c2a40e702561c8b"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "commit": "ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4",
+  "path": "docs/thesis/evidence/thesis_diagnostics/ch4_stage_pair/20261229_151946/",
+  "tables": {
+    "metrics.csv": "96218ec1e31cd4fe1fedd1cbe379e3dd98a7d5f010c76ad9100168e902f607d2",
+    "events.csv": "4aadbc987cc824e54aa59abf3a2630b634badd15a875ba93071ed4a0c7e84bf0",
+    "swat_no28.csv": "030a918be3ba599b2a884bd7d6182cf9e9b2f7c07028d6ddbcd1d3bad6bb3f3a",
+    "pairs.csv": "46a2d4ee21171011d66dac777d8e69ff1b85b09a3ddf7079b72631c56406a9de"
+  }
+}

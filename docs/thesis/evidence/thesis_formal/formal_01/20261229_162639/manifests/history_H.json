@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "scope": "Historical protocol only. All GUARD and STAGE-PAIR delivery hashes verified including arrays. Prior exact replay cited; no new H inference or scoring.",
+  "records": {
+    "scope": "ARCHIVE_TABLE_CHECK_ONLY",
+    "source": "ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4",
+    "sha256_matches": [
+      "metrics.csv",
+      "events.csv",
+      "swat_no28.csv",
+      "pairs.csv"
+    ],
+    "event_records": 258,
+    "paired_rows": 6,
+    "summary": [
+      {
+        "dataset": "hai",
+        "method": "STAGE",
+        "mask": "PURGED64",
+        "TP": 6098,
+        "FP": 2777,
+        "F1": 0.684323,
+        "hits": 47,
+        "events": 50,
+        "second_coverage": 0.678204
+      },
+      {
+        "dataset": "hai",
+        "method": "STAGE_LIVE",
+        "mask": "PURGED64",
+        "TP": 3982,
+        "FP": 2284,
+        "F1": 0.5235,
+        "hits": 46,
+        "events": 50,
+        "second_coverage": 0.383382
+      },
+      {
+        "dataset": "hai",
+        "method": "STAGE_REC_ONLY",
+        "mask": "PURGED64",
+        "TP": 5233,
+        "FP": 2633,
+        "F1": 0.622494,
+        "hits": 45,
+        "events": 50,
+        "second_coverage": 0.576158
+      },
+      {
+        "dataset": "swat",
+        "method": "STAGE",
+        "mask": "FULL",
+        "TP": 38878,
+        "FP": 6895,
+        "F1": 0.774508,
+        "hits": 19,
+        "events": 36,
+        "second_coverage": 0.441866
+      },
+      {
+        "dataset": "swat",
+        "method": "STAGE_LIVE",
+        "mask": "FULL",
+        "TP": 2559,
+        "FP": 4331,
+        "F1": 0.083205,
+        "hits": 13,
+        "events": 36,
+        "second_coverage": 0.116044
+      },
+      {
+        "dataset": "swat",
+        "method": "STAGE_REC_ONLY",
+        "mask": "FULL",
+        "TP": 38318,
+        "FP": 8732,
+        "F1": 0.753765,
+        "hits": 18,
+        "events": 36,
+        "second_coverage": 0.411441
+      },
+      {
+        "dataset": "swat",
+        "method": "STAGE",
+        "mask": "EXCLUDE_28",
+        "TP": 6897,
+        "FP": 6895,
+        "F1": 0.403286,
+        "hits": 18,
+        "events": 35,
+        "second_coverage": 0.42592
+      },
+      {
+        "dataset": "swat",
+        "method": "STAGE_LIVE",
+        "mask": "EXCLUDE_28",
+        "TP": 2364,
+        "FP": 4331,
+        "F1": 0.17442,
+        "hits": 13,
+        "events": 35,
+        "second_coverage": 0.11936
+      },
+      {
+        "dataset": "swat",
+        "method": "STAGE_REC_ONLY",
+        "mask": "EXCLUDE_28",
+        "TP": 6335,
+        "FP": 8732,
+        "F1": 0.357113,
+        "hits": 17,
+        "events": 35,
+        "second_coverage": 0.394625
+      }
+    ],
+    "note": "AP/AUROC differences only. Raw scores, thresholds and weights were not replayed."
+  },
+  "GUARD": 85,
+  "STAGE_PAIR": 57,
+  "prior_replay": "6fb3f5d376536fcd91d573bbfde0929258ae560e3ea05766a4502bf0215d51ea",
+  "prior_readback": "7e18813f5f757a70c83b1ef5781938207520bbd75405f02ce7090d944ad3c52a",
+  "old_3B": "FAILED_FUSION_REPRODUCTION"
+}

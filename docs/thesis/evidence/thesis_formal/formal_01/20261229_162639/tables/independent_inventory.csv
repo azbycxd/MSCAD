@@ -1,0 +1,6 @@
+﻿nature,source,version_mapping,history,eligibility,new_test_opened
+I_ELIGIBILITY_ONLY,HAI 21.03,"Official HAI, 3 train + 5 test, P1–P4","F and earlier development, labels and performance accessed",USED,False
+I_ELIGIBILITY_ONLY,SWaT 2015,"Official Physical Normal v1 / Attack v0, P1–P6","F and earlier development, labels and performance accessed",USED,False
+I_ELIGIBILITY_ONLY,WADI.A2,"Official WADI, WADI-A0.5 / B1-Final","Earlier source, attack binding and performance reviewed",USED,False
+I_ELIGIBILITY_ONLY,CoMuT,"Historical/compatibility, synthetic",Earlier controlled mechanism experiments and labels,USED,False
+I_ELIGIBILITY_ONLY,Other local version names,Directory metadata only,"No evidence of prior non-use, disjoint raw records, authorised splits or stage mapping",SEALED_UNVERIFIED,False

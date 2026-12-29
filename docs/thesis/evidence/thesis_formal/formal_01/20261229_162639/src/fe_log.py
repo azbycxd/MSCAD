@@ -1,0 +1,5 @@
+from fe_common import *
+t=rows(tb/'fe_online_check.csv')
+assert len(t)==26
+assert all(row[k]==('True' if row['method']=='STAGE_ALARM' else '') for row in t for k in ['compact_B_online_matches_rank','compact_ABT_all_natural_exact_same_routes'])
+dump(R/'logs/fe_collection_readback.json',dict(nature=TAG,at=time0(),original=sha(S/'fe_collect.py'),error='AssertionError at fe_collect.py:87. Compact checks only apply to STAGE_ALARM, and absent columns are read as empty strings in other CSV rows.',repair='fe_collect_v2.py validates the full row count and exact string equality of every field including empty CSV cells. Original CSV and timing runs kept unmodified.',script=sha(S/'fe_collect_v2.py'),hashes=ha([tb/n for n in ['efficiency.csv','fe_alarm.csv','fe_repetitions.csv','fe_online_check.csv']])))

@@ -1,0 +1,30 @@
+{
+  "nature": "RETROSPECTIVE_FIXED_PROTOCOL",
+  "at": "2026-12-29T16:34:10.236450+08:00",
+  "result": [
+    {
+      "dataset": "hai",
+      "dual_max_abs_diff": 1.7763568394002505e-15,
+      "dual_reset_exact": true,
+      "rank_and_alarms_exact_same_routes": true,
+      "gdn_exact": true
+    },
+    {
+      "dataset": "swat",
+      "dual_max_abs_diff": 1.7763568394002505e-15,
+      "dual_reset_exact": true,
+      "rank_and_alarms_exact_same_routes": true,
+      "gdn_exact": true
+    }
+  ],
+  "files": {
+    "MSCAD_FORMAL_01/formal_core.py": "575ad532383b1458f7ae6af737a12d3bbefafc5ffc2578b5b82002c5309b6983",
+    "outputs/thesis_diagnostics/ch4_stage_pair/20261229_151946/src/guard.py": "f2abab5487ce4b354bd51b58cc34fa9eb8a51a64604021c8a11077bdf865db8b",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fe_common.py": "d3df103270f528202fa065ac2e7d9ba685f229a6f407478922990d124c86c0cd",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fe_pack.py": "2214dc1ebab2506c05d9a0c9a19ff84e19f543b524076deffd65f1b146370753",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fe_run.py": "e66f1e0566dac616b7f2ff7a78b540507f936cefa2a38b7d6a4557f0d7acd280",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fe_worker.py": "1fe1aaf878c430b8ac4c7862b1a52d5fa4552c9ed31eede0faec2aa390235781",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fm.py": "a10e3a719de1a160c09772817beec68e87caea83822aaec400d95a70d5b82dbd",
+    "outputs/thesis_formal/formal_01/20261229_162639/src/fe_test.py": "9ad64fb67fd5c679aa59fb2fa7abe339bf85ae7b431216b175e7c8de0e111e03"
+  }
+}

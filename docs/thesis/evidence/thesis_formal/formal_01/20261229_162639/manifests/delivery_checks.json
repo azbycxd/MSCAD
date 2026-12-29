@@ -1,0 +1,52 @@
+{
+  "task": "FORMAL-01",
+  "nature": "RETROSPECTIVE_FIXED_PROTOCOL",
+  "run_id": "20261229_162639",
+  "unit_tests": {
+    "formal": 12,
+    "delivery": 11,
+    "success": true
+  },
+  "source_hash_checks": "pass",
+  "exact_readback": {
+    "at": "2026-12-29T16:52:24.715074+08:00",
+    "checks": {
+      "hai": {
+        "rows": 40,
+        "ledger": 2000,
+        "contrasts": 33,
+        "AP_AUROC_exact": true,
+        "all_alarms": true,
+        "event_prechecks": true
+      },
+      "swat": {
+        "rows": 80,
+        "ledger": 2840,
+        "contrasts": 66,
+        "AP_AUROC_exact": true,
+        "all_alarms": true,
+        "event_prechecks": true
+      }
+    },
+    "full_precision": true,
+    "thresholds": 62,
+    "inputs_verified": 56,
+    "index_unchanged": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "scope": "Read normal/calibration, scores, keys, raw labels, independently recount all official events, subgroup and prewindows, confusion, AUROC/AP, treatment contrasts including NO28.",
+    "result": "PASS"
+  },
+  "normal_model_assets": 12,
+  "dual": "7641165 natural endpoint scores exact",
+  "efficiency": {
+    "status": "COMPLETE",
+    "processes": 26,
+    "rounds": 130,
+    "n_totals": 130000,
+    "max_batch_delta": 0.06090082913127448,
+    "B_batch1_vs_offline_alarm_differences": 0
+  },
+  "history": "H verified existing replay",
+  "I": "PENDING_INDEPENDENT_DATA",
+  "review_omits": "weights, evaluation input arrays, original data, per-point scores, all executable code, raw logs",
+  "git_index_unchanged": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994"
+}

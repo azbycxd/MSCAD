@@ -1,0 +1,1005 @@
+{
+  "nature": "RETROSPECTIVE_FIXED_PROTOCOL",
+  "status": "COMPLETE",
+  "run_id": "20261229_162639",
+  "at": "2026-12-29T16:49:29.370281+08:00",
+  "inputs": {
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_REC_cpu.json": "f5c1bebb1f79c8af0963bc0d7468ab0afd5f3ef20d8da4e8abe2559404a93da9",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_REC_bundle.json": "025f2dcdd5ec211a8d3f2e33e85825b8e7d36e5a0cc6d5e718e6c3f643da8b66",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_REC_cpu_plan.json": "46ff84ad87c1e7bce49dc3778f4bb88b37ff1bc4c94835f736c4549fe6c58717",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_REC_cpu_runs.npz": "55c3e09254beba68dd0c6c56f28b2c3ec0ecf970ac8a9b5ca007d53990048ef4",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_REC_cuda.json": "f4668b73f705b4bd456e41ed48a3d66209a748ffdfbaf76935c8ad883aece9dc",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_REC_cuda_plan.json": "2008c92f788293af3819b9cc6d193439485dcd7559be55cab89a5639fd4e3e08",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_REC_cuda_runs.npz": "e101ae6a3c02bc9f13c421824f36dc800a4c27bcdf328c24bcb40cd0effdd212",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_LSTM-AE_cpu.json": "1643b89732a60f39f65ec732e55fe44d1538edd7eaddf177445baf33f80997d9",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_LSTM-AE_bundle.json": "b226f6fcfd12b1dbeaeeafd5c48ed943eb31ad5c40e7e9cd6b45e9e4344985b4",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_LSTM-AE_cpu_plan.json": "376bc8f2597849e85a01ac1a605b069df4fa2035942ff91e2b811fbdeba90846",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_LSTM-AE_cpu_runs.npz": "47a68a063c0d9cbf3cc4827115168cd9136888abd6c7b2f6b0c2a0f0048bf6f2",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_LSTM-AE_cuda.json": "7510fb683b8536e2943efdb62f7c925050913b9556af670b111ddfc482f00701",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_LSTM-AE_cuda_plan.json": "fe98ea0889461e73abf7e6e9c36bca56eb28ae97a8e2a4bb1a91bb3966439407",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_LSTM-AE_cuda_runs.npz": "fefb8c100ff1861e09ca1828a70b6a224ab959bf62306bb20442218f047af157",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_USAD_cpu.json": "31e548caadfb3ff970586a00df550d1300d38aacbc9c976744ab9be25de993b2",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_USAD_bundle.json": "356b7f73835b1d4c00b875a5016fcbe0b5487be0a35cb94fdc9f798d51d812d2",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_USAD_cpu_plan.json": "8110901f754057d225e659e80ff840b7b4c6d71a716da90ada943620ce9888f8",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_USAD_cpu_runs.npz": "1c33aeb7db6418e4f9656db0b24d52cdd17da218f2e2fdff6d98d913d98ff0d1",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_USAD_cuda.json": "011334350cdbec80794282f79e3e88fe0387ec167ce5a90b6419315f84c877a9",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_USAD_cuda_plan.json": "19a82a336746c61f8578afe997048d763747ed3165523adfa1c7c5b29de6d5b2",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_USAD_cuda_runs.npz": "6ceb1749fd6c568556573c0d049d2a3d60cce9d4e6903178ab875dc4e858a434",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_GDN_cpu.json": "e404029a59e49841bb773550fa8606ef4d05e17aebb0b4e23fdaee7880a87f14",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_GDN_bundle.json": "bfa21b88c1617c62c0b04c34695f4e9fe590525e1df463ac1a2f34abde315b08",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_GDN_cpu_plan.json": "9a7e1c2ce767a4564942ede7dce5a9b5043a82f85f94b956ecb9120c7f67c7a8",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_GDN_cpu_runs.npz": "c607ad22dc24029930ebfd118dd323c5dce5f7d82a464e5068cddcbdf1ce554f",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_GDN_cuda.json": "e81ff201b4fdb569c00aba5ba1ec8244a68bcf8f6e2ae241e69cb4a69841a643",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_GDN_cuda_plan.json": "acf258c98b55761b7671e9e5c19c75694ef460a5d0b5dde9cfa12aee244bbc4a",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_GDN_cuda_runs.npz": "ae2ed586790c45ac91e8aace5378aced83d212aad9029898c9aafbbf1cb48578",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_DUAL_cpu.json": "b8ef0367a6c9d5bfca10f48d9fe6a0ee65cb5355f0cfa94d8382b33601856e88",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_DUAL_bundle.json": "60bcb15d95274ba5810db57be2784c01075411bcdfe957023b8dd0bb02624719",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_DUAL_cpu_plan.json": "21c8895172404cb9c5b87db044555c6288619c03c7d780f21dda967a60d9d5cc",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_DUAL_cpu_runs.npz": "800af823e9ed46f93eb7cf891f5cef09c3d30caef48d8271bf80c67848ab2e0d",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_cpu.json": "6b02a8d9e69696a3b2e93ae6cf35dbeed7c9f749fe585a6e75233c06d131228d",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_bundle.json": "781e029a1bea39b3ffbc9d39a4f2c88b39649196688a577371be26eeffc8197a",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_cpu_plan.json": "31afbf863154b61892c45923158036a4b461ae5c7855d455146e12d152b6d40e",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_STAGE_cpu_runs.npz": "598f550e01c1424e896e15442be4b8097b9bc7dd9a3ae941456db671ce837719",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_cuda.json": "35d74cfdfabcb8e9b87990a30c5739f54790394cee752b73ce5c460a6a1aa61f",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_cuda_plan.json": "3187e1502c10f97e9ea0088895120dd528fc526027f6887250dc8bb00c35960f",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_STAGE_cuda_runs.npz": "762037e25fefe94f5385ae25b7c47a7f12f0a8457bcca83725c15312e1446806",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_ALARM_cpu.json": "4dedfe598a3e646abebba8735e22de51ca2c6d881633b57645428386a7b8e4d5",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_ALARM_bundle.json": "6c437ae10ded1872ee46d210411bfe022fe408171d2181bdf9b39eae07d23bf3",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_ALARM_cpu_plan.json": "4388f1d4ef6076699f97ff01feec0018234a037497a23bc3bf79a6e56c2e4c05",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_STAGE_ALARM_cpu_runs.npz": "0091320be877ab0a1fc6a20f080c51ceffbda0bccb5f5b171f81cba29e4b5f54",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_ALARM_cuda.json": "61fe24d9cf2b328019bd50a623dd87c61cc55fb0b723c74c2a75d4ba1523b594",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_hai_STAGE_ALARM_cuda_plan.json": "358c252eebb0bf2d158ae7bb5ed041d009a3400533a9d2ec61429300ffd422e6",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_hai_STAGE_ALARM_cuda_runs.npz": "4963ea87761b2b38a910da933a9de6f637d70693aece64d1a862a0e9da74d15d",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_REC_cpu.json": "6015e48107b74d381ac4be0dcef6dde76de3e3ca1743632fbecc4eb066c08e10",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_REC_bundle.json": "5e1067e1263968ec3342aa508a1353abf1d7109348b2899bf8bfacd65fb0271a",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_REC_cpu_plan.json": "4b465424ba8d0e8dd710d1afbdf759f6bf411554c4e29ac1182898ec550675bc",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_REC_cpu_runs.npz": "eb4a25fb16eeee76c532977f999b00b8902fd4a52362febe9556c25c6a9f09b3",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_REC_cuda.json": "f65536c86a47c7bbebd67b5eb551d3094faf027aedeba1986fb99d6785004662",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_REC_cuda_plan.json": "3c1e70618ba8b9c7ad47ea87560f11b56f0f6190b05ad940bebb1dafa833840a",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_REC_cuda_runs.npz": "3fb0e479aa85349924bb785e80583f2deb517627c7f23135cf5c50a6c2e6839b",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_LSTM-AE_cpu.json": "c019e1dd91756f32e02546535303610599b7bae3758aebfd8c57b7cf1cb07d79",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_LSTM-AE_bundle.json": "ffe009161c0cf44f2c2679ea815b6d35c891187485dc08c84fb9609eccf9306e",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_LSTM-AE_cpu_plan.json": "b8fd52c3e50d77f36a5d05f1aed74eff140dd488827d0c1cc106e4e0abfbe842",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_LSTM-AE_cpu_runs.npz": "0d9fb5f35e0fa17d3bab58ccde0e87a8a9f9f955cbefd15377ec6b0f8f2aabd1",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_LSTM-AE_cuda.json": "69241f1ee5a405d535d28aa22e0aeb977eca0b2f2e41f650119ba0a2c0d8143e",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_LSTM-AE_cuda_plan.json": "a8db1203236570f473e7370c97c597a74998d7bbb17eaf1214292560293800ca",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_LSTM-AE_cuda_runs.npz": "571a2cb21d8170d02e4ffaa89e7006340ec13e08ac28ea6469cffce37f63f533",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_USAD_cpu.json": "29b7c6a42d5e3c76862216fc3c0fc61d5555b2a6c0007f7a390a625c37f16699",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_USAD_bundle.json": "5733e2c04dda25c249c79e22f2f657dcfbbb3e42ef6546bf577129b3bb3cb98c",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_USAD_cpu_plan.json": "a53911cebd52e89f4d057b7a2b0e9b5c17aadeb2edab592923b9dfc5a608beaf",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_USAD_cpu_runs.npz": "93fdc69f39af5a6943fe74fc1cddf841282accb069688aa6f7a8d686c6eb2b37",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_USAD_cuda.json": "db4ba160bff8a24c365a31553b443ed484ae47b166ba9b842847988d02b05f3d",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_USAD_cuda_plan.json": "39a69977fa6d59cfcf8678f999acd19eee16446f6889aa979187c21e306855c2",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_USAD_cuda_runs.npz": "e32992954c0925aa58ad9bb1704c93d8b354ee08188ac42ccd9f8698b10710d5",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_GDN_cpu.json": "6ffe19103d8e563c17fe4418abacc85ced516647e8a203bc1f1109922f78304a",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_GDN_bundle.json": "9c0c2219942978790c683f5caec26181d0cf7f582dc68163a146f747f9c5d107",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_GDN_cpu_plan.json": "e00de00c38f173fd1db48f0cc73fa4275672e2a377aaf4b75d3fcc946980006e",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_GDN_cpu_runs.npz": "7ff921476be73a990d3260bae7178540f3eb5ffc553d0d16fde293303692693e",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_GDN_cuda.json": "d4b598acf3434c1010ee7fb225607040f30378b389876397dfaf16e8249b88c8",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_GDN_cuda_plan.json": "64d2596e12ca929d9d32717a57381975d705188e48739b161eb5f32655cbeeb9",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_GDN_cuda_runs.npz": "cd6fa559985be11c2198de1869a4ebc79cfd71c731fb714ec3d6db3898ea2898",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_DUAL_cpu.json": "844d1a3ef21fa2a8ceafeb45205ea8caa52c255706e17e035712819f2880f19c",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_DUAL_bundle.json": "92d1a3d3460220734f0ed98c208add021d596f92426c37d1140297bae1abd7e1",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_DUAL_cpu_plan.json": "34cdefcd5fe7e9aada9b9e0369382e797f9b50cc1afb7b8508005050d7b5544b",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_DUAL_cpu_runs.npz": "823beca39992e1a081ce0d50133160fad56c85655d10795a7e85b3be1e7b9b38",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_cpu.json": "2477e872ac35045ee2acd02ff236ab559b2197d4544403b3b964a7d3ce6d679a",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_bundle.json": "cc4f886a994db1632c6a9b3c3b3d3c488a343453b805d483a9b11a2ade27491d",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_cpu_plan.json": "05310b49d8141d9609d17ef0b96da848ad7aa02375de165a2e10b70d756926c7",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_STAGE_cpu_runs.npz": "d4d3cbff4493c6764db44b2d52077ff7e6d3870a3970e3bd4f0d833742a65b6a",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_cuda.json": "5bc289d84982e53b91f722177844445366e50038382154539d23e65fec2834b4",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_cuda_plan.json": "bd46a6e3a643f1497a55041d7531dc11a65c0da385e9ef12a6000631285832ac",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_STAGE_cuda_runs.npz": "7cb5a1d8c592a1352396754a75a96e6f8ee2c6452f8641eeb371df8124fa80c0",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_ALARM_cpu.json": "4f50aeea2b65cdcb24b6e1ecaabc570a4dace0d6ab4efcc0a9757ca673be91ac",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_ALARM_bundle.json": "e1d59b6c1270059735f51633ce2ccfb638f79dbc572febb4654c8eea95d50d82",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_ALARM_cpu_plan.json": "2e8763eec6af11a710dd2d01c23d88c992ea18a8aaa2c7a9e69ee41e83aa1f37",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_STAGE_ALARM_cpu_runs.npz": "a13aed8533ecc14f672d8fa9467a62eb77226fc57092a0fe95e22f8199a76a45",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_ALARM_cuda.json": "1a55a23cd6416c652723789666fe385d09ba64738e85996c7039bff646428dc4",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/fe_swat_STAGE_ALARM_cuda_plan.json": "c230371880760aa8168697669de9938d16611873ff06dc77a7ebec10267b8b74",
+    "outputs/thesis_formal/formal_01/20261229_162639/cache/fe_runtime/fe_swat_STAGE_ALARM_cuda_runs.npz": "dba1d7039bc5fa8a5398a08eb3cec31167b57aa8d657cc0cd508a441abacb7de"
+  },
+  "program": "05acf7c274b68e3aa2c2b12a4dacccc20528d620388c14d58ed133701b3a130f",
+  "outputs": {
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/efficiency.csv": "55ff2a46e62c1fe2ba19e7bc1d44e9fe6fea4f3a8ee66f4a89703e14bff0e19d",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_alarm.csv": "c4b62ea3b91a869b09b7bc02fa6c966b136466eff83c925ba91edc7b86134788",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_online_check.csv": "d85bb6a7808149062d9c9b511dfae1adfe574dbdd47ba77f2ed9564d687d7c03",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_repetitions.csv": "b0f8ddd88dd649f5c0aea6692cc7c5b03aa21999c26a160ba41b638bbf68bf4f"
+  },
+  "hardware": {
+    "fe_hai_REC_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_hai_REC_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_hai_LSTM-AE_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_hai_LSTM-AE_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_hai_USAD_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_hai_USAD_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_hai_GDN_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_hai_GDN_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_hai_DUAL_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "NA",
+      "cuda_runtime": "NA",
+      "torch_threads": "NA",
+      "torch_interop": "NA",
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_hai_STAGE_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_hai_STAGE_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_hai_STAGE_ALARM_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_hai_STAGE_ALARM_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_swat_REC_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_swat_REC_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_swat_LSTM-AE_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_swat_LSTM-AE_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_swat_USAD_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_swat_USAD_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_swat_GDN_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_swat_GDN_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_swat_DUAL_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "NA",
+      "cuda_runtime": "NA",
+      "torch_threads": "NA",
+      "torch_interop": "NA",
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_swat_STAGE_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_swat_STAGE_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    },
+    "fe_swat_STAGE_ALARM_cpu": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "NA",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NA"
+    },
+    "fe_swat_STAGE_ALARM_cuda": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "logical_cpu": 12,
+      "OS": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.19",
+      "numpy": "2.2.5",
+      "torch": "2.12.1+cu126",
+      "cuda_runtime": "12.6",
+      "torch_threads": 1,
+      "torch_interop": 1,
+      "threadpools": [
+        {
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "version": "2025.0-Product"
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "gpu": "NVIDIA GeForce RTX 4060"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4060, 617.42, 8188 MiB",
+  "processes": 26,
+  "rounds": 130,
+  "n_totals": 130000,
+  "synthetic": {
+    "nature": "RETROSPECTIVE_FIXED_PROTOCOL",
+    "at": "2026-12-29T16:34:10.236450+08:00",
+    "result": [
+      {
+        "dataset": "hai",
+        "dual_max_abs_diff": 1.7763568394002505e-15,
+        "dual_reset_exact": true,
+        "rank_and_alarms_exact_same_routes": true,
+        "gdn_exact": true
+      },
+      {
+        "dataset": "swat",
+        "dual_max_abs_diff": 1.7763568394002505e-15,
+        "dual_reset_exact": true,
+        "rank_and_alarms_exact_same_routes": true,
+        "gdn_exact": true
+      }
+    ],
+    "files": {
+      "MSCAD_FORMAL_01/formal_core.py": "575ad532383b1458f7ae6af737a12d3bbefafc5ffc2578b5b82002c5309b6983",
+      "outputs/thesis_diagnostics/ch4_stage_pair/20261229_151946/src/guard.py": "f2abab5487ce4b354bd51b58cc34fa9eb8a51a64604021c8a11077bdf865db8b",
+      "outputs/thesis_formal/formal_01/20261229_162639/src/fe_common.py": "d3df103270f528202fa065ac2e7d9ba685f229a6f407478922990d124c86c0cd",
+      "outputs/thesis_formal/formal_01/20261229_162639/src/fe_pack.py": "2214dc1ebab2506c05d9a0c9a19ff84e19f543b524076deffd65f1b146370753",
+      "outputs/thesis_formal/formal_01/20261229_162639/src/fe_run.py": "e66f1e0566dac616b7f2ff7a78b540507f936cefa2a38b7d6a4557f0d7acd280",
+      "outputs/thesis_formal/formal_01/20261229_162639/src/fe_worker.py": "1fe1aaf878c430b8ac4c7862b1a52d5fa4552c9ed31eede0faec2aa390235781",
+      "outputs/thesis_formal/formal_01/20261229_162639/src/fm.py": "a10e3a719de1a160c09772817beec68e87caea83822aaec400d95a70d5b82dbd",
+      "outputs/thesis_formal/formal_01/20261229_162639/src/fe_test.py": "9ad64fb67fd5c679aa59fb2fa7abe339bf85ae7b431216b175e7c8de0e111e03"
+    }
+  },
+  "max_batch_delta": 0.06090082913127448,
+  "B_batch1_vs_offline_alarm_differences": 0,
+  "B_differences_are_diagnostic": true,
+  "same_route_compact_check": {
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/hai_STAGE_1_pass.json": "0d36a0be128bb59fd9c49d04e55be187b9c4ec7972465e912ae0559a9673b0e0",
+    "outputs/thesis_formal/formal_01/20261229_162639/manifests/swat_STAGE_1_pass.json": "4ac284ab635268c1be7bf232421e30eb4e1cee18eb9da61d0758e092e5998e76"
+  },
+  "no_test_read": true
+}

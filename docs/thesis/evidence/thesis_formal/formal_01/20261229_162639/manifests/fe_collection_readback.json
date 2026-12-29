@@ -1,0 +1,14 @@
+{
+  "nature": "RETROSPECTIVE_FIXED_PROTOCOL",
+  "at": "2026-12-29T16:49:24.734116+08:00",
+  "original": "3aea726fb332f76015987fb07032e226ac198e8e2899a5045ada211726c76e9c",
+  "error": "AssertionError at fe_collect.py:87. Compact checks only apply to STAGE_ALARM, and absent columns are read as empty strings in other CSV rows.",
+  "repair": "fe_collect_v2.py validates the full row count and exact string equality of every field including empty CSV cells. Original CSV and timing runs kept unmodified.",
+  "script": "05acf7c274b68e3aa2c2b12a4dacccc20528d620388c14d58ed133701b3a130f",
+  "hashes": {
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/efficiency.csv": "55ff2a46e62c1fe2ba19e7bc1d44e9fe6fea4f3a8ee66f4a89703e14bff0e19d",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_alarm.csv": "c4b62ea3b91a869b09b7bc02fa6c966b136466eff83c925ba91edc7b86134788",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_online_check.csv": "d85bb6a7808149062d9c9b511dfae1adfe574dbdd47ba77f2ed9564d687d7c03",
+    "outputs/thesis_formal/formal_01/20261229_162639/tables/fe_repetitions.csv": "b0f8ddd88dd649f5c0aea6692cc7c5b03aa21999c26a160ba41b638bbf68bf4f"
+  }
+}

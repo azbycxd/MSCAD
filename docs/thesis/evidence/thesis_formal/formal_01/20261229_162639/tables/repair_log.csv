@@ -1,0 +1,5 @@
+﻿item,original,resolution,evidence
+历史 CoMuT 范围检查,rmj-short-mode-correlation-on-2 的 S2 AP 为 1.0000000000000002,原值保留，逐项精确匹配 39 对指标，未改容差,manifests/H_controls.json
+GDN SWaT 和 HAI 验源,标准化器记录指向 B1 共用函数，最初的同文件断言失败,单独核对模型和正式调用的 B1 标准化器哈希及 Train 数值,manifests/fn_assets.json
+共同界限 J 数据形状,随包函数内部使用逐点 jf，返回每工段 j，初次评价报形状冲突,跨列 any，与共同报警和 J 独有并集逐点相等，保持原分数,manifests/P0_eval_adapter.json
+E6 表回读,仅报警版本诊断字段在其余行留空，初版字典键比较失败,按原 CSV 全列核验空值，保留原始计时,logs/fe_collection_readback.json

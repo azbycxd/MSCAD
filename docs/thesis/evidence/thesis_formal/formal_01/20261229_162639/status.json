@@ -1,0 +1,678 @@
+{
+  "task": "MSCAD FORMAL-01",
+  "run_id": "20261229_162639",
+  "at": "2026-12-29T16:59:16.225920+08:00",
+  "nature": "RETROSPECTIVE_FIXED_PROTOCOL",
+  "status": "FORMAL_01_P0_P1_COMPLETED",
+  "H": {
+    "status": "VERIFIED_ARCHIVE_AND_PRIOR_REPLAY",
+    "tables": 4,
+    "guard": 85,
+    "stage_pair": 57,
+    "new_H_replay": false,
+    "v6_controlled_targets": 6,
+    "v6_comut_cases": 13,
+    "swat_3B": "FAILED_FUSION_REPRODUCTION"
+  },
+  "P0": {
+    "status": "COMPLETED",
+    "rows": 34,
+    "results": {
+      "E1": {
+        "status": "COMPLETED",
+        "file": "tables/main.csv",
+        "sha256": "504c344bcc0c4377b0c48bf0c166d53292e069cb8277ab0354ed7ebd4cbccf79",
+        "datasets": [
+          "hai",
+          "swat"
+        ]
+      },
+      "E2": {
+        "status": "COMPLETED",
+        "file": "tables/ch3_pairs.csv",
+        "sha256": "3915394e9d6c9e6e06c2ed8e5c320d4d114e3a39091535094b909c7b8802a4c9",
+        "datasets": [
+          "hai",
+          "swat"
+        ]
+      },
+      "E3": {
+        "status": "COMPLETED",
+        "file": "tables/target_diff.csv",
+        "sha256": "89b4a0c44d9404df59abcdc7ca0ec9c42ebb0686c34c197a586a8fe16b753b79",
+        "datasets": [
+          "hai",
+          "swat"
+        ]
+      },
+      "E4": {
+        "status": "COMPLETED",
+        "file": "tables/ch4_pairs.csv",
+        "sha256": "725d87b431d1cfc768884d2847c343d7a40fe19876ef82d20ba3bbdd99d881ab",
+        "datasets": [
+          "hai",
+          "swat"
+        ]
+      },
+      "E5": {
+        "status": "COMPLETED",
+        "file": "tables/locked.csv",
+        "sha256": "243c091cd4a59069ed1d1702a482798d9e93c7d30ac0f4d22c8479d2983d2821",
+        "datasets": [
+          "hai",
+          "swat"
+        ]
+      },
+      "E6": {
+        "status": "COMPLETED",
+        "file": "tables/efficiency.csv",
+        "sha256": "55ff2a46e62c1fe2ba19e7bc1d44e9fe6fea4f3a8ee66f4a89703e14bff0e19d",
+        "datasets": [
+          "hai",
+          "swat"
+        ]
+      }
+    }
+  },
+  "P1": {
+    "status": "COMPLETED",
+    "new_rows": 28,
+    "seeds": [
+      1,
+      42,
+      43
+    ],
+    "reused_seed": 1,
+    "R0": "Frozen checkpoints. Same-key STAB MAE exact for seeds 42/43",
+    "W": "8,16,32; W16 exact",
+    "q": "0.985,0.990,0.995; score reuse",
+    "cartesian": false,
+    "tables": [
+      "seeds",
+      "seed_pairs",
+      "seed_stats",
+      "seed_delta_stats",
+      "sensitivity"
+    ]
+  },
+  "I": {
+    "status": "PENDING_INDEPENDENT_DATA",
+    "review": "completed",
+    "new_test_opened": false,
+    "reason": "尚无可证未参与开发、原始记录互斥且获准启封的外部数据",
+    "file": "independent.md"
+  },
+  "units": [
+    {
+      "dataset": "hai",
+      "method": "LSTM-AE",
+      "seed": 1,
+      "sha256": "87f505c3eaa080be206dfa0a891f80a737a1a18260887679958155289ad0550f",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD B; REUSE E2-R1D uncalibrated T MSE by complete window"
+    },
+    {
+      "dataset": "hai",
+      "method": "USAD",
+      "seed": 1,
+      "sha256": "5c7a18ea0907ad27000f44130a50ff2cc3f39ef140bb0ce1902b3f6992f873e3",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD B; REUSE E2-R1D uncalibrated T MSE by complete window"
+    },
+    {
+      "dataset": "hai",
+      "method": "GDN",
+      "seed": 1,
+      "sha256": "7d5ecd815748873ae77a963cc2016879e77701e3c5d346c7afd352dc0417976f",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD A/B/T. Fresh A med/IQR and per-span smoothing."
+    },
+    {
+      "dataset": "hai",
+      "method": "REC",
+      "seed": 1,
+      "sha256": "e0ec3cedd16299df207deb12f747b20ed7c54d4aeca6ee38c402cd41824fdb3e",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae"
+    },
+    {
+      "dataset": "hai",
+      "method": "DUAL",
+      "seed": 1,
+      "sha256": "bcee1891b7f08b779eecaf44df5b5ade67cd589696eaafa3c011cfccdf5d54d3",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE",
+      "seed": 1,
+      "sha256": "189409004af6ccf0e1755f25c6646496b752912f56ca089878ccd2190c05b767",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "S1",
+      "seed": 1,
+      "sha256": "9a1c7dbb475d65ca970f108189b05f70ca31b4886c79940a281ea2d789b71fa1",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "hai",
+      "method": "S2",
+      "seed": 1,
+      "sha256": "8015600165657d8b6838d9958ae90ba518cc279fd63840036b37c6f4a5371c0d",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "hai",
+      "method": "S2_SKILL",
+      "seed": 1,
+      "sha256": "8015600165657d8b6838d9958ae90ba518cc279fd63840036b37c6f4a5371c0d",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "hai",
+      "method": "S3_SKILL",
+      "seed": 1,
+      "sha256": "bcee1891b7f08b779eecaf44df5b5ade67cd589696eaafa3c011cfccdf5d54d3",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "hai",
+      "method": "S3_ALL",
+      "seed": 1,
+      "sha256": "6aba64774393795340e98d489626810db752502e33b2646138645a0f8672eb2e",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "hai",
+      "method": "S3_SHORT",
+      "seed": 1,
+      "sha256": "b24a59eb80df928cd6e899a22629c3c8a75a182a15a9da0e4cc5e5c919f139a1",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_LIVE",
+      "seed": 1,
+      "sha256": "eb482e90fadb82cd044299e05255bca944cdb19eac5838dbb9dc8193766affe2",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_REC_ONLY",
+      "seed": 1,
+      "sha256": "9a02c9217cb69fab393ef190ee0f29ac6773f95f851485cb71ea549852fad380",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_JOINT_ONLY",
+      "seed": 1,
+      "sha256": "5f2a775e1719530802e27b713aaeeedca1d88d7ab2b22de9bac2afd680968416",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_STATIC",
+      "seed": 1,
+      "sha256": "cce05cbfefb0b79c3ef3463fce2007e65e95250f7f619b1cfbce1122302d4bdb",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_S2",
+      "seed": 1,
+      "sha256": "f750b8a2016e316617e982a8eab3651f074c1ee18a1033d39a8535459c1c5a92",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "LSTM-AE",
+      "seed": 1,
+      "sha256": "ab3d4478c963b172c58b2badb642909503764c757d9c7f9f781a8b21db057c8e",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD B; REUSE E2-R1D uncalibrated T MSE by complete window"
+    },
+    {
+      "dataset": "swat",
+      "method": "USAD",
+      "seed": 1,
+      "sha256": "745c43141103bb9c0af47581f5e089d645155170c835a76712f8a055a42bb679",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD B; REUSE E2-R1D uncalibrated T MSE by complete window"
+    },
+    {
+      "dataset": "swat",
+      "method": "GDN",
+      "seed": 1,
+      "sha256": "129f0e136547af26820f826ce4206fa2738bd98a6bb83a7967d5d5da60cbc812",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD A/B/T. Fresh A med/IQR and per-span smoothing."
+    },
+    {
+      "dataset": "swat",
+      "method": "REC",
+      "seed": 1,
+      "sha256": "612336444af5b368b15aa662ef756f423a6e4341ab4f68f55cd55f9be7f87241",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae"
+    },
+    {
+      "dataset": "swat",
+      "method": "DUAL",
+      "seed": 1,
+      "sha256": "06ecef4111f76152b148f88b9390742afb9f79790265be53dee8824a0cd57c86",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE",
+      "seed": 1,
+      "sha256": "84a86255f76397cd91314c77bcf639f759c011088cab93c77a35dbe025a50269",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "S1",
+      "seed": 1,
+      "sha256": "fe25dac81e63589d47bb421b1f57189a901c1e1664237bcad1a8541816bf9f7e",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "swat",
+      "method": "S2",
+      "seed": 1,
+      "sha256": "b6cbb582fb67ed4731b0f0300ff5efeb38683bc04a26aa7f5d478ead5f2ffdcf",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "swat",
+      "method": "S2_SKILL",
+      "seed": 1,
+      "sha256": "a9965c8443f2dc2bbdcd8f2088adb5b4b35c5ae8875950356d0a41018ed25d96",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "swat",
+      "method": "S3_SKILL",
+      "seed": 1,
+      "sha256": "ecf5bb49b94d3a9abe852d80c3dbcc441f165fb5a7c159b98742ef1bea5ad446",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "swat",
+      "method": "S3_ALL",
+      "seed": 1,
+      "sha256": "83506a7cf1a80613d1d61946b9d716c036109200f46e7f64a9ca08f4110089bf",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "swat",
+      "method": "S3_SHORT",
+      "seed": 1,
+      "sha256": "594363b504df5d3bb3bb8626d16ec52a983f840a74cbba5b8842a09699839bb7",
+      "status": "PASS",
+      "action": "Normal-only deterministic refit, independent F scoring, shared per lag family"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_LIVE",
+      "seed": 1,
+      "sha256": "19703f96379dfb1afbbb16351f8cf84c83842bd9d240a00260727d57520bb937",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_REC_ONLY",
+      "seed": 1,
+      "sha256": "bcdd6f60d67e589df3db0693ecd0cd216575b48d8cee2b43eaf432234f7ade05",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_JOINT_ONLY",
+      "seed": 1,
+      "sha256": "f8d5dd0b63b279aec765042b62c6cedaeede1b7a3aabea9d0281c2b0b3c54533",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_STATIC",
+      "seed": 1,
+      "sha256": "70633202d52ac6813295ad2b3fd354d02511f98fef71eb9862e72165787d57c4",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_S2",
+      "seed": 1,
+      "sha256": "05d124a64faebba9bbcf58133e4cac1ecb65b946be840e74d93877f568019cf6",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "REC",
+      "seed": 42,
+      "sha256": "c2bcb6b37fb3ef209eeefb2d93dfcfc6870424e39ca6fb7f755c897dd3a0fb56",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean."
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE",
+      "seed": 42,
+      "sha256": "63442fd44884b4801200a75412ef985cefe32af7778f36d9d420549f17bb1c36",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_LIVE",
+      "seed": 42,
+      "sha256": "0f96ebd8c4cdf326227351209e34418238bfdada273d6b8dd5405f49a5ca3445",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_REC_ONLY",
+      "seed": 42,
+      "sha256": "0a12c595fc72035a1e5702994dfbe1fc9d64e6b77ea2aac3814d7d44a53bbeab",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_S2",
+      "seed": 42,
+      "sha256": "576063204e10ae21baeb85a45d8d2aad6b8c09a903517f7bcbc45babbe2b1ae1",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "REC",
+      "seed": 43,
+      "sha256": "1495f735dcd0f33648b5f8750ae41c29f0bc34bbe5f73d2b5f7d94679bf076ea",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean."
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE",
+      "seed": 43,
+      "sha256": "d537fef47f013a66b600d3a2160af6f8f918715c73ad7ce601828e02b62a20cb",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_LIVE",
+      "seed": 43,
+      "sha256": "2da722dc8dca492c602d1159e1ba81a134211ceb062644f7103ced52f1805727",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_REC_ONLY",
+      "seed": 43,
+      "sha256": "76d954cd23349c304fe4df463612625c28da272de5897dc524726e6ef772cc3e",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_S2",
+      "seed": 43,
+      "sha256": "674be768b6da4d2907a565658becc06147d7602ec2b8c936183df0821df82377",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_W8",
+      "seed": 1,
+      "sha256": "afadfdc7b021638d39a88bb21b5ea8d971fffd1585ee8ecfc5948b3a90fe62a7",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_W32",
+      "seed": 1,
+      "sha256": "bdd0da5ffcac5f5902f72aed8d5092f61984f8b501b07fc981bbb3178bbdff4c",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_Q985",
+      "seed": 1,
+      "sha256": "699a442bd092db87e9e181950f30068812f81b9b8468b22aee079bc86b838b51",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Same score, new strict B q"
+    },
+    {
+      "dataset": "hai",
+      "method": "STAGE_Q995",
+      "seed": 1,
+      "sha256": "b8b816728ceba00c8911293b2aff6f92bfc9941ead2d384202d49d0b2884d236",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Same score, new strict B q"
+    },
+    {
+      "dataset": "swat",
+      "method": "REC",
+      "seed": 42,
+      "sha256": "9105d059667e2640ab2652416484e14cf67fe91c02cc3d51bbaee58c3d3f348e",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean."
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE",
+      "seed": 42,
+      "sha256": "0b07e91017291272ac24cfb79cc756324539e209f08ccba46151918d122bfa43",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_LIVE",
+      "seed": 42,
+      "sha256": "4850ce4829c31de980d1cc7a800fdfde13e810114192a59c61cb79bd2c27dd25",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_REC_ONLY",
+      "seed": 42,
+      "sha256": "d50f8230714efc2203b440152193b684bf8ad3e4632b14f6b933850e2542361c",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_S2",
+      "seed": 42,
+      "sha256": "344dd306838864876fa9d6c2378853241da0129045c87d4a30b5c2d022010c24",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "REC",
+      "seed": 43,
+      "sha256": "a7f74ab817fb1d415c11ab8141edcd2b1817c0e67010bb1867c4dbda213d9a31",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean."
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE",
+      "seed": 43,
+      "sha256": "55b9b376244541f508c0633baecf475adbac6a678e0b25f41940f41d151cd4e2",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_LIVE",
+      "seed": 43,
+      "sha256": "f17c406b21452e84e962595164e7630643a54abd0d1e538c79a4a2dc05451341",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_REC_ONLY",
+      "seed": 43,
+      "sha256": "0ada23080555c852c8ca6613329acf3e2313da8f61c9deaf05894b177c91ebaa",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_S2",
+      "seed": 43,
+      "sha256": "ae6dfc39fe2db553e67d31304871ada882de19f5e2f93bf6c4e9be9a21d84a16",
+      "status": "PASS",
+      "action": "FROZEN_FORWARD for missing per-channel errors. STAB only has mean. | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_W8",
+      "seed": 1,
+      "sha256": "97917a29bbf4f1f65b9b639e2a73857147039c0a35f8cb2ae161fcf45bfb11d1",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_W32",
+      "seed": 1,
+      "sha256": "faea470eb8992bff7b4f60b3852810443260d8c81dda753458fce3974c8f5659",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Rebuilt A reference, new B threshold, reset per segment and split"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_Q985",
+      "seed": 1,
+      "sha256": "e95aedaf38da025bb6775e2d47084b3f683bfc17ea737e057039c29d7a062c4b",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Same score, new strict B q"
+    },
+    {
+      "dataset": "swat",
+      "method": "STAGE_Q995",
+      "seed": 1,
+      "sha256": "6382cb03ca6ea0895dd2bb4aff5d62d1d3ac1fbaafa9a2ca4ffa4ae3ce3e058c",
+      "status": "PASS",
+      "action": "REUSE FEAS errors + STAB endpoint_mae | Normal-only deterministic refit, independent F scoring, shared per lag family | Same score, new strict B q"
+    }
+  ],
+  "research": {
+    "主表种子1的AP与F1提升": "支持，限六行与当前共同端点",
+    "事件覆盖全面领先": "不支持",
+    "S3对同构S2的增量": "混合，HAI21三次小幅提升，SWaT无一致正增量，两套均无新增命中",
+    "保护提高后半响应": "支持响应恢复，同时增加误报",
+    "动态校正无损降误报": "不支持",
+    "SWaT跨种子稳定": "不支持",
+    "轻量化": "混合，紧凑版节省存储，完整排序版时延和包体代价明显",
+    "独立泛化": "未决"
+  },
+  "tests": {
+    "attachment": 12,
+    "delivery": 11,
+    "readback": {
+      "at": "2026-12-29T16:52:24.715074+08:00",
+      "checks": {
+        "hai": {
+          "rows": 40,
+          "ledger": 2000,
+          "contrasts": 33,
+          "AP_AUROC_exact": true,
+          "all_alarms": true,
+          "event_prechecks": true
+        },
+        "swat": {
+          "rows": 80,
+          "ledger": 2840,
+          "contrasts": 66,
+          "AP_AUROC_exact": true,
+          "all_alarms": true,
+          "event_prechecks": true
+        }
+      },
+      "full_precision": true,
+      "thresholds": 62,
+      "inputs_verified": 56,
+      "index_unchanged": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+      "scope": "Read normal/calibration, scores, keys, raw labels, independently recount all official events, subgroup and prewindows, confusion, AUROC/AP, treatment contrasts including NO28.",
+      "result": "PASS"
+    },
+    "R0_and_baselines": 12,
+    "dual_exact": 7641165,
+    "resource_processes": 26,
+    "rounds": 130,
+    "online_B_binary_differences": 0
+  },
+  "repair_log": "tables/repair_log.csv",
+  "input_versions": {
+    "git": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "publication": "ce6b08a4c33c6a286e8dee3bd3b7f2421e5e22e4",
+    "protocol": "b19623b2c0ecc81f923614d29bb4e623d45e12e2f4a348fb0e8b4a240fc7686c",
+    "frozen_inputs": 56,
+    "index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994"
+  },
+  "experiment_boundaries": {
+    "neural_training": false,
+    "normal_ridge_refit": true,
+    "required_frozen_inference": true,
+    "PA": false,
+    "test_tuning": false,
+    "history_changed": false,
+    "paper_changed": false,
+    "git_writes": false,
+    "external_upload": false
+  },
+  "missing_F_cells": [],
+  "files": {
+    "report": "REPORT.md",
+    "table": "tables/main.csv",
+    "replay": "REPLAY.md",
+    "tables": "tables",
+    "figures": "figures",
+    "local_verification": "SHA256SUMS.txt",
+    "review": "FORMAL_01_REVIEW.zip"
+  }
+}
