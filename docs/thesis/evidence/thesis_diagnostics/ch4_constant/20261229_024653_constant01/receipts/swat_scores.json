@@ -1,0 +1,39 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "normal_sha": "4bafcc1799d038b11a8f19ff45aeae1566fa186591f3bda6565926c1381692b7",
+  "utc": "2026-12-28T18:53:36.167392+00:00",
+  "test": {
+    "sha256": "788340db0bfb936e0d61648052e16e0f33d57e5670e39bbcbf7f30e014ad8f6e",
+    "bytes": 30588972
+  },
+  "methods": [
+    "stage_REC",
+    "S3_constant",
+    "S3_conditional",
+    "R_raw"
+  ],
+  "full_segment_lengths": [
+    298774,
+    151019
+  ],
+  "n": 449793,
+  "score_hash": {
+    "R_raw": "a62486fd7afb7ca5e08d2ea16644113ed6551dd5bc397281a7346c8fb79447b5",
+    "stage_REC": "271c972452143b5b958e31f2cb53027b2f41f321c8d9f70fdc1bdc70fef73325",
+    "S3_constant": "4359b2e8ee752c800ff27b4921b41a6682e72cf5af3ebf950c0ead7e85d689bd",
+    "S3_conditional": "f2c4c0d81f9c82b9da7751e99ef80368c303f8055bb3420cc5dfb0672c982dae"
+  },
+  "alarm_hash": {
+    "R_raw": "4fd76a08ed576203b08858a2e9f26f4b2d5d241d455dd2d1f95072ec71437844",
+    "stage_REC": "24358f922b4fffbecd3d0712f6b0d6e52726ef80a78cdd107f3282e3aab18f5a",
+    "S3_constant": "c3e7dd8d348815f06fe61eeab1938954981ab4a77cb69fe5ddde3c26e7837f3a",
+    "S3_conditional": "1e06f9848980eb780ee646ac7416bb68dc850d21b9501303c47e74e1b475e3af"
+  },
+  "formal_max_abs": 0.0,
+  "formal_tol": 1e-09,
+  "compact_alarm_exact": true,
+  "constant_direct_exact": true,
+  "replays": {},
+  "S3_conditional_replay_exact": false,
+  "label_access": false
+}

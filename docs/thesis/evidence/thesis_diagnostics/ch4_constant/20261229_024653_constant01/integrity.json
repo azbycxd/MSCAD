@@ -1,0 +1,29 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "status": "PASS",
+  "inputs_unchanged": 51,
+  "git_index_initial": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+  "git_index_after": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+  "git_status_and_diff_unchanged": true,
+  "normal_lock": "4bafcc1799d038b11a8f19ff45aeae1566fa186591f3bda6565926c1381692b7",
+  "both_score_receipts_before_evaluation": true,
+  "synthetic_tests": 10,
+  "full_score_vectors": 13,
+  "scores_checked": 5025564,
+  "events_checked": 594,
+  "pairs_checked": 11,
+  "historical_explanatory_pairs": 2,
+  "zero_alarm_differences": true,
+  "source_labels_identical": true,
+  "old_metrics_tolerance": 1e-12,
+  "swat_optional": "not available",
+  "failed_attempts": [
+    "error_1798483987175609700.json",
+    "error_1798484073862836100.json"
+  ],
+  "environment": {
+    "python": "3.10.19",
+    "numpy": "2.2.5",
+    "sklearn": "1.7.2"
+  }
+}

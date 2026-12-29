@@ -1,0 +1,8 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "tests": 10,
+  "passed": true,
+  "detail": "test_constant_rec (__main__.Guard) ... ok\ntest_normal_A_only (__main__.Guard) ... ok\ntest_one_target_full_denominator (__main__.Guard) ... ok\ntest_order (__main__.Guard) ... ok\ntest_random_agreement_with_prototype (__main__.Guard) ... ok\ntest_raw_only (__main__.Guard) ... ok\ntest_stage_without_target (__main__.Guard) ... ok\ntest_ties_strict (__main__.Guard) ... ok\ntest_window_boundary (__main__.Guard) ... ok\ntest_zero_disagreement (__main__.Guard) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.012s\n\nOK\n",
+  "kernel_sha": "e5ee0cb3a536d0d129411cb6b6155a065f6841cedf652506e02afd0365fbc94e",
+  "test_sha": "8d224ed7f4b46c92e4f42ba1d3509c7d1ffc61e42f8b320dde7ffd0670e5f7b5"
+}

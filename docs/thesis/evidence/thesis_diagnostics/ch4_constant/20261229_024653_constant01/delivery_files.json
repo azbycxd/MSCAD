@@ -1,0 +1,190 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "files": {
+    "cache/hai_normal.npz": {
+      "sha256": "815904976c7c0cecae6feabcaf3dccd25d1e6c95d864d06426e29b4226db55f4",
+      "bytes": 11796392
+    },
+    "cache/hai_scores.npz": {
+      "sha256": "ade43de5423f52058932915e1eb699487d2baa7880ef63b00e9a760d5da9774c",
+      "bytes": 40514888
+    },
+    "cache/hai_test.npz": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "cache/swat_normal.npz": {
+      "sha256": "5b25393f29e329ca3df42ef9e8c9f4f7245876dd3094613767e1b6132985bfe7",
+      "bytes": 7128154
+    },
+    "cache/swat_scores.npz": {
+      "sha256": "788340db0bfb936e0d61648052e16e0f33d57e5670e39bbcbf7f30e014ad8f6e",
+      "bytes": 30588972
+    },
+    "decision.json": {
+      "sha256": "613ca6dbec19d1212fa7dd5ebba5a0dc9334cd6be2db3a0fff79274af8f852ac",
+      "bytes": 6072
+    },
+    "events.csv": {
+      "sha256": "37411c7e2aec22008990959bf6c7ca6d436478031d65e131b3efd0852e5c5862",
+      "bytes": 59374
+    },
+    "git_before.json": {
+      "sha256": "25f6c151bae2578626e9c916e35ea69bfcb2a809422f2ce580bdd5361f11e9b4",
+      "bytes": 15279
+    },
+    "hai_focus_events.csv": {
+      "sha256": "103345f8347ce77dd37c3ed3328bab064b4a37fd5bb31f6e56c0ebafe985a527",
+      "bytes": 1872
+    },
+    "historical_pairs.csv": {
+      "sha256": "0c5356187a2abf542449555315556396fbbea1d879a505d642ed3d22cc4b658b",
+      "bytes": 666
+    },
+    "input_manifest.json": {
+      "sha256": "ba585015eef23ee220b986265485625c3ad69fd7d4842b8f755a7c6db0f1c83a",
+      "bytes": 14708
+    },
+    "integrity.json": {
+      "sha256": "afaf8e52ead202cc6c6c8948860ed07bf642b759a898d5b8d23bf99f98350669",
+      "bytes": 974
+    },
+    "logs/error_1798483987175609700.json": {
+      "sha256": "c40edc0a8344bfee444d921e039a803f0907dcf862d7263c8c3fa5c19fe6e9cb",
+      "bytes": 1124
+    },
+    "logs/error_1798484073862836100.json": {
+      "sha256": "4edc4ff77c86f4aa4367a899c4d529981c21bd051e9409f92e8d5a4dcb586bf5",
+      "bytes": 2043
+    },
+    "logs/hai_eval.json": {
+      "sha256": "0cc3b8b1acf46101600462fb1010cf55685f14663d021e06c676843de7a98a81",
+      "bytes": 134056
+    },
+    "logs/hai_normal.json": {
+      "sha256": "b288d408f6d12ca23c4d26e8c4ce705a28be16b8da662d89e6a84adc58a744e5",
+      "bytes": 17069
+    },
+    "logs/hai_scores.json": {
+      "sha256": "6f544cbf692ee5d08fc59d0c5519110f28a5a49c978a97973825e9dd68dbc839",
+      "bytes": 2732
+    },
+    "logs/inputs.json": {
+      "sha256": "3e9ebdeb0238b1d5061bcc590fec36be8d3b4afc1a2b48c6e5416682af701bc3",
+      "bytes": 103
+    },
+    "logs/lock.json": {
+      "sha256": "c4df7585db3d36015566d4516d7cc84ee40da481dd4176ee10c0a4774ecd56e8",
+      "bytes": 103
+    },
+    "logs/run.log": {
+      "sha256": "2417a45e620de2437ea7e5f75dd442f2e50df82fb787b0985b07764a552d43de",
+      "bytes": 11028
+    },
+    "logs/swat_eval.json": {
+      "sha256": "174e598a6ff4baa4f5b731b12aeeabc23ee7be8aeaf6a11de5414f262a16bbe0",
+      "bytes": 43828
+    },
+    "logs/swat_normal.json": {
+      "sha256": "ca17f9ef36487f011ab5adccc527f52bee5021cf376fcde2c137d88bd47faf24",
+      "bytes": 5372
+    },
+    "logs/swat_scores.json": {
+      "sha256": "7402b52e92fc123b617e8e3a1f3a844a005d36ef675a7eb25aa889ad70320f84",
+      "bytes": 1415
+    },
+    "logs/tests.json": {
+      "sha256": "bae984f909fee6ef6de3dea6fe16899f802fd8dfb901573a13e18198fa16e10c",
+      "bytes": 837
+    },
+    "metrics.csv": {
+      "sha256": "8535fb7f799b57334bc22d1fe6eebb62419a1db26f357e075519c4adf67823a6",
+      "bytes": 4448
+    },
+    "normal_freeze.json": {
+      "sha256": "4bafcc1799d038b11a8f19ff45aeae1566fa186591f3bda6565926c1381692b7",
+      "bytes": 27153
+    },
+    "pairs.csv": {
+      "sha256": "b0acc6c12102376d27ceb5484378ebd03417acdad3def23cf00655c627e3f073",
+      "bytes": 2412
+    },
+    "protocol.json": {
+      "sha256": "052f615f1360303204af37764ef2e3be6b42b40fd7d2751fb97d21e559b6b67b",
+      "bytes": 19092
+    },
+    "REPLAY.md": {
+      "sha256": "88cba7a4eccdc60df9392bcc6baa4cbcd7aa162d4ac55059a58c2ec4b46780ec",
+      "bytes": 3413
+    },
+    "REPORT.md": {
+      "sha256": "5024ce87f1a336278ce5ff2b49717e01a8ca055bb2a1a134385d4c22c50a7249",
+      "bytes": 15882
+    },
+    "src/assemble.py": {
+      "sha256": "9e3bfca6cbd823b04ad5cd3343c87452d01a82953636ff192cc5b4686bfc918e",
+      "bytes": 4456
+    },
+    "src/common.py": {
+      "sha256": "ce8eb503e922ef36c125ff2deea6d77b6b17bdb4beadf89abfb7662c66be5cfb",
+      "bytes": 5933
+    },
+    "src/evaluate.py": {
+      "sha256": "4e8d35f6bb3b0a0195c530fa581b30a7b789bce54cabca22564977ab0dcde1f8",
+      "bytes": 6662
+    },
+    "src/evaluate_v2.py": {
+      "sha256": "2d2fd6cc7aae1a4e297535712d31f2d932ac262da68ca50387fb8cc8eddd9319",
+      "bytes": 6683
+    },
+    "src/kernel.py": {
+      "sha256": "e5ee0cb3a536d0d129411cb6b6155a065f6841cedf652506e02afd0365fbc94e",
+      "bytes": 3147
+    },
+    "src/normal.py": {
+      "sha256": "b99dec8f52aa72e5eaa56ba15f7b9c23e71364b9d2e582d6ccc6b57cb3f4e87e",
+      "bytes": 9003
+    },
+    "src/report.py": {
+      "sha256": "b86841b0c701ea94acb5e08f9ecd1b8b95de2a7003a48ef65a8a42def2675f91",
+      "bytes": 12031
+    },
+    "src/score.py": {
+      "sha256": "590df56fd22e77b387a41a38f645d352f4ac016002e8fc81905b715958fdf5ab",
+      "bytes": 7868
+    },
+    "src/score_v2.py": {
+      "sha256": "4454dc3940f9e0458333c792dc9372b2a5d03be3aad4faeba7eaeecf21057417",
+      "bytes": 8254
+    },
+    "src/seal.py": {
+      "sha256": "2d5fb118ea7aba28cb4cac1bffa83eada80a6e0b2d16eb82fa5c0f590178351c",
+      "bytes": 5928
+    },
+    "src/sources.py": {
+      "sha256": "3abd1ec9eb42718459681c3fc8e73e4f48c9c96b4031e8f566eb6d45fa30f600",
+      "bytes": 3418
+    },
+    "src/test_kernel.py": {
+      "sha256": "8d224ed7f4b46c92e4f42ba1d3509c7d1ffc61e42f8b320dde7ffd0670e5f7b5",
+      "bytes": 3312
+    },
+    "swat_B_ties.csv": {
+      "sha256": "8e2ee4c42d77617e8b50fa5ac21f3c361b484476628fe84cd3dfc3763c97e1be",
+      "bytes": 343
+    },
+    "swat_lost_events.csv": {
+      "sha256": "f263d2ccccb744f89c6f1b91f494b5aa13a4bf65b8dd15ed4d1e5b1180997035",
+      "bytes": 1394
+    }
+  },
+  "excluded": [
+    "tmp",
+    "delivery_files.json"
+  ],
+  "valid_score_files": [
+    "cache/hai_scores.npz",
+    "cache/swat_scores.npz"
+  ],
+  "not_a_result": "cache/hai_test.npz is the original zero-byte failed write if present"
+}

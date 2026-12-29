@@ -1,0 +1,3 @@
+﻿nature,dataset,left,right,delta_AP,delta_AUROC,delta_F1,delta_recall,delta_FPR,delta_TP,delta_FP,delta_hits,delta_avg_coverage,new,lost,source
+RETROSPECTIVE_DIAGNOSTIC,hai,direction_conditional,S3_conditional,2.0606634839381854e-05,3.219106106167047e-05,0.00042920472507224083,-0.0020118475466637253,-0.00013732294637825056,-18,-48,0,-0.001411612807869611,,,"L changes.csv verified, explanatory only"
+RETROSPECTIVE_DIAGNOSTIC,hai,direction_conditional,direction_constant,-0.0017350051380601306,-0.0006442263574342189,-0.006329463479544661,-0.005812004023695083,0.00022887157729708368,-52,80,0,-0.010317181991422952,,,"L changes.csv verified, explanatory only"

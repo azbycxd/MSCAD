@@ -1,0 +1,98 @@
+{
+  "task": "CH4-CONSTANT-01",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "utc": "2026-12-28T18:47:52.525460+00:00",
+  "source": "MSCAD_CH4_CONSTANT_01_Codex.md",
+  "source_sha256": "4e557498b3cccb28e6384765b57b814e36cde4d7384b69df7c456c5142dc441a",
+  "exact_spec": "# MSCAD 第四章　固定均值对照与 SWaT 验证\n\n**任务编号 CH4-CONSTANT-01　｜　一次执行　｜　RETROSPECTIVE_DIAGNOSTIC**\n\n请在本地 MSCAD 项目中直接实现、测试并执行下列实验，返回中文结果。已有原型及历史输入均只读。请一次完成所有具备条件的行，遇到局部缺项时继续独立分支。交付结果后停止，不自行设计下一轮。\n\n## 1　此次只回答三个问题\n\n1. 去掉重构误差条件估计后，双预测分歧 S3 相比直接跨变量残差 S2，在同一套工段融合规则中能带来多少增量？\n2. 在固定均值下，方向分解还有多少增量？在相同残差定义下，条件估计带来了什么变化？\n3. 不依赖正常期预测三元组的两种 S3 方案，在 SWaT 上相对工段重构能否改善检测？误报和事件覆盖的代价各是多少？\n\n| 数据集 | 需要计算的行 | 只读对照 | 明确排除 |\n|---|---|---|---|\n| HAI21 PURGED64 | 只新增 `S2_constant`、`S3_constant` | 上一轮七行，同口径复核后并成九行 | 其他划分、网络变体、新融合公式 |\n| SWaT 2015 | `S3_constant`、`S3_conditional`，独立复核 `stage_REC` | REF-01 的原始 REC，使用已冻结的 B-q99 口径，仅作背景 | 旧 3B 融合、方向分解、补建正常期三元组 |\n\nSWaT 的 `S2_constant` 仅在上轮已经定位且可证明同源的正常期**逐目标原始 S2** 或成对 `x、pred_cross` 均可直接读取时才计算。限查上次核验记录及其直接指向的存档。按已知情况很可能缺失，届时标 `BLOCKED_MISSING_NORMAL_S2`，指标留空，不找替代数据，不影响三项必跑工作。**不要求 S2 具备自预测，也不要求 S3 具备当前观测。**\n\n## 2　输入与操作范围\n\n项目根目录预计为 `<THESIS_ROOT>`。按实际仓库根目录解析下表相对路径。先读适用的项目约定和既有协议。仅在 `outputs/thesis_diagnostics/ch4_constant/<时间戳>_constant01/` 下新建本次程序、日志和结果，防止覆盖历史文件。若已经打开本任务书，直接以此为准。\n\n| 代号 | 项目相对路径 | 用途 |\n|---|---|---|\n| L | `outputs/thesis_diagnostics/ch4_local_fusion/20261229_022936_366922/` | 上轮 `metrics_full.csv`、`events.csv`、`normal_freeze.json`、`scores.npz`、`thresholds.json` 及对应清单，按实际文件核对 |\n| P | `scripts/thesis/07_local_fusion/original/` | 上一版 `mscad_fusion.py`，优先复用纯函数，禁止原地修改或调用会写旧结果的入口 |\n| F | `outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/` | `normal_freeze.json`、`cache/{hai,swat}_{normal,verified}.npz`、`receipts/{hai,swat}_binding.json`、`e1_metrics.csv` |\n| K | `outputs/thesis_diagnostics/ch4_reference/20261229_010137_ref01/` | `cache/hai_masks.npz`、`hai_metrics.csv`、正常期冻结表、工段及事件评价代码 |\n| Q | `outputs/thesis_diagnostics/residual_fusion/20261228_154541_p0r/` | HAI 正常期 `normal/train{1,2,3}_validation_predictions.npz`、`hai_normal_only.npz`、`normal_freeze.json` |\n| V | `outputs/thesis_validity/p1_residual_controls_v6/` | `shared_predictions_{hai,swat}.npz`、`shared_source_*.json`、`normal_reference_*.csv` 及正式目标顺序 |\n| ABL | `outputs/thesis_ablation/innovation2/` | SWaT 正常期 `d2_no_gate/swat/validation_scores.npz` 和 `d3_gate_decomposition/swat/stage_D_scores.npz` |\n\n上轮 SWaT 核验线索见 `outputs/thesis_diagnostics/ch4_local_fusion/00_verification/swat_archive_check.json`。路径变动时可按生产代码、清单和哈希定位同源副本，不按文件名相近或得分接近选取。无需用户再次提供已在项目内的附件。\n\n**允许**读取已有误差、预测和分歧矩阵，做列选择、键对齐、差值、正常期统计、确定性评分和评价。在本轮目录内修复适配或数值实现错误，保留原错误及修复说明，从受影响的步骤重放。\n\n**禁止**模型训练、微调、重新拟合 Ridge、任何新模型前向推理、改变目标或通道、读新留出集、调权重或阈值、PA、Oracle、按事件调规则。不得重新开展限幅、持续性、随机工段、漂移归因等实验。不得修改论文、正式方法、既有结果或 Git 索引，不提交、不推送、不上传。无需另做文献调研或制作图表。\n\n## 3　校验数据及对齐\n\n| 冻结项 | HAI21 | SWaT 2015 |\n|---|---:|---:|\n| REC 全部列 / 正式预测目标 / 工段 | 79 / 54 / 4 | 51 / 15 / 6 |\n| 正常期与 REC 对齐后 | 184,134 | 98,937 |\n| 正常 A / 正常 B | 92,067 / 92,067 | 49,468 / 49,469 |\n| 测试合法端点 → 本次评价端点 | 401,690 → 358,488 | 449,793 → 449,793 |\n| 攻击点 / 正常点 / 事件 | 8,947 / 349,541 / 50 | 54,621 / 395,172 / 36 |\n\n- REC 用 R0、seed 1 的标准化输入空间窗口末端逐通道绝对误差 `r`。`R` 是全局值，不能广播。按 F 的 `map.columns`、`map.targets` 和 `groups.R_real` 或经核对的正式工段映射，逐列绑定目标名及 REC 列。保留全部通道，含没有预测器的通道及 FIT601。使用完整工段的通道数作分母。\n- 复用 F 中已有的正常 `a、b` 端点索引，逐段核对前 `floor(n/2)` 为 A、后半为 B。对齐依据为文件或片段、原始行号、时间戳及有效性。若原预测从段内下标 30 开始、REC 从 63 开始，仅对未对齐的预测逐段去前 33 行。禁止跨段合并后统一裁剪、重复裁剪或截到最短长度。\n- HAI 正常 Q 按 `valid` 和 `raw_index` 对齐 F 的 `key、time`，三段长度为 43,138、45,298、95,698。Q 和 V 的 `z` 是本任务中的当前标准化观测 `x`，其余输入字段为 `pred_self` 和 `pred_cross`。测试 V 按 `target_order` 提取 `primary_target_order` 的正式列，先核对 F、K、V 全部 401,690 个键，再按 K 的 `PURGED64` 取相同的端点及顺序。保留全部 50 个事件。HAI 正常来源标为 `RECONSTRUCTED_NORMAL_V6`。\n- **SWaT 正常 S3 优先直读** `ABL/d2_no_gate/swat/validation_scores.npz` 的 `raw_disagreement`，按 `candidate_names` 提取正式 15 列，拒绝全候选或 18 目标替代。若输入有 98,970 行，从原验证段内 30 对齐到 63，得到 98,937 行。用 V 的 S3 正常中位数及尺度复算旧标准化值，仅用于对照 `calibrated_scores`、Stage D 的 `validation_global` 和 F 对齐后的结果。只允许已核实的原始分歧进入新评分。**F 的 `z` 已经是校准分数，不能当观测值、原始分歧或用来逆推二者。**\n- SWaT 测试从 `V/shared_predictions_swat.npz` 的 `S3_formal_raw` 或正式目标对应的 `abs(pred_self-pred_cross)` 取值，两个来源均可用时逐点核对。验证依据包括 `shared_source_swat.json`、正式顺序、T25 的两个连续片段、F 的 `file、idx、time`。注意 V 的片段编号可能从 0 开始而 F 从 1 开始，按原分段清单转换并核实，不试探偏移。不得以旧 3B 融合得分代替新输入。\n\n## 4　固定公式，禁止添加其他变体\n\n每个测点用既有标准化输入坐标下的数值。`x` 为观测，`a` 为自身历史预测，`c` 为跨变量预测。`r` 为绝对重构误差。以下 `u` 是逐目标矩阵，**不先做 MAD 标准化、不取全局最大、不预先做经验上尾映射**。\n\n~~~text\nS2 的 u = abs(x - c)\nS3 的 u = abs(a - c) = raw_disagreement\n~~~\n\n**固定均值对照** 统一用正常 A 每一列的算术平均，既不使用全验证集均值，也不使用工段均值。对 A、B、Test 复用相同统计量。\n\n~~~text\nmu_i      = mean_A(u_i)\nbonus_i(t) = max(0, u_i(t) - mu_i)\n~~~\n\n这两行分别命名为 `S2_constant`、`S3_constant`。旧原型 `normal_line` 返回的第二行即 `mu`。HAI 可用 `excess(..., constant=True)`，必须与直接计算一致。\n\n**SWaT 的 S3_conditional** 仅需成对的 `r_i` 和 `u_i = raw_disagreement_i`。与 P 中的 `normal_line`、`expected`、`excess` 完全一致，按目标在 A 上计算。恒定 REC 列或分母为零时斜率置零。\n\n~~~text\nmx_i = mean_A(r_i)\nmy_i = mean_A(u_i)\nb_i  = max(0, sum_A((r_i-mx_i)*(u_i-my_i)) / sum_A((r_i-mx_i)^2))\npred_i(t)  = max(0, my_i + b_i*(r_i(t)-mx_i))\nbonus_i(t) = max(0, u_i(t)-pred_i(t))\n~~~\n\n**重要实现要求。** 为 SWaT 写一个只接收 `r、u、target、groups` 和冻结参数的评分入口。旧版 `components` 或 `check_data` 强制要求三元组，此处绕过该接口，保留其数学定义。不得伪造占位三元组。先用 HAI 已有的 `S3_conditional` 验证新入口与原型相符，再用相同计算核处理 SWaT。若 HAI 输入失败，可用独立合成恒等测试与 SWaT 同源核验完成其独立分支。\n\n**工段聚合** `G_g` 为工段全部 REC 列，`T_g` 为其中冻结预测目标。沿用 P 的运算顺序，使用 float64 统计，保留原缓存值和原列序。`stage_REC` 仅保留第一项。无预测目标的工段第二项为零。\n\n~~~text\nJ_g(t) = mean_{i in G_g} r_i(t) + sum_{i in T_g} bonus_i(t) / |G_g|\n~~~\n\n**校准与报警** 每种方法、每个数据集各自生成 A 参考和 B 阈值。工段内先合并再校准，工段间取最大。用升序 A 和左侧查找处理并列。下面的函数直接接受按 A、B 或测试端点排好的二维工段分数矩阵，列是工段。\n\n~~~python\nimport numpy as np\n\ndef system_score(ref, J):\n    n = len(ref)\n    scores = []\n    for g in range(ref.shape[1]):\n        k = np.searchsorted(ref[:, g], J[:, g], side=\"left\")\n        scores.append(-np.log10((1.0 + n - k) / (1.0 + n)))\n    return np.maximum.reduce(scores)\n\ndef freeze_threshold(J_A, J_B):\n    ref = np.sort(J_A, axis=0)\n    B = system_score(ref, J_B)\n    tau = float(np.quantile(B, 0.99, method=\"linear\"))\n    return ref, tau, float(np.mean(B > tau))\n~~~\n\n测试分数为 `system_score(ref, J_test)`，严格 `score > tau` 报警。正常 B 实际报警率须列出。禁止使用测试集匹配误报率或在阈值上增加容差。若复用 `exact_limits`，核对其报警与完整评分完全相同，AP 和 AUROC 始终用取阈值前的系统分数向量计算，保留真实并列，不用二值报警。\n\n## 5　一次执行顺序及复核\n\n1. 仅记录本次实际依赖的文件、来源及哈希。先写 `protocol.json`，固定上述公式、评价口径、对照及目标。以小型数组验证零分歧、恒定 r、无目标工段、目标错序、重复分数、严格阈值及仅有 `r、u` 的路径。不得把合成样例放入真实结果表。\n2. 按数据集独立完成正常 A 参数、工段 A 参考、B 阈值，写 `normal_freeze.json` 和必要参考数组。正常期确认后才进入相应测试评分。测试标签及事件身份只交给评价函数。先保存无标签的分数、端点键和报警，再读标签。\n3. HAI 复用 L 的原始七行，核对逐点键、已存分数、阈值、历史计数及事件身份。优先用原精度数据重算指标，不要求重跑训练或所有历史任务。若某行仅有已验证汇总而缺逐点存档，明确标来源，缺失的逐点差值留空。检查新通用入口重放 HAI `S3_conditional`，对照上一版同名条件估计行的逐点结果。两条 constant 行另核对直接扣除 A 均值的结果。下表为核对锚点。\n\n| HAI 既有行 | TP | FP | 命中 / 50 | AP 约值 | F1 约值 |\n|---|---:|---:|---:|---:|---:|\n| stage_REC | 5,389 | 2,380 | 45 | 0.583971 | 0.644771 |\n| S2_conditional | 6,480 | 3,930 | 47 | 0.651911 | 0.669525 |\n| S3_conditional | 6,550 | 4,002 | 47 | 0.655673 | 0.671829 |\n| direction_constant | 6,584 | 3,874 | 47 | 0.657429 | 0.678588 |\n| direction_conditional | 6,532 | 3,954 | 47 | 0.655694 | 0.672259 |\n| old_REC_S2 | 6,154 | 4,216 | 45 | 0.627603 | 0.637159 |\n| old_REC_S3 | 6,209 | 4,203 | 45 | 0.626652 | 0.641459 |\n\n4. SWaT 工段基线核对 F 的 `R_real`，B-q99 约为 `3.2793597833581614`，B 超阈 470 点，测试 AP 约 0.149659。原始全局 REC 是另一行，REF-01 的 B-q99 约为 `0.18869098544120785`，TP 50,087，FP 282,586，命中 29/36。两套基线不能互换。SWaT 旧 3B 的 `FAILED_FUSION_REPRODUCTION` 原样保留，不计算相对该行的增量，也不以此阻断本次计算。\n5. 哈希、端点、标签、计数和已确认的逐点报警精确核对。v6 同源分歧按既有绝对误差上限 `1e-9`，历史指标与未舍入来源绝对差不超过 `1e-6`，已有更严要求照旧。不要拿显示值做严格门槛。若失败，先排查矩阵语义、目标顺序、端点键、浮点归约和并列规则。修复实现后复核，不放宽门槛。只阻断依赖失败输入或错误代码的行。基线单独缺失只取消涉及它的比较。任何不可用指标留空并说明原因。\n\n## 6　结果如何裁定\n\n点级按 `average_precision_score` 计算 AP，另报 AUROC、Precision、Recall、F1、FPR、TP、FP、TN、FN。事件按正式事件清单和可评端点计算，`10 × 报警点数 ≥ 有效端点数` 才命中。每行给出逐事件报警数、分母、覆盖率、命中及事件等权平均覆盖率，HAI 另报 HIGH19。不得把“出现过一次报警”记成命中。\n\n**配对差值统一为左减右**。用共同端点和事件 ID，列出 ΔAP、ΔAUROC、ΔF1、ΔRecall、ΔFPR、ΔTP、ΔFP、Δ命中数、平均覆盖率差，以及新增和丢失的事件名单。精度保留到足以显示微小差异。按下表回答，不做全排列。\n\n| 数据集 | 配对 | 可回答的问题 |\n|---|---|---|\n| HAI | `S3_constant − S2_constant` | 固定均值下采用 S3 的实际增量 |\n| HAI | `direction_constant − S3_constant` | 同为固定均值，方向分解的独立增量 |\n| HAI | `S2_conditional − S2_constant`、`S3_conditional − S3_constant` | 各自加入条件估计的增量 |\n| HAI | 两个新增行各自减 `stage_REC`、`old_REC_S3` | 相对重构和原融合的收益、代价与预设目标 |\n| SWaT | 两个 S3 行各自减 `stage_REC`，再算 `S3_conditional − S3_constant` | 同一工段规则下的实际收益和条件估计代价 |\n| SWaT | 仅当 S2 可执行时算 `S3_constant − S2_constant` | 固定均值下的跨判据验证 |\n\nHAI 将已复核的 `direction_conditional − S3_conditional`、`direction_conditional − direction_constant` 作为解释上两类消融的原有对照，不另开实验。方向分量满足 `H+C=|a-c|`，但分开扣均值再取正部与先相加再取正部一般不等价。不要跨两种条件设定归因。新旧融合同时改变了多项操作，整体收益不能全归给方向分解或工段位置。\n\n**沿用原 HAI 目标** 对两个新增行分别核对以下四项，全部通过才记为该行 `event_goal=true`。原主方案 `direction_conditional` 的历史判定 `false` 不变。\n\n- 命中数大于 45。\n- 保留 `stage_REC` 已命中的全部 45 个事件，按集合包含关系判断。\n- TP 至少 5,389。\n- FP 至多 4,203，同时报告相对 `stage_REC` 的 2,380 个 FP 净变化。\n\n单列 T2-E14 和 T2-E20 的各行报警数、覆盖率和命中，解释新增与丢失。不得按这两个事件修改算法。其余事件完整保留。SWaT 独立报告 36 个事件及点级结果，不套用 HAI 计数目标，不删除长事件。以原始 REC 为背景说明误报是否依然严重。\n\n最终将**程序是否执行成功、原目标是否达到、各设计是否有独立增量**分别回答。若相同命中伴随指标互有升降，直接列出得失。单次回顾性改善不宣称统计显著或独立泛化。HAI 的 PURGED64 只处理已识别重叠，保留原有时间顺序及历史特征依赖限制。本次不替换主方案，不认定论文创新点。\n\n## 7　交付后停止\n\n在唯一新目录中保存 `REPORT.md`、`decision.json`、`metrics.csv`、`pairs.csv`、`events.csv`、`protocol.json`、`normal_freeze.json`、必要的逐点结果、精简核验记录和可重放源码。文件名可按项目约定调整。复核输入未变、CSV 可回读、混淆矩阵分母和事件集合差值一致。不要把输出提交到 Git。\n\n最终中文回复先给三项研究问题的答案，再给 HAI 九行表、SWaT 可执行结果、关键配对差值、四项目标逐项判定、阻断原因及输出路径。核心行包括 HAI 两个新增行以及 SWaT 的 `stage_REC`、`S3_constant`、`S3_conditional`。核心行均通过时记 `COMPLETED`，核心行部分完成记 `PARTIAL`，全部失败记 `FAILED`。预期缺少的 SWaT 可选 S2 行单独标注，不使其余实验降级。未达到研究目标仍可执行成功。到此停止。\n",
+  "anchor_L": "4f1ba00cb1decf457da9aa4933e624f22d95354257a91c149f94ff9b7b922979",
+  "anchor_K": "38ae0b8174daa42118e014ca5f62327c0f8c5431e5cd64716f59e2d06f823e9f",
+  "script": "affef672bc04c8dc011deee8b4d9f914e91c4dd914adb9619271106605014456",
+  "L_rows": [
+    "stage_REC",
+    "S2_conditional",
+    "S3_conditional",
+    "direction_constant",
+    "direction_conditional",
+    "old_REC_S2",
+    "old_REC_S3"
+  ],
+  "new_HAI": [
+    "S2_constant",
+    "S3_constant"
+  ],
+  "SWaT": [
+    "stage_REC",
+    "S3_constant",
+    "S3_conditional",
+    "R_raw"
+  ],
+  "optional_SWaT": "S2_constant iff previously archived normal S2 or paired observation and cross predictions",
+  "paired": {
+    "hai": [
+      [
+        "S3_constant",
+        "S2_constant"
+      ],
+      [
+        "direction_constant",
+        "S3_constant"
+      ],
+      [
+        "S2_conditional",
+        "S2_constant"
+      ],
+      [
+        "S3_conditional",
+        "S3_constant"
+      ],
+      [
+        "S2_constant",
+        "stage_REC"
+      ],
+      [
+        "S2_constant",
+        "old_REC_S3"
+      ],
+      [
+        "S3_constant",
+        "stage_REC"
+      ],
+      [
+        "S3_constant",
+        "old_REC_S3"
+      ]
+    ],
+    "swat": [
+      [
+        "S3_constant",
+        "stage_REC"
+      ],
+      [
+        "S3_conditional",
+        "stage_REC"
+      ],
+      [
+        "S3_conditional",
+        "S3_constant"
+      ]
+    ]
+  },
+  "old_explanatory": [
+    [
+      "direction_conditional",
+      "S3_conditional"
+    ],
+    [
+      "direction_conditional",
+      "direction_constant"
+    ]
+  ],
+  "anchor_goal": "hits>45 and all stage_REC hits retained and TP>=5389 and FP<=4203",
+  "dataset_scope": [
+    "hai PURGED64",
+    "swat official 2015 Full"
+  ],
+  "assignment": "A only per-target parameters and per-stage references. B linear q99. Strict >. No Test adaptation. No training/inference.",
+  "allow_git_write": false
+}

@@ -1,0 +1,68 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "normal_sha": "4bafcc1799d038b11a8f19ff45aeae1566fa186591f3bda6565926c1381692b7",
+  "utc": "2026-12-28T18:53:27.328530+00:00",
+  "test": {
+    "sha256": "ade43de5423f52058932915e1eb699487d2baa7880ef63b00e9a760d5da9774c",
+    "bytes": 40514888
+  },
+  "methods": [
+    "stage_REC",
+    "S2_conditional",
+    "S3_conditional",
+    "direction_constant",
+    "direction_conditional",
+    "old_REC_S2",
+    "old_REC_S3",
+    "S2_constant",
+    "S3_constant"
+  ],
+  "full_segment_lengths": [
+    43138,
+    118738,
+    107938,
+    39538,
+    92338
+  ],
+  "n": 358488,
+  "score_hash": {
+    "stage_REC": "b3c60b3125f8c72ec18568081a947a02e2f3c87ac69fa7a61c72432f5079e701",
+    "S2_conditional": "5b587336f858e5233c709d479298b41b070ed92da8fe89a4c3385832de4746db",
+    "S3_conditional": "d9e58f67b2537e45b467715a368d36961bc63d6a37d1c2c08b8e7b81da3075f4",
+    "direction_constant": "2aabf64cb653a866dd898d78bcc29138046d790618e6afa6a64b7831739eff2a",
+    "direction_conditional": "cc2315965741f7a3302b65caa0c05521d3ca5a3a34864028818328749225b656",
+    "old_REC_S2": "3232a874ce9124d97170e55a57e6b80612fc3812f9e417d560d6f9de54d360b1",
+    "old_REC_S3": "32b0aab2c3eda28730d049b2e7329a937385c4b7b3470d1fa7a0f8c43ef1902b",
+    "S2_constant": "49600f9ec512bf22b3f8e75637b10b3f39a4632ce8819595f83e90bc5d618bcc",
+    "S3_constant": "80db9c2895d659ded008f96b8671e4f4dd8a0d99defe74661916fe6faed0f873"
+  },
+  "alarm_hash": {
+    "stage_REC": "f42e673c329205e7a74e7da8b5a277932b07832af39fe11a8d0c8cedd8dc01d7",
+    "S2_conditional": "41cfcd6fca40dd08e87397561bcda9fb7e99515bc3705acc634cf0b1d0b949aa",
+    "S3_conditional": "5b0a632479520f6b2a52b8d25868ae03749d6e5ab80ee17a83f1a487ed009067",
+    "direction_constant": "a94e6b79552b304ee5ec3e95612dd3758fa15bd3eabe76d808a6aa6887b13b46",
+    "direction_conditional": "61012b1db953357c4701a0ac9c95615fe0a92a7d1bdc32ea08974fe539518ca3",
+    "old_REC_S2": "2e94d759a5ff454a0b172084048700bf15240398e55c9e94836a5305eb3e5ee0",
+    "old_REC_S3": "bc2794a0dea9234b3839aeb634b783883742e02fd578c650cf8f64f6ae393d63",
+    "S2_constant": "bcf4e7df981071baaec694a854571f57100b9b8599dfcd3a150b5e75c87930b9",
+    "S3_constant": "eeabb0ccec80fc27184fd7b8315919a97b64d3af8076607205596366db22638e"
+  },
+  "formal_max_abs": 0.0,
+  "formal_tol": 1e-09,
+  "compact_alarm_exact": true,
+  "constant_direct_exact": true,
+  "replays": {
+    "S3_conditional": {
+      "points": 358488,
+      "max_abs_diff": 0,
+      "alarm_disagreements": 0
+    },
+    "stage_REC": {
+      "points": 358488,
+      "max_abs_diff": 0,
+      "alarm_disagreements": 0
+    }
+  },
+  "S3_conditional_replay_exact": true,
+  "label_access": false
+}
