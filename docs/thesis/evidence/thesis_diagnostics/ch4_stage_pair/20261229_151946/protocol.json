@@ -1,0 +1,484 @@
+{
+  "task": "CH4-STAGE-PAIR",
+  "time": "2026-12-29T15:21:56.385698+08:00",
+  "git": {
+    "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "branch": "thesis-clean",
+    "index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "status": "0eee235d265995f020b04522abd3d0f646aee3a9385fabfc060a2bce53083781",
+    "staged": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "intake_sha": "2df3535fd252b70bd32342195465617fb5f5ba251998f9d6080db1978c04a4e2",
+  "Python": "3.10.19",
+  "numpy": "2.2.5",
+  "spec": "# MSCAD 第四章　工段级校正的两项对照\n\n请在 mscad-thesis 项目一次完成本文件规定的实验并交付中文报告。只研究 GUARD-01 原有的 STAGE，标记 RETROSPECTIVE_DIAGNOSTIC。历史主方案仍为 MAIN，HAI 通过、SWaT 未通过的原判断不改。此次不追加新候选，不选择主方法。\n\n## 核心问题\n\n先对各工段的重构误差与双预测分歧分别求和归一，再对两项工段量分别跟踪背景、保护突变。该方法在 SWaT 产生 6,895 个误报，命中 19/36 件，在 HAI 命中 47/50 件。原 LIVE 和 REC 都是逐测点校正，无法解释工段级结果。只补下列两项，每套两行，合计四行。\n\n| 方法 | 保持工段级处理，唯一改变 | 能回答的问题 |\n|---|---|---|\n| STAGE | 复现上轮同名行，原始 R 和 R+D 两条路径 | 既有参照 |\n| STAGE_LIVE | 保留相同的背景估计和两条路径，取消保护区间 | 保留突变是否提高了持续异常覆盖，代价是多少 |\n| STAGE_REC_ONLY | 保留工段 R 的同一保护，系统只用 R，去掉 R+D | 第三章分歧参与联合判定，能否补充工段重构 |\n\n注意历史 stage_REC 没有动态校正，与 STAGE_REC_ONLY 不同。后者和 STAGE 比较只能说明引入联合路径的整体增量，不能证明 S3 优于 S2。原 STAGE 自身的独立定阈结果不允许改变。\n\n## 不变项\n\n项目预计在 <THESIS_ROOT>。先读适用仓库要求。旧目录为 outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/。只读旧目录的原始协议、状态、A/B/T 无标签输入、端点键、两种方法已保存的报警、评价程序和同源历史结果。所有新文件只放在 outputs/thesis_diagnostics/ch4_stage_pair/<新时间戳>/。不要运行会写入旧目录的入口。禁止训练、重拟合、任何新模型前向、改分组或通道、改窗口或划分、调参、用测试分布定阈、按测点或事件写特例、读新留出数据、PA、Oracle、改论文和正式结果、Git 暂存或提交、推送和上传。不得把两种历史方法按数据集择优。旧 SWaT 3B 复现失败保持原判定。\n\n| 项目 | HAI21 PURGED64 | SWaT 2015 |\n|---|---|---|\n| A、B、T | 92,067、92,067、358,488 | 49,468、49,469、449,793 |\n| 攻击点、正常点 | 8,947、349,541 | 54,621、395,172 |\n| STAGE 的 TP、FP、事件 | 6,098、2,777、47/50 | 38,878、6,895、19/36 |\n| STAGE 的 AP、F1（仅显示） | 0.643192、0.684323 | 0.757164、0.774508 |\n\n## 执行\n\n1. 把本包复制或解压至新目录内。检查原 GUARD 脚本在本包与上次已核验版本一致。先将实验定义和本次必要输入的版本记入 protocol.json。输入的端点键、映射、切分、缺口和重置要求完全沿用旧协议。不拼段，不让 HAI 被剔除的端点热启动。若旧 A/B/T 未留存，只可按上轮程序和清单从同源的已存误差及分歧缓存无损还原，核验所有端点和列。旧结果若缺项，停止依赖它的部分并保留其他可做项。\n2. 在包目录用 python -B test_pair.py 做合成自检。程序只在独立临时目录产生合成样本。真实评分只调用下列接口。src 变量指本包文件所在位置，旧状态和预测目录按文件清单定位。两个数据集各执行一次，ds 取 hai 或 swat。所有输出目录须不存在。\n\n~~~python\nfrom pathlib import Path\nimport stage_pair as p\n\n# A、B、T 分别指向原 GUARD-01 该数据集 A.npz、B.npz、T.npz。\n# old_state 是原 state.npz 路径，old_pred 是含原 STAGE.npz 和 keys.npz 的目录。\n# out 是本次新建的输出根目录。路径由本地适配层从旧清单解析。\nbase = Path(out) / ds\np.fit(ds, A, B, old_state, base / \"normal\")\n# 此处记录 freeze.npz 的哈希，冻结后才可读取 T。\np.evaluate_blind(ds, T, old_pred, base / \"normal/freeze.npz\", base / \"pred\")\n~~~\n\n3. 随包 stage_pair.py 直接调用原 guard.py 的聚合、校正、校准及报警函数。STAGE 用原始工段参数并逐项复核。两项对照各自按相同的正常 A 经验参考、正常 B 系统最大证据 q99、严格大于规则定阈。原 STAGE 的原始路径、分数、报警和键精确复现后才写对照结果。冻结后任何输入或回放不一致，保留失败记录，不调容差。工程适配问题可在新目录修正，不改科学协议。\n4. 在无标签分数保存后调用 GUARD-01 评价代码，沿用全部事件端点及 10 × 报警数 ≥ 有效端点数的规则。每项报 TP、FP、F1、AP、召回率、FPR、命中数、事件等权平均覆盖率与后半覆盖率。只做 STAGE 分别减两项对照的配对差值，列事件新增和丢失 ID。SWaT 同报去掉 28 号的结果，只改评价掩码，不改运行状态。\n5. pred/fixed.npz 中的 live、stage、raw 对应同一 STAGE 界限下无保护、有保护和不抵扣背景。核对嵌套。r 和 j 是同一界限的两条路径，逐点并集等于 stage。分别给出保护新增、联合路径独有、重构路径独有的 TP、FP 及其对事件达标的影响。同一界限下的增量与各自重新定阈的净差分列。对新增命中逐件列出攻击开始前等长连续正常窗口的可用长度和报警率，遇到断点或前一攻击就停，无数据记 NA。标出攻击前已有连续报警的情形，不事后改命中口径。\n\n## 一次回答后停止\n\n- HAI 对照旧 stage_REC 的 45 个事件 ID，列出 STAGE 保留、新增、丢失的身份。沿用命中 >45、原 45 件全部保留、TP ≥5,389、FP ≤4,203。单独核对 T2-E20 的 16/119。不要从 47 件推断旧 45 件全部保留。\n- SWaT 仍按 FP <40,929、包含历史 S3_constant 全部 31 个 ID、36 件等权覆盖不低于该历史精确值裁决。STAGE 已知未达标。报告两项对照分别解释的收益和代价，尤其去除 28 号后还剩多少。\n- 只用已有 MAIN、STAGE 的同键报警核对一条上界。任何只在两种现成报警之间选择的规则，报警集合都是二者逐点并集的子集。计算并集对历史 31 个 ID 的覆盖和 36 件等权覆盖。如任一不足，直接判定这种选择无法达标。若两者均够，只说明未被该上界排除。并集不列为候选，不写切换代码，不用标签挑点。缺任一逐点报警，标为无法判断。此项可独立于新评分执行。\n- 结论只回答工段级保护是否保留有效覆盖、加入联合路径有无增量、原两套规则之间切换是否已被排除。若同条件对照没有收益，就删除相应的贡献主张，不继续试第三种变体。不得因点级分数高或通过 HAI 就将 STAGE 标为已验证的正式方法。HAI 去重仍存在时间外推和历史特征元数据限制。\n\n交付一份简短 REPORT.md、主表、逐事件配对、共同界限表、上界与复现记录以及重放命令。检查原输入及索引未变。到此停止。\n",
+  "package": {
+    "CODEX_TASK.md": "b3a605b9379b9f7ba2bec4dc95f600c2959f6ab8b8591a681cba0222b19690df",
+    "SHA256SUMS.txt": "abb32dc0136248b82be611163f255b2ee86577b562beacd3990086e33acfba2d",
+    "guard.py": "f2abab5487ce4b354bd51b58cc34fa9eb8a51a64604021c8a11077bdf865db8b",
+    "run_guard.py": "009057df0262a9cfe4fd1074c3942f9ca5922a9da149364318c9384d158f1906",
+    "stage_pair.py": "a0d5bc52ca401904b2cea46a7987405c2bd96768a5a4903dc3127051780da35c",
+    "test_pair.py": "d22900f366a4aab1f42d5a13bb7e407ecf630fbffc636200c5c50047d188180c"
+  },
+  "guard_scripts_identical": true,
+  "entry": {
+    "pair_base.py": {
+      "sha256": "383d840d8ca7192762edd01fccb0067e9b732169f992527a5fdac7fede8997f0",
+      "bytes": 8442
+    },
+    "run_pair.py": {
+      "sha256": "46776919cbae25dbdd64ae7cc7a5a04716f357a332507dc6bccd2a4a54e83c21",
+      "bytes": 3387
+    }
+  },
+  "original": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01",
+  "source_files": {
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/attachment.json": {
+      "sha256": "63f63dd847f838a003c7654e76a223b6a2cfa6f54b6f49d8fa5a7d74649325cb",
+      "bytes": 1530
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/attempt02/checks.json": {
+      "sha256": "8afd257f35639155baeea4465b79d8c2e022a639e93e08bd832b3d640ac5b676",
+      "bytes": 2018
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/attempt02/evaluate_guard.py": {
+      "sha256": "c2753b34a74c41be3eaf74487cdc24f347243be8e0585d8494c1a834f6e1d959",
+      "bytes": 13589
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/attempt02/verify_guard_v2.py": {
+      "sha256": "f9ef5e30b025e064c7e71698b3b927684eaf174534bccc49d816da1e36ab99b6",
+      "bytes": 5161
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/decision.json": {
+      "sha256": "15909f08adda6b6a82117b81f5fb6cff079561b4298100212ee8c769b0162cdc",
+      "bytes": 8919
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/evaluation.json": {
+      "sha256": "58f67b4c630bbd3d8ff3704c69de9aafa8997ddd744c2661163d823d9a9c2876",
+      "bytes": 8711
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/events.csv": {
+      "sha256": "1b287ce86a4d3cee59126533715ffd9222b2dc30333e64d598aa21a5b3c3b896",
+      "bytes": 69154
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/inputs.json": {
+      "sha256": "554cb77a71e38687132ac44e5c566ef5d87f5a11a9cccd4eb2a6eca1a0c2b2f5",
+      "bytes": 16557
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/integrity.json": {
+      "sha256": "b8271ed6782df59c4e1316537b9e79b4310c0d2f12bf76b65308571f0a73ed25",
+      "bytes": 1055
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/metrics.csv": {
+      "sha256": "27f54bd99bb7a72d9964aba5fbb6d8cecb647f58082aff0ca279eec77723675c",
+      "bytes": 3179
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/normal_freeze.json": {
+      "sha256": "68f731f4f4a05e00b7f55c751e4069a31b81ecc7a2924ba0082ddcd4b837bac0",
+      "bytes": 38896
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/protocol.json": {
+      "sha256": "4fc553f530469a9a60e15aa91c8cf64eb48793df31e8f08449b8e6f308c5575d",
+      "bytes": 21965
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/scores_lock.json": {
+      "sha256": "61ab5dbc7e6baf173216d5e6c4b12e16b246816e28bcea75b7ee0d01a9718569",
+      "bytes": 1819
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/CODEX_TASK.md": {
+      "sha256": "fab156c751f7b153c029ddfd9213e5e4ee05d983e34f630bb89b55f2d4df10a8",
+      "bytes": 11740
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/MSCAD_CH4_GUARD_01.md": {
+      "sha256": "9ee6522868ace6956ec239495aeea326757cc3725cb8612a90e78d875101c050",
+      "bytes": 13080
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/README.md": {
+      "sha256": "d5e29eea2b4d2dde2bfe749a36a25062ea2d6e8c605c7de25300a12c2e54f887",
+      "bytes": 1631
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/SHA256SUMS.txt": {
+      "sha256": "86d296501d510def49782bd866c8cb00a32ed893eafb53c06acd43feb656429f",
+      "bytes": 1059
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/adapt.py": {
+      "sha256": "8c1cc7d3f36bb9fd43411def589ed5ed09ba0bc9074961bda5763d4565a91e75",
+      "bytes": 6257
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/check_flow.py": {
+      "sha256": "7b7ee813f723766a8055e622c970c1a158539f86be9d9fe76a557cea0bd98d61",
+      "bytes": 2023
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/development_check.py": {
+      "sha256": "68e3d123aabaf7136d5635af36a75dc197db97eb935dd1df604ac68ae2ec7138",
+      "bytes": 3577
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/development_results.txt": {
+      "sha256": "d8a8c7be630cd87263d01cbb3abad59706555d1d636cdef39444c5a11ace523e",
+      "bytes": 1825
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/examples.py": {
+      "sha256": "0e3e5cb8e62d8ac1033493a2b0af3a01fa2ffe3a423d8690360d2317e0c4f291",
+      "bytes": 2775
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/flow_log.txt": {
+      "sha256": "d9cf7fc790881f37bedfe12f3a0d76dd742fd1303da691761c5ffe7bdfd9b4bc",
+      "bytes": 93
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/gbase.py": {
+      "sha256": "54cec8669a000918d3f4d7b00c1038dc8007940f55c07bd249d8c19cd912f3e2",
+      "bytes": 7339
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/guard.py": {
+      "sha256": "f2abab5487ce4b354bd51b58cc34fa9eb8a51a64604021c8a11077bdf865db8b",
+      "bytes": 11056
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/run_guard.py": {
+      "sha256": "009057df0262a9cfe4fd1074c3942f9ca5922a9da149364318c9384d158f1906",
+      "bytes": 4740
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/synthetic_results.txt": {
+      "sha256": "9a04a998b782d3890bf83a8cb9fc558331383bcf02849f10a63c72232764255d",
+      "bytes": 1488
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/test_guard.py": {
+      "sha256": "90f01b606e6c172307482f6a94ad0cae193808440065f6c8acd8cbcbd678caa5",
+      "bytes": 5620
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/src/unit_log.txt": {
+      "sha256": "312f72206fd7635ffc9fc13a87076917ba3dc3d55fc2a2c93faa7b9fd8fe9c0a",
+      "bytes": 1336
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat_no28.csv": {
+      "sha256": "71d22c3c70b013f22b382dab557d5d201ae0969de9b33678df2f525d1b274b5a",
+      "bytes": 1203
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/test_binding.json": {
+      "sha256": "8fa897ed2db64425a7f99add44c4652a74e2feb15e444c69eb7beb53b023edce",
+      "bytes": 5063
+    },
+    "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/delivery_files.json": {
+      "sha256": "efeda8313e6719c123be28c58ea2962b094947cf5b1a0ea3f99b83b0da70bdb1",
+      "bytes": 12584
+    }
+  },
+  "evaluation_dependencies": {
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/evaluation_checks.json": {
+      "sha256": "2222f990e7501c81d28f47061912aa58b919d7ce21fb804dc449bc6d2d35e371",
+      "bytes": 2777
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/events.csv": {
+      "sha256": "c1cd1dc534a208e0906e59273b12856b9b6282f35a732c3a8c4bfe8b98e7d7f9",
+      "bytes": 92710
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/metrics.csv": {
+      "sha256": "d668fc8689a4bcb9e9b12c3e04e3f793cf299abcf34bf46e5c3eae1e869f3ad6",
+      "bytes": 5639
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/check_sizes.py": {
+      "sha256": "2d5dccdb95b3a363ce46a2fdde0c877b0a9962ea2a83cba8de8591fb51f4e166",
+      "bytes": 2296
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/MSCAD_CH4_SHIFT_01_Codex.md": {
+      "sha256": "ba45b5a9e30ee934717191ad5d834b22d1f1d9578cabb27b705eaf48b60201a9",
+      "bytes": 19562
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/MSCAD_CH4_改进方案与文献依据.md": {
+      "sha256": "75f16be2cefb349fa942f835db4772e34f083bc821ea11e1b795b0498780245c",
+      "bytes": 20118
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/README.md": {
+      "sha256": "3829c029a263537b0b9f195021dd747ac23b92435c613f75faf801b27f2b3c06",
+      "bytes": 2090
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/run_shift01.py": {
+      "sha256": "531c32df50fd05cf0e532cba35fad6e13fd6d780b38d38e1312ca9ac5e4730bd",
+      "bytes": 6111
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/SHA256SUMS.txt": {
+      "sha256": "51189ae1155ef7b4b5f4f7428c3edbb26a2653e6ca444747e4bf1d1e31f88ab1",
+      "bytes": 677
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/shift01.py": {
+      "sha256": "56da14a18717b26dfe3540de7d1778b8f5aae4d6253e73d218ab766c47ae95d6",
+      "bytes": 8638
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/test_flow.py": {
+      "sha256": "5b0ef3ee8add1d039716ff2ceec1a926373d7ced0ee31bcc0061365b225f2381",
+      "bytes": 3455
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/package/test_shift01.py": {
+      "sha256": "396c93003a2a45f78d8585536ae9e458f70f0355223c7e7b19c174bcc82ae098",
+      "bytes": 7751
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/protocol.json": {
+      "sha256": "ea68422a793991a06118c5ec40f61f95fc93aba73abba4ffe06cdb359681147b",
+      "bytes": 22785
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/src/bridge.py": {
+      "sha256": "c68fca6388fc88ac2e7939935667b3ccbcedb82b83f95ffb13db8478746d2211",
+      "bytes": 6009
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/src/build.py": {
+      "sha256": "8de7c995f521fc15158f6573271ffe623d84fe46212478ad13c948e04849f814",
+      "bytes": 8838
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/src/evaluate_shift.py": {
+      "sha256": "2c5bd25d1cb505327514c5e62bc59bc8d8bbd491431b50b6542576eb061e804a",
+      "bytes": 10547
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/src/review.py": {
+      "sha256": "bde46d7485e9ebca54e0c327551ee441656194e709e7254220bc793a4596c8e5",
+      "bytes": 5468
+    },
+    "outputs/thesis_diagnostics/ch4_shift/20261229_140000_shift01/delivery_files.json": {
+      "sha256": "21a4b918e7c3e2a6c1a709663605d2e7d60a5fe704e0422e6d6b4ba4f296917f",
+      "bytes": 13317
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/delivery_files.json": {
+      "sha256": "1b2481b1fbd3f2d317c5ac8877d5f204aaf2db99445f17abd8dae8cb15b31ce1",
+      "bytes": 6555
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/cache/hai_normal.npz": {
+      "sha256": "815904976c7c0cecae6feabcaf3dccd25d1e6c95d864d06426e29b4226db55f4",
+      "bytes": 11796392
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/cache/hai_scores.npz": {
+      "sha256": "ade43de5423f52058932915e1eb699487d2baa7880ef63b00e9a760d5da9774c",
+      "bytes": 40514888
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/cache/swat_normal.npz": {
+      "sha256": "5b25393f29e329ca3df42ef9e8c9f4f7245876dd3094613767e1b6132985bfe7",
+      "bytes": 7128154
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/cache/swat_scores.npz": {
+      "sha256": "788340db0bfb936e0d61648052e16e0f33d57e5670e39bbcbf7f30e014ad8f6e",
+      "bytes": 30588972
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/git_before.json": {
+      "sha256": "25f6c151bae2578626e9c916e35ea69bfcb2a809422f2ce580bdd5361f11e9b4",
+      "bytes": 15279
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/input_manifest.json": {
+      "sha256": "ba585015eef23ee220b986265485625c3ad69fd7d4842b8f755a7c6db0f1c83a",
+      "bytes": 14708
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/logs/hai_scores.json": {
+      "sha256": "6f544cbf692ee5d08fc59d0c5519110f28a5a49c978a97973825e9dd68dbc839",
+      "bytes": 2732
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/logs/inputs.json": {
+      "sha256": "3e9ebdeb0238b1d5061bcc590fec36be8d3b4afc1a2b48c6e5416682af701bc3",
+      "bytes": 103
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/logs/lock.json": {
+      "sha256": "c4df7585db3d36015566d4516d7cc84ee40da481dd4176ee10c0a4774ecd56e8",
+      "bytes": 103
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/logs/swat_scores.json": {
+      "sha256": "7402b52e92fc123b617e8e3a1f3a844a005d36ef675a7eb25aa889ad70320f84",
+      "bytes": 1415
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/normal_freeze.json": {
+      "sha256": "4bafcc1799d038b11a8f19ff45aeae1566fa186591f3bda6565926c1381692b7",
+      "bytes": 27153
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/protocol.json": {
+      "sha256": "052f615f1360303204af37764ef2e3be6b42b40fd7d2751fb97d21e559b6b67b",
+      "bytes": 19092
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/src/common.py": {
+      "sha256": "ce8eb503e922ef36c125ff2deea6d77b6b17bdb4beadf89abfb7662c66be5cfb",
+      "bytes": 5933
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/src/evaluate_v2.py": {
+      "sha256": "2d2fd6cc7aae1a4e297535712d31f2d932ac262da68ca50387fb8cc8eddd9319",
+      "bytes": 6683
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/src/kernel.py": {
+      "sha256": "e5ee0cb3a536d0d129411cb6b6155a065f6841cedf652506e02afd0365fbc94e",
+      "bytes": 3147
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/src/normal.py": {
+      "sha256": "b99dec8f52aa72e5eaa56ba15f7b9c23e71364b9d2e582d6ccc6b57cb3f4e87e",
+      "bytes": 9003
+    },
+    "outputs/thesis_diagnostics/ch4_constant/20261229_024653_constant01/src/score_v2.py": {
+      "sha256": "4454dc3940f9e0458333c792dc9372b2a5d03be3aad4faeba7eaeecf21057417",
+      "bytes": 8254
+    },
+    "AGENTS.md": {
+      "sha256": "a2a4c72a4a82178d37586b228ce4927f8589c6242e4a3852bc099c410a57ede0",
+      "bytes": 725
+    },
+    "outputs/thesis_ablation/innovation2/d3_gate_decomposition/swat/stage_D_scores.npz": {
+      "sha256": "cba6dfcc6300e0ac3a4127905a327d4866815bd4f7dbf2533ea3b5369bef2a68",
+      "bytes": 8439275
+    },
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/normal_freeze.json": {
+      "sha256": "fcbac1c08d02dacfc105c9ade547b46952716e3bae3e002eda0cb59e1a8ceb2a",
+      "bytes": 167474
+    },
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/receipts/hai_binding.json": {
+      "sha256": "be0523e6e6e1590f4d5b4e67809e41c216fafa3f441bdccc6a22d0e4246c7130",
+      "bytes": 32789
+    },
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/hai_verified.npz": {
+      "sha256": "3de4a2e46a679baabba08b6b8f8031a2c42422fb569966e0f95249ee46470261",
+      "bytes": 490063558
+    },
+    "outputs/thesis_stability/hai/rec/seed_1/test_raw_scores.npz": {
+      "sha256": "f6e7965335b42ee01534be02971d63199482200a36756228422d37b4c008c94b",
+      "bytes": 2234166
+    },
+    "outputs/thesis_validity/p1_residual_controls_v6/shared_predictions_hai.npz": {
+      "sha256": "59c0191f2670f8b0408b84e45ed276807a0dbb4e0ebd8a9aa67c0c9732f4b674",
+      "bytes": 925503472
+    },
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/receipts/swat_binding.json": {
+      "sha256": "69bf66e7b9db523c60487648efce27bf210457dff272ce255cb646ef9ff7fe16",
+      "bytes": 20076
+    },
+    "outputs/thesis_diagnostics/ch4_feasibility/20261229_000743_phase1/cache/swat_verified.npz": {
+      "sha256": "c1b2a0ea444351e0e9c6b0358cdf9945d1c3149b44e5d238e203a8f5983bc622",
+      "bytes": 217701570
+    },
+    "outputs/thesis_stability/swat/rec/seed_1/test_raw_scores.npz": {
+      "sha256": "b27301393e6a210761b2896467d8b5431923322beec007e91b14342fa72b0e00",
+      "bytes": 2293866
+    },
+    "outputs/thesis_validity/p1_residual_controls_v6/shared_predictions_swat.npz": {
+      "sha256": "e32efa1ece7508009af4093910a44a51584c87b348d67faac1c83b652f1a297b",
+      "bytes": 523565484
+    }
+  },
+  "datasets": {
+    "hai": {
+      "A.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/hai/A.npz",
+        "sha256": "648c7221a57048b0e9c6abfb0e65c5d7268e0e247fbc0cdb9f21b56cbf675d7c",
+        "bytes": 100175872
+      },
+      "B.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/hai/B.npz",
+        "sha256": "266c17246e73fd4e21f742217811f273505991af28aa9f4d33a248d68e959890",
+        "bytes": 100175872
+      },
+      "states/state.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/hai/states/state.npz",
+        "sha256": "66a67bc51d069d99cb8c3a5ff3ed9757d8ab3afc03d05b163756568e334a469d",
+        "bytes": 20641994
+      },
+      "T.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/hai/T.npz",
+        "sha256": "dfb8e5ce75dd63492e78625b1c91f5d95c8b24d46dc29b30c302a2bb68c7de68",
+        "bytes": 390041920
+      },
+      "pred/keys.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/hai/pred/keys.npz",
+        "sha256": "6fe385fb6498a42433082130dce76b8d79c47407bb07103dd9f2925c61501946",
+        "bytes": 8969010
+      },
+      "pred/STAGE.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/hai/pred/STAGE.npz",
+        "sha256": "45f9b3102ed5e10044839946ac2a710446e32058ea8854b0c94eaf4b867abab2",
+        "bytes": 26170894
+      },
+      "pred/MAIN.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/hai/pred/MAIN.npz",
+        "sha256": "1e6ae78e50af0137e7f023793cd940d3e2bab7ee7909d240685e9e6898d0d887",
+        "bytes": 26170890
+      }
+    },
+    "swat": {
+      "A.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat/A.npz",
+        "sha256": "1a5247738dad8754f299856fa46c01371491a2b34be4e3d8adfbd4fc436f36c7",
+        "bytes": 27310732
+      },
+      "B.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat/B.npz",
+        "sha256": "a717a5875472b9108b541e7d14907f32856f417754666d4667e70163835a45cf",
+        "bytes": 27311284
+      },
+      "states/state.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat/states/state.npz",
+        "sha256": "324d5f64bdbe1547246b05037f0d5b18f1978197b79ea00c7ed4a6104eadb14c",
+        "bytes": 16635942
+      },
+      "T.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat/T.npz",
+        "sha256": "95e46253ffe1db3698ae5298221602914fe9619e4011b0d7a4509b30986a220e",
+        "bytes": 248290132
+      },
+      "pred/keys.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat/pred/keys.npz",
+        "sha256": "3d8bc6a424f9f8f2b933542ef8a1835fac049e8bcb92ba2ad9ea2fd4806095e1",
+        "bytes": 11249055
+      },
+      "pred/STAGE.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat/pred/STAGE.npz",
+        "sha256": "34fa38400f12ab4cf3d34edcd74be1aa50188d4cdd25f41d10181f6b42dd877f",
+        "bytes": 47229539
+      },
+      "pred/MAIN.npz": {
+        "path": "outputs/thesis_diagnostics/ch4_guard/20261229_144752_guard01/swat/pred/MAIN.npz",
+        "sha256": "f97eb40a1eba423906e4e5a5c94ebb332f7580952c6d85cf5dc05af398da4363",
+        "bytes": 47229535
+      }
+    }
+  },
+  "hash_policy": "T, alarms and evaluation data pinned from sealed digests; verify T bytes only after both freezes, labels only after blind scores",
+  "parent_rules": {
+    "primary": "MAIN",
+    "size": {
+      "hai": [
+        79,
+        54,
+        4,
+        92067,
+        92067,
+        358488
+      ],
+      "swat": [
+        51,
+        15,
+        6,
+        49468,
+        49469,
+        449793
+      ]
+    },
+    "reset": "A B T independently; original segment/file, row, time gaps after PURGED64; no deletion warm-up; no label reset",
+    "score": "A only mu, median centers, linear q99 upper and |D| edges. Per-row A tails (left insertion, +1) then strict B max q99 once. T changes state only after full blocks.",
+    "goals": {
+      "hai": [
+        "hits>45",
+        "stage_REC subset",
+        "TP>=5389",
+        "FP<=4203"
+      ],
+      "swat": [
+        "FP<40929",
+        "S3_constant subset",
+        "exact rational mean >= S3_constant"
+      ]
+    },
+    "primary_metrics": "AP via average_precision_score, AUROC continuous, point F1 and FPR, 10*alarms>=n for hit",
+    "old_3B": "FAILED_FUSION_REPRODUCTION"
+  },
+  "retained_decision": "GUARD MAIN HAI pass / SWaT fail. No candidate selection.",
+  "reference": "STAGE",
+  "only_new_rows": [
+    "STAGE_LIVE",
+    "STAGE_REC_ONLY"
+  ],
+  "normal": "exact original mu, ps, STAGE reference, cuts and tau. A tails left +1; own B linear q99 strict >. W=16, past full blocks only. No cross-gap propagation.",
+  "replay": "fit once per dataset, record hashes before T, evaluate_blind once. All np.array_equal checks mandatory. No tolerance changes.",
+  "metrics": "Original GUARD events + rates/ranking; 10*k>=n. Equal event means via Fraction, second from floor(n/2); SWaT minus28 evaluation only.",
+  "contrasts": "STAGE minus each control at own B. STAGE cuts: stage minus live, r, j. For newly hit events report same-length preceding continuous normal suffix and alarm spanning onset.",
+  "upper": "OR only of original MAIN and STAGE at matching endpoints for SWaT 31 historical IDs and exact 36-event mean vs S3_constant. Diagnostic upper bound, not a strategy.",
+  "labels": "only after blind archives sealed; no model calls, no tuning",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

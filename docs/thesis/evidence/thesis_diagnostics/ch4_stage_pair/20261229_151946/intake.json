@@ -1,0 +1,22 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "timestamp": "2026-12-29T15:19:46.280642+08:00",
+  "zip_sha256": "6b13766e3cde063042bc101fe99bede51ab01613464b5c040dc97b1d5908f745",
+  "files": {
+    "CODEX_TASK.md": "b3a605b9379b9f7ba2bec4dc95f600c2959f6ab8b8591a681cba0222b19690df",
+    "SHA256SUMS.txt": "abb32dc0136248b82be611163f255b2ee86577b562beacd3990086e33acfba2d",
+    "guard.py": "f2abab5487ce4b354bd51b58cc34fa9eb8a51a64604021c8a11077bdf865db8b",
+    "run_guard.py": "009057df0262a9cfe4fd1074c3942f9ca5922a9da149364318c9384d158f1906",
+    "stage_pair.py": "a0d5bc52ca401904b2cea46a7987405c2bd96768a5a4903dc3127051780da35c",
+    "test_pair.py": "d22900f366a4aab1f42d5a13bb7e407ecf630fbffc636200c5c50047d188180c"
+  },
+  "guard_sources_identical": true,
+  "git": {
+    "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "branch": "thesis-clean",
+    "index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "status": "0eee235d265995f020b04522abd3d0f646aee3a9385fabfc060a2bce53083781",
+    "staged": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

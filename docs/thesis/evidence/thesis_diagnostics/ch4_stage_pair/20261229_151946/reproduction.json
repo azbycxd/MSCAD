@@ -1,0 +1,340 @@
+{
+  "status": "PASS",
+  "task": "CH4-STAGE-PAIR",
+  "at": "2026-12-29T15:27:52.930009+08:00",
+  "pin_check_count": 93,
+  "zip_sha256": "6b13766e3cde063042bc101fe99bede51ab01613464b5c040dc97b1d5908f745",
+  "package_unchanged": true,
+  "exact_original_guard_and_runner": true,
+  "protocol_sha256": "191c4d4db63540f69500fc89e1ef0fcddfe6550a221b48f404a5096608b97fec",
+  "normal_lock_sha256": "0ef25a8da997c6ae4153735ea23fa77c67c75e1520be148bd51fb6560d37a445",
+  "scores_lock_sha256": "25b9564b556a1a71c57ad1e2bb805838a315869ec2007f0969e647e43518250a",
+  "per_dataset": {
+    "normal_fit_calls": 1,
+    "blind_replay_calls": 1
+  },
+  "datasets": {
+    "hai": {
+      "roles": {
+        "A.npz": "648c7221a57048b0e9c6abfb0e65c5d7268e0e247fbc0cdb9f21b56cbf675d7c",
+        "B.npz": "266c17246e73fd4e21f742217811f273505991af28aa9f4d33a248d68e959890",
+        "states/state.npz": "66a67bc51d069d99cb8c3a5ff3ed9757d8ab3afc03d05b163756568e334a469d",
+        "T.npz": "dfb8e5ce75dd63492e78625b1c91f5d95c8b24d46dc29b30c302a2bb68c7de68",
+        "pred/keys.npz": "6fe385fb6498a42433082130dce76b8d79c47407bb07103dd9f2925c61501946",
+        "pred/STAGE.npz": "45f9b3102ed5e10044839946ac2a710446e32058ea8854b0c94eaf4b867abab2",
+        "pred/MAIN.npz": "1e6ae78e50af0137e7f023793cd940d3e2bab7ee7909d240685e9e6898d0d887"
+      },
+      "A_B": {
+        "status": "PASS",
+        "start": "2026-12-29T15:22:12.201358+08:00",
+        "at": "2026-12-29T15:22:13.456021+08:00",
+        "freeze": {
+          "sha256": "9cec73ccb784270bfe98a985fb75a142cd3604a0bc02d1e0963dd273bf4ccf2b",
+          "bytes": 14743845
+        },
+        "exact": "mu, c, upper, edge, STAGE ref/tau/cuts and B counts, mapping",
+        "methods": {
+          "STAGE": {
+            "tau": 3.0948769893117007,
+            "b_gt": 904,
+            "b_eq": 18,
+            "n_b": 92067,
+            "saturated": false
+          },
+          "STAGE_LIVE": {
+            "tau": 3.1028225725765237,
+            "b_gt": 921,
+            "b_eq": 0,
+            "n_b": 92067,
+            "saturated": false
+          },
+          "STAGE_REC_ONLY": {
+            "tau": 2.9240645275384227,
+            "b_gt": 921,
+            "b_eq": 0,
+            "n_b": 92067,
+            "saturated": false
+          }
+        }
+      },
+      "blind": {
+        "status": "PASS",
+        "start": "2026-12-29T15:22:24.235085+08:00",
+        "at": "2026-12-29T15:22:27.343144+08:00",
+        "freeze": {
+          "sha256": "9cec73ccb784270bfe98a985fb75a142cd3604a0bc02d1e0963dd273bf4ccf2b",
+          "bytes": 14743845
+        },
+        "exact_reproduction": [
+          "endpoint keys",
+          "starts",
+          "map",
+          "STAGE routes",
+          "STAGE score",
+          "STAGE alarm",
+          "r|j=stage",
+          "live<=stage<=raw"
+        ],
+        "files": {
+          "hai/pred/fixed.npz": {
+            "sha256": "1ee87ef27dc1d1d27ff0d4d2723b05ed5949172dfde47a05eceb5fa1cd405b3b",
+            "bytes": 1793650
+          },
+          "hai/pred/keys.npz": {
+            "sha256": "6fe385fb6498a42433082130dce76b8d79c47407bb07103dd9f2925c61501946",
+            "bytes": 8969010
+          },
+          "hai/pred/STAGE_LIVE.npz": {
+            "sha256": "dd630a690041eb02ea262ba230c260d5cbad6540a0ebe39fd52f6d1bef3fa1ba",
+            "bytes": 3227438
+          },
+          "hai/pred/STAGE_REC_ONLY.npz": {
+            "sha256": "56a616e9d533738135beb6f1f5354d830c01af9209099b006d51b5837541d7f0",
+            "bytes": 3227454
+          }
+        }
+      },
+      "exact_reproduction": true,
+      "old_events_exact": true,
+      "segments": [
+        0,
+        43138,
+        161875,
+        226612,
+        266150
+      ],
+      "keys": "a577ef560b695c99a32e3cd02cdec61cba60e6bc87a3af3b37a384558368b636",
+      "point_labels": "60dd0380d3ae041602cae542d6385e890ea7f34e087e18048a35802b28a0c801",
+      "independent_readback": {
+        "endpoints": 358488,
+        "alarm_event_rows": 400,
+        "all_prewindows": true,
+        "metrics_exact": true,
+        "delta_exact": true,
+        "threshold_exact": true
+      }
+    },
+    "swat": {
+      "roles": {
+        "A.npz": "1a5247738dad8754f299856fa46c01371491a2b34be4e3d8adfbd4fc436f36c7",
+        "B.npz": "a717a5875472b9108b541e7d14907f32856f417754666d4667e70163835a45cf",
+        "states/state.npz": "324d5f64bdbe1547246b05037f0d5b18f1978197b79ea00c7ed4a6104eadb14c",
+        "T.npz": "95e46253ffe1db3698ae5298221602914fe9619e4011b0d7a4509b30986a220e",
+        "pred/keys.npz": "3d8bc6a424f9f8f2b933542ef8a1835fac049e8bcb92ba2ad9ea2fd4806095e1",
+        "pred/STAGE.npz": "34fa38400f12ab4cf3d34edcd74be1aa50188d4cdd25f41d10181f6b42dd877f",
+        "pred/MAIN.npz": "f97eb40a1eba423906e4e5a5c94ebb332f7580952c6d85cf5dc05af398da4363"
+      },
+      "A_B": {
+        "status": "PASS",
+        "start": "2026-12-29T15:22:13.521425+08:00",
+        "at": "2026-12-29T15:22:14.084231+08:00",
+        "freeze": {
+          "sha256": "62e302828c2bc3b156b5785e73ec275ae202491b45ba897e00fc3050a3a4b1d4",
+          "bytes": 11882729
+        },
+        "exact": "mu, c, upper, edge, STAGE ref/tau/cuts and B counts, mapping",
+        "methods": {
+          "STAGE": {
+            "tau": 3.114549534712169,
+            "b_gt": 493,
+            "b_eq": 37,
+            "n_b": 49469,
+            "saturated": false
+          },
+          "STAGE_LIVE": {
+            "tau": 3.114549534712169,
+            "b_gt": 493,
+            "b_eq": 37,
+            "n_b": 49469,
+            "saturated": false
+          },
+          "STAGE_REC_ONLY": {
+            "tau": 2.73682738153005,
+            "b_gt": 495,
+            "b_eq": 0,
+            "n_b": 49469,
+            "saturated": false
+          }
+        }
+      },
+      "blind": {
+        "status": "PASS",
+        "start": "2026-12-29T15:22:27.355212+08:00",
+        "at": "2026-12-29T15:22:30.646636+08:00",
+        "freeze": {
+          "sha256": "62e302828c2bc3b156b5785e73ec275ae202491b45ba897e00fc3050a3a4b1d4",
+          "bytes": 11882729
+        },
+        "exact_reproduction": [
+          "endpoint keys",
+          "starts",
+          "map",
+          "STAGE routes",
+          "STAGE score",
+          "STAGE alarm",
+          "r|j=stage",
+          "live<=stage<=raw"
+        ],
+        "files": {
+          "swat/pred/fixed.npz": {
+            "sha256": "256b25e749d318b30521b0818353e74ee4a2ae01f6c5e33e4c3a3acb07a33ff1",
+            "bytes": 2250175
+          },
+          "swat/pred/keys.npz": {
+            "sha256": "3d8bc6a424f9f8f2b933542ef8a1835fac049e8bcb92ba2ad9ea2fd4806095e1",
+            "bytes": 11249055
+          },
+          "swat/pred/STAGE_LIVE.npz": {
+            "sha256": "77bd699cf691c0f944d29b4950ecafa8809a6799b48cfaf6c80593ccc48c0d1a",
+            "bytes": 4049187
+          },
+          "swat/pred/STAGE_REC_ONLY.npz": {
+            "sha256": "3a10096ad1463ea548f1e2486609a52842263bc692867d268a2531c400fbecab",
+            "bytes": 4049203
+          }
+        }
+      },
+      "exact_reproduction": true,
+      "old_events_exact": true,
+      "segments": [
+        0,
+        298774
+      ],
+      "keys": "c38fecdd8cf12d9a803732aa5a219e440f8f940d153091f6bf5d55776ca6961b",
+      "point_labels": "5c1847e6e6b5cb1a20c3d55dc06c24dbfea6d176a7f581b0db8a6fb1e20c4087",
+      "independent_readback": {
+        "endpoints": 449793,
+        "alarm_event_rows": 288,
+        "all_prewindows": true,
+        "metrics_exact": true,
+        "delta_exact": true,
+        "threshold_exact": true
+      }
+    }
+  },
+  "history_files_unchanged": true,
+  "history_stored_hashes_checked": true,
+  "synthetic": "2/2 PASS, key corruption rejected",
+  "synthetic_sha": "c3cf7e1553fa3f00967cdef74723a29638f2bb467c148afd7d52dc10003206d2",
+  "verified_table_rows": 24,
+  "invocations": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\run_pair.py",
+        "protocol"
+      ],
+      "start": "2026-12-29T15:21:42.234756+08:00",
+      "finish": "2026-12-29T15:21:42.406109+08:00",
+      "status": "FAILED"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\run_pair.py",
+        "protocol"
+      ],
+      "start": "2026-12-29T15:21:55.831221+08:00",
+      "finish": "2026-12-29T15:21:56.395702+08:00",
+      "status": "PASS"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\run_pair.py",
+        "synthetic"
+      ],
+      "start": "2026-12-29T15:21:56.569666+08:00",
+      "finish": "2026-12-29T15:21:57.177905+08:00",
+      "status": "FAILED"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\run_pair_v2.py",
+        "freeze"
+      ],
+      "start": "2026-12-29T15:22:11.923060+08:00",
+      "finish": "2026-12-29T15:22:14.090231+08:00",
+      "status": "PASS"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\run_pair_v2.py",
+        "blind"
+      ],
+      "start": "2026-12-29T15:22:24.161309+08:00",
+      "finish": "2026-12-29T15:22:30.649637+08:00",
+      "status": "PASS"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\evaluate_pair.py"
+      ],
+      "start": "2026-12-29T15:24:15.696896+08:00",
+      "finish": "2026-12-29T15:24:23.472521+08:00",
+      "status": "PASS"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\readback.py"
+      ],
+      "start": "2026-12-29T15:25:33.508655+08:00",
+      "finish": "2026-12-29T15:25:34.282332+08:00",
+      "status": "PASS"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_stage_pair\\20261229_151946\\report_pair.py"
+      ],
+      "start": "2026-12-29T15:26:52.740851+08:00",
+      "finish": "2026-12-29T15:26:52.837288+08:00",
+      "status": "PASS"
+    }
+  ],
+  "engineering_notes": [
+    "Initial adapter attempted file hashing on index bytes. Repaired before protocol lock.",
+    "Original unit process exit=0. Wrapper expected only PASS lines but got progress lines too. run_pair_v2 filters PASS lines only. No real score call before repair."
+  ],
+  "preserved_errors": [
+    "logs/run_1798528902236751800.json",
+    "logs/run_1798528916571667300.json"
+  ],
+  "git_before": {
+    "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "branch": "thesis-clean",
+    "index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "status": "0eee235d265995f020b04522abd3d0f646aee3a9385fabfc060a2bce53083781",
+    "staged": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "git_after": {
+    "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "branch": "thesis-clean",
+    "index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "status": "0eee235d265995f020b04522abd3d0f646aee3a9385fabfc060a2bce53083781",
+    "staged": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "index_unchanged": true,
+  "training": false,
+  "inference": false,
+  "ridge_refit": false,
+  "test_tuning": false,
+  "primary_overwrite": false,
+  "old_3B": "FAILED_FUSION_REPRODUCTION",
+  "links": 17,
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

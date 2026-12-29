@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-29T15:22:11.979060+08:00",
+  "protocol": "191c4d4db63540f69500fc89e1ef0fcddfe6550a221b48f404a5096608b97fec",
+  "runner": "04281b26d014fbfa844e7fc2aecae0946f4f0aa4f9e220eb651a91a12f82696c",
+  "original": "46776919cbae25dbdd64ae7cc7a5a04716f357a332507dc6bccd2a4a54e83c21",
+  "test": "c3cf7e1553fa3f00967cdef74723a29638f2bb467c148afd7d52dc10003206d2",
+  "reason": "Two exact PASS lines plus synthetic guard progress lines. Test returned 0. Only parse PASS markers. No experimental code change.",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

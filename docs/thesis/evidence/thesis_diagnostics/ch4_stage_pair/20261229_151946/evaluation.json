@@ -1,0 +1,163 @@
+{
+  "at": "2026-12-29T15:24:23.226576+08:00",
+  "script": "86380099c147730c0412ba801fbd9456cb9920c59938200919f5f8eb1caaa763",
+  "score_lock": "25b9564b556a1a71c57ad1e2bb805838a315869ec2007f0969e647e43518250a",
+  "datasets": {
+    "hai": {
+      "started": "2026-12-29T15:24:20.132396+08:00",
+      "finished": "2026-12-29T15:24:21.550164+08:00",
+      "keys": "a577ef560b695c99a32e3cd02cdec61cba60e6bc87a3af3b37a384558368b636",
+      "labels": "60dd0380d3ae041602cae542d6385e890ea7f34e087e18048a35802b28a0c801",
+      "segments": [
+        0,
+        43138,
+        161875,
+        226612,
+        266150
+      ],
+      "n": 358488,
+      "events": 50,
+      "stage_reference": {
+        "reference": "stage_REC",
+        "retained": "T1-E01 T1-E02 T1-E03 T1-E04 T1-E05 T2-E01 T2-E02 T2-E03 T2-E04 T2-E07 T2-E08 T2-E09 T2-E10 T2-E11 T2-E12 T2-E13 T2-E15 T2-E17 T2-E18 T2-E19 T2-E20 T3-E01 T3-E02 T3-E03 T3-E04 T3-E05 T3-E06 T3-E07 T3-E08 T4-E01 T4-E02 T4-E03 T4-E04 T4-E05 T5-E01 T5-E02 T5-E03 T5-E04 T5-E05 T5-E06 T5-E07 T5-E08 T5-E10 T5-E11 T5-E12",
+        "retained_n": 45,
+        "new": "T2-E06 T2-E16",
+        "lost": "",
+        "historical_coverage": 0.6088757129784954,
+        "historical_exact": "54999215363774371585344259166298282460213111/90329133173549436067423905286709086545264000",
+        "stage_coverage": 0.7014411287130718,
+        "stage_exact": "62976565679661672077515577436103475742057521/89781683881588530394288002830426001172262400",
+        "T2-E20": {
+          "alarms": 16,
+          "endpoints": 119,
+          "hit": true,
+          "pre_normal_n": 119,
+          "pre_rate": 0.0,
+          "already_on": false
+        },
+        "gates": {
+          "hits_gt45": true,
+          "retains_45": true,
+          "TP_ge5389": true,
+          "FP_le4203": true
+        },
+        "pass_all": true
+      },
+      "upper": null,
+      "exact_history": true,
+      "exact_stage": true,
+      "nested": true,
+      "r_or_j": true,
+      "events_rechecked": true
+    },
+    "swat": {
+      "started": "2026-12-29T15:24:21.557962+08:00",
+      "finished": "2026-12-29T15:24:23.201292+08:00",
+      "keys": "c38fecdd8cf12d9a803732aa5a219e440f8f940d153091f6bf5d55776ca6961b",
+      "labels": "5c1847e6e6b5cb1a20c3d55dc06c24dbfea6d176a7f581b0db8a6fb1e20c4087",
+      "segments": [
+        0,
+        298774
+      ],
+      "n": 449793,
+      "events": 36,
+      "stage_reference": {
+        "reference": "S3_constant",
+        "retained": "6 8 10 11 17 19 20 22 23 24 27 28 31 34 36 37 38 39 40",
+        "retained_n": 19,
+        "new": "",
+        "lost": "1 13 16 21 25 26 29 30 32 33 35 41",
+        "historical_coverage": 0.8315587158783078,
+        "historical_exact": "10328095387917397/12420163712683440",
+        "stage_coverage": 0.4315938390790325,
+        "stage_exact": "2309089448040897000301425879818530277217329/5350144601156046420694765136828601659569020",
+        "gates": {
+          "FP_lt40929": true,
+          "retains_31": false,
+          "mean_ge_reference": false
+        },
+        "pass_all": false
+      },
+      "upper": {
+        "dataset": "swat",
+        "role": "UPPER_BOUND_ONLY",
+        "source": "original MAIN | STAGE, same verified keys",
+        "hits": 28,
+        "total": 36,
+        "hit_ids": "2 6 8 10 11 17 19 20 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41",
+        "required_covered": 27,
+        "required": 31,
+        "missing": "1 13 16 21",
+        "coverage": 0.6968726665662675,
+        "exact": "313638985270427468794124731331567502863/450066418612506620535480677010052209360",
+        "reference": 0.8315587158783078,
+        "reference_exact": "10328095387917397/12420163712683440",
+        "covers_ids": false,
+        "covers_mean": false,
+        "conclusion": "EXCLUDED",
+        "keys": "c38fecdd8cf12d9a803732aa5a219e440f8f940d153091f6bf5d55776ca6961b"
+      },
+      "exact_history": true,
+      "exact_stage": true,
+      "nested": true,
+      "r_or_j": true,
+      "events_rechecked": true
+    }
+  },
+  "tables": {
+    "event_pairs.csv": {
+      "sha256": "f5d160494a23b9191934469c74c7aaf296982373650354ce2d68a03d4b189dd3",
+      "bytes": 89628
+    },
+    "events.csv": {
+      "sha256": "4aadbc987cc824e54aa59abf3a2630b634badd15a875ba93071ed4a0c7e84bf0",
+      "bytes": 53421
+    },
+    "fixed.csv": {
+      "sha256": "ae5f20c05b3517d1c8ee73540c338fb5658f2312358c930a4a751ad95d7adf72",
+      "bytes": 5894
+    },
+    "fixed_events.csv": {
+      "sha256": "6b0cc9c1270ee1cfd97ba052e246bfd0d8bc31627a1e704ca08237d1a030f67c",
+      "bytes": 84521
+    },
+    "fixed_increments.csv": {
+      "sha256": "8954f79f2da30c3d9ad0ecaf879ce8a2fa6b106c4dcc327b618c615d8ca50bc8",
+      "bytes": 2456
+    },
+    "metrics.csv": {
+      "sha256": "96218ec1e31cd4fe1fedd1cbe379e3dd98a7d5f010c76ad9100168e902f607d2",
+      "bytes": 2282
+    },
+    "new_hits.csv": {
+      "sha256": "5acd080905cbb3f371d16f24ca1a4afad2f2218ddf5bd6d473e705d6b2e766b7",
+      "bytes": 2819
+    },
+    "pairs.csv": {
+      "sha256": "46a2d4ee21171011d66dac777d8e69ff1b85b09a3ddf7079b72631c56406a9de",
+      "bytes": 2051
+    },
+    "retention.csv": {
+      "sha256": "d1b6d0cfc5408f4e0ea705039647c4fc8176f8f1fe865d9e5b80a3276664b0b7",
+      "bytes": 8631
+    },
+    "swat_no28.csv": {
+      "sha256": "030a918be3ba599b2a884bd7d6182cf9e9b2f7c07028d6ddbcd1d3bad6bb3f3a",
+      "bytes": 1216
+    },
+    "upper_events.csv": {
+      "sha256": "9af837681e9851200541b3e60ec3bd40c4b6890af79cf247d586918d4db7b99e",
+      "bytes": 3247
+    }
+  },
+  "upper_file": "ba318cd440b79d51c66348b4343d1904e5dbb52e571b482d1a464070882a1018",
+  "git": {
+    "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+    "branch": "thesis-clean",
+    "index": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+    "status": "0eee235d265995f020b04522abd3d0f646aee3a9385fabfc060a2bce53083781",
+    "staged": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

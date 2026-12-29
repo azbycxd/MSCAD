@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-29T15:22:14.084231+08:00",
+  "test_sha": "c3cf7e1553fa3f00967cdef74723a29638f2bb467c148afd7d52dc10003206d2",
+  "protocol": "191c4d4db63540f69500fc89e1ef0fcddfe6550a221b48f404a5096608b97fec",
+  "label_access": false,
+  "test_data_access": false,
+  "datasets": {
+    "hai": {
+      "status": "PASS",
+      "start": "2026-12-29T15:22:12.201358+08:00",
+      "at": "2026-12-29T15:22:13.456021+08:00",
+      "freeze": {
+        "sha256": "9cec73ccb784270bfe98a985fb75a142cd3604a0bc02d1e0963dd273bf4ccf2b",
+        "bytes": 14743845
+      },
+      "exact": "mu, c, upper, edge, STAGE ref/tau/cuts and B counts, mapping",
+      "methods": {
+        "STAGE": {
+          "tau": 3.0948769893117007,
+          "b_gt": 904,
+          "b_eq": 18,
+          "n_b": 92067,
+          "saturated": false
+        },
+        "STAGE_LIVE": {
+          "tau": 3.1028225725765237,
+          "b_gt": 921,
+          "b_eq": 0,
+          "n_b": 92067,
+          "saturated": false
+        },
+        "STAGE_REC_ONLY": {
+          "tau": 2.9240645275384227,
+          "b_gt": 921,
+          "b_eq": 0,
+          "n_b": 92067,
+          "saturated": false
+        }
+      }
+    },
+    "swat": {
+      "status": "PASS",
+      "start": "2026-12-29T15:22:13.521425+08:00",
+      "at": "2026-12-29T15:22:14.084231+08:00",
+      "freeze": {
+        "sha256": "62e302828c2bc3b156b5785e73ec275ae202491b45ba897e00fc3050a3a4b1d4",
+        "bytes": 11882729
+      },
+      "exact": "mu, c, upper, edge, STAGE ref/tau/cuts and B counts, mapping",
+      "methods": {
+        "STAGE": {
+          "tau": 3.114549534712169,
+          "b_gt": 493,
+          "b_eq": 37,
+          "n_b": 49469,
+          "saturated": false
+        },
+        "STAGE_LIVE": {
+          "tau": 3.114549534712169,
+          "b_gt": 493,
+          "b_eq": 37,
+          "n_b": 49469,
+          "saturated": false
+        },
+        "STAGE_REC_ONLY": {
+          "tau": 2.73682738153005,
+          "b_gt": 495,
+          "b_eq": 0,
+          "n_b": 49469,
+          "saturated": false
+        }
+      }
+    }
+  },
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-29T15:22:30.646636+08:00",
+  "normal": "0ef25a8da997c6ae4153735ea23fa77c67c75e1520be148bd51fb6560d37a445",
+  "label_access": false,
+  "datasets": {
+    "hai": {
+      "status": "PASS",
+      "start": "2026-12-29T15:22:24.235085+08:00",
+      "at": "2026-12-29T15:22:27.343144+08:00",
+      "freeze": {
+        "sha256": "9cec73ccb784270bfe98a985fb75a142cd3604a0bc02d1e0963dd273bf4ccf2b",
+        "bytes": 14743845
+      },
+      "exact_reproduction": [
+        "endpoint keys",
+        "starts",
+        "map",
+        "STAGE routes",
+        "STAGE score",
+        "STAGE alarm",
+        "r|j=stage",
+        "live<=stage<=raw"
+      ],
+      "files": {
+        "hai/pred/fixed.npz": {
+          "sha256": "1ee87ef27dc1d1d27ff0d4d2723b05ed5949172dfde47a05eceb5fa1cd405b3b",
+          "bytes": 1793650
+        },
+        "hai/pred/keys.npz": {
+          "sha256": "6fe385fb6498a42433082130dce76b8d79c47407bb07103dd9f2925c61501946",
+          "bytes": 8969010
+        },
+        "hai/pred/STAGE_LIVE.npz": {
+          "sha256": "dd630a690041eb02ea262ba230c260d5cbad6540a0ebe39fd52f6d1bef3fa1ba",
+          "bytes": 3227438
+        },
+        "hai/pred/STAGE_REC_ONLY.npz": {
+          "sha256": "56a616e9d533738135beb6f1f5354d830c01af9209099b006d51b5837541d7f0",
+          "bytes": 3227454
+        }
+      }
+    },
+    "swat": {
+      "status": "PASS",
+      "start": "2026-12-29T15:22:27.355212+08:00",
+      "at": "2026-12-29T15:22:30.646636+08:00",
+      "freeze": {
+        "sha256": "62e302828c2bc3b156b5785e73ec275ae202491b45ba897e00fc3050a3a4b1d4",
+        "bytes": 11882729
+      },
+      "exact_reproduction": [
+        "endpoint keys",
+        "starts",
+        "map",
+        "STAGE routes",
+        "STAGE score",
+        "STAGE alarm",
+        "r|j=stage",
+        "live<=stage<=raw"
+      ],
+      "files": {
+        "swat/pred/fixed.npz": {
+          "sha256": "256b25e749d318b30521b0818353e74ee4a2ae01f6c5e33e4c3a3acb07a33ff1",
+          "bytes": 2250175
+        },
+        "swat/pred/keys.npz": {
+          "sha256": "3d8bc6a424f9f8f2b933542ef8a1835fac049e8bcb92ba2ad9ea2fd4806095e1",
+          "bytes": 11249055
+        },
+        "swat/pred/STAGE_LIVE.npz": {
+          "sha256": "77bd699cf691c0f944d29b4950ecafa8809a6799b48cfaf6c80593ccc48c0d1a",
+          "bytes": 4049187
+        },
+        "swat/pred/STAGE_REC_ONLY.npz": {
+          "sha256": "3a10096ad1463ea548f1e2486609a52842263bc692867d268a2531c400fbecab",
+          "bytes": 4049203
+        }
+      }
+    }
+  },
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

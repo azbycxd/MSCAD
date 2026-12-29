@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-29T15:25:34.275341+08:00",
+  "status": "PASS",
+  "datasets": {
+    "hai": {
+      "endpoints": 358488,
+      "alarm_event_rows": 400,
+      "all_prewindows": true,
+      "metrics_exact": true,
+      "delta_exact": true,
+      "threshold_exact": true
+    },
+    "swat": {
+      "endpoints": 449793,
+      "alarm_event_rows": 288,
+      "all_prewindows": true,
+      "metrics_exact": true,
+      "delta_exact": true,
+      "threshold_exact": true
+    }
+  },
+  "table_metrics_checked": 24,
+  "unions_exact": true,
+  "evaluation": "5245721cbc9212f0df18882ad206c42829e62518bcc73e1fd1f02b0c69859b0b",
+  "program": "0a0656fd144328f1ca110499f9562f4fe1906ee63e1572ed725c34bc65fb0bc7",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}
