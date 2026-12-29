@@ -1,0 +1,173 @@
+{
+  "at": "2026-12-29T14:50:24.262241+08:00",
+  "datasets": {
+    "hai": {
+      "n": 358488,
+      "shape": [
+        79,
+        54,
+        4
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "start": 0,
+          "stop": 43138,
+          "first_row": 63,
+          "last_row": 43200,
+          "first_second": 1594134063,
+          "last_second": 1594177200,
+          "n": 43138,
+          "blocks": 2696,
+          "edge_windows": 2692,
+          "tail": 2
+        },
+        {
+          "id": 2,
+          "start": 43138,
+          "stop": 161875,
+          "first_row": 63,
+          "last_row": 118799,
+          "first_second": 1594306863,
+          "last_second": 1594425599,
+          "n": 118737,
+          "blocks": 7421,
+          "edge_windows": 7417,
+          "tail": 1
+        },
+        {
+          "id": 3,
+          "start": 161875,
+          "stop": 226612,
+          "first_row": 43264,
+          "last_row": 108000,
+          "first_second": 1594641664,
+          "last_second": 1594706400,
+          "n": 64737,
+          "blocks": 4046,
+          "edge_windows": 4042,
+          "tail": 1
+        },
+        {
+          "id": 4,
+          "start": 226612,
+          "stop": 266150,
+          "first_row": 63,
+          "last_row": 39600,
+          "first_second": 1595937663,
+          "last_second": 1595977200,
+          "n": 39538,
+          "blocks": 2471,
+          "edge_windows": 2467,
+          "tail": 2
+        },
+        {
+          "id": 5,
+          "start": 266150,
+          "stop": 358488,
+          "first_row": 63,
+          "last_row": 92400,
+          "first_second": 1596106263,
+          "last_second": 1596198600,
+          "n": 92338,
+          "blocks": 5771,
+          "edge_windows": 5767,
+          "tail": 2
+        }
+      ],
+      "aggregate_exact": true,
+      "historical": {
+        "stage_REC": {
+          "score": "b3c60b3125f8c72ec18568081a947a02e2f3c87ac69fa7a61c72432f5079e701",
+          "flag": "f42e673c329205e7a74e7da8b5a277932b07832af39fe11a8d0c8cedd8dc01d7",
+          "flag_n": 7769,
+          "tau": 3.0296102577991095
+        },
+        "S3_constant": {
+          "score": "80db9c2895d659ded008f96b8671e4f4dd8a0d99defe74661916fe6faed0f873",
+          "flag": "eeabb0ccec80fc27184fd7b8315919a97b64d3af8076607205596366db22638e",
+          "flag_n": 10441,
+          "tau": 2.7519211046387193
+        }
+      },
+      "keys_unique": true,
+      "keys_sha": "a577ef560b695c99a32e3cd02cdec61cba60e6bc87a3af3b37a384558368b636",
+      "raw_disagreement": "d591340794dfe5a4fae9321511d49b9979b8928746dacc622e35fb35c7d6f0c9",
+      "r_sha": "b2a9fff3a77706151c53e58edd00d5c0c827e470bef28ace217293c73b4782b7",
+      "raw_v6_max_diff": 0.0,
+      "full_lengths": [
+        43138,
+        118738,
+        107938,
+        39538,
+        92338
+      ],
+      "removed": 43202,
+      "keys_kept": "a88d9f0147d597c1d7d960b3d7f2df63aa5b50d6872fd238eaf25b7deccc489e"
+    },
+    "swat": {
+      "n": 449793,
+      "shape": [
+        51,
+        15,
+        6
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "start": 0,
+          "stop": 298774,
+          "first_row": 63,
+          "last_row": 298836,
+          "first_second": 1451296863,
+          "last_second": 1451595636,
+          "n": 298774,
+          "blocks": 18673,
+          "edge_windows": 18669,
+          "tail": 6
+        },
+        {
+          "id": 2,
+          "start": 298774,
+          "stop": 449793,
+          "first_row": 63,
+          "last_row": 151081,
+          "first_second": 1451595781,
+          "last_second": 1451746799,
+          "n": 151019,
+          "blocks": 9438,
+          "edge_windows": 9434,
+          "tail": 11
+        }
+      ],
+      "aggregate_exact": true,
+      "historical": {
+        "stage_REC": {
+          "score": "271c972452143b5b958e31f2cb53027b2f41f321c8d9f70fdc1bdc70fef73325",
+          "flag": "24358f922b4fffbecd3d0712f6b0d6e52726ef80a78cdd107f3282e3aab18f5a",
+          "flag_n": 383068,
+          "tau": 3.2793597833581614
+        },
+        "S3_constant": {
+          "score": "4359b2e8ee752c800ff27b4921b41a6682e72cf5af3ebf950c0ead7e85d689bd",
+          "flag": "c3e7dd8d348815f06fe61eeab1938954981ab4a77cb69fe5ddde3c26e7837f3a",
+          "flag_n": 368768,
+          "tau": 3.6151518852813544
+        }
+      },
+      "keys_unique": true,
+      "keys_sha": "c38fecdd8cf12d9a803732aa5a219e440f8f940d153091f6bf5d55776ca6961b",
+      "raw_disagreement": "04a2da7934c7c8091603807d9c373f1d95ab67bea4570c1152fc719f44cd8e05",
+      "r_sha": "d28a6f1b8c560f4090c98db6809d1ed37bd123db7998bc1b91dc98d0784085ac",
+      "raw_v6_max_diff": 0.0,
+      "full_lengths": [
+        298774,
+        151019
+      ],
+      "removed": 0,
+      "keys_kept": "29587a9bf5d1d58242c571d8ecb76ec3c27426aa2e4564a50a3e6701b98dae7e"
+    }
+  },
+  "label_access": false,
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

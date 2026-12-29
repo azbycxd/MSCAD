@@ -1,0 +1,274 @@
+{
+  "task": "CH4-GUARD-01",
+  "status": "COMPLETED",
+  "primary": "MAIN",
+  "completed": 8,
+  "rows": [
+    "MAIN",
+    "LIVE",
+    "STAGE",
+    "REC"
+  ],
+  "hai_event_goal": true,
+  "swat_goal": false,
+  "joint_goals_pass": false,
+  "recommend_formal_candidate": false,
+  "recommend_independent_confirmation": false,
+  "reason": "HAI 四项均达到。SWaT 三项均未达到，保护大量持续正常报警，逐测点粒度的普遍必要性不成立。",
+  "mechanisms": {
+    "granularity": "HAI 小幅点级收益但事件相同。SWaT 覆盖增加，误报和 AP 代价过大。",
+    "protection": "两套数据均增加攻击覆盖，SWaT 去 28 仍有后半增量，但正常预报警严重。",
+    "S3": "HAI 有独立的增量检测价值。SWaT 增加一件，同时误报增加、排序下降，不支持普遍必要。"
+  },
+  "evidence": {
+    "hai": {
+      "goals": {
+        "hits_gt_45": true,
+        "retains_45": true,
+        "TP_ge_5389": true,
+        "FP_le_4203": true
+      },
+      "pass_all": true,
+      "coverage_exact": "53623947404931744290782441613991524508378583/75969117130574910333628310087283539453452800",
+      "static_exact": "2882141731806497186186635997010152380127537/3875975363804842363960628065677731604768000",
+      "missing": "T2-E05 T2-E14 T5-E09",
+      "retained_REC": 45,
+      "retained_static": 46,
+      "extra_TP": 1194,
+      "extra_FP": 345,
+      "new_hits": "T2-E10 T2-E20",
+      "new_hits_vs_rec_route": "T2-E06 T2-E10 T2-E16",
+      "new_hits_vs_joint_route": "T2-E20",
+      "union_only_hits": "",
+      "no_alarm": "T2-E14",
+      "no_raw": "T2-E14",
+      "raw_cannot_hit": "T2-E05 T2-E14 T5-E09",
+      "live_fixed_FP_ge40929": null,
+      "pre_already": "T3-E01 T3-E03 T3-E05 T3-E08 T5-E03 T5-E04 T5-E05 T5-E06 T5-E08 T5-E11",
+      "full_pre": "",
+      "pre_na": "",
+      "second_extra_TP_no28": 908,
+      "second_gain_ids_no28": "T1-E01 T1-E02 T1-E03 T1-E04 T1-E05 T2-E02 T2-E04 T2-E06 T2-E08 T2-E09 T2-E12 T2-E13 T2-E16 T2-E19 T2-E20 T3-E01 T3-E02 T3-E03 T3-E08 T4-E01 T4-E02 T4-E03 T4-E04 T4-E05 T5-E01 T5-E03 T5-E04 T5-E05 T5-E06 T5-E08 T5-E10 T5-E11 T5-E12",
+      "second_mean_delta_no28": 0.17223037715423128,
+      "risk": {
+        "runs": 55,
+        "longest": 36,
+        "start": 349444,
+        "stop": 349480,
+        "segment": 5,
+        "row0": 83357,
+        "row1": 83392,
+        "start_sec": 1596189557,
+        "end_sec": 1596189592,
+        "major": [
+          {
+            "dataset": "hai",
+            "group": 1,
+            "stream": "REC",
+            "name": "P1_FT01Z",
+            "positive_n": 36,
+            "sum_added": 4.97997677639911,
+            "mean_per_second": 0.1383326882333086
+          },
+          {
+            "dataset": "hai",
+            "group": 1,
+            "stream": "S3",
+            "name": "P1_B3004",
+            "positive_n": 36,
+            "sum_added": 3.3166836283584122,
+            "mean_per_second": 0.09213010078773368
+          },
+          {
+            "dataset": "hai",
+            "group": 1,
+            "stream": "S3",
+            "name": "P1_LIT01",
+            "positive_n": 36,
+            "sum_added": 3.2699183187007574,
+            "mean_per_second": 0.09083106440835437
+          },
+          {
+            "dataset": "hai",
+            "group": 1,
+            "stream": "REC",
+            "name": "P1_LIT01",
+            "positive_n": 36,
+            "sum_added": 3.116635019057676,
+            "mean_per_second": 0.08657319497382433
+          },
+          {
+            "dataset": "hai",
+            "group": 1,
+            "stream": "S3",
+            "name": "P1_LCV01D",
+            "positive_n": 36,
+            "sum_added": 2.9362611188929377,
+            "mean_per_second": 0.08156280885813716
+          }
+        ]
+      },
+      "label_sha": "60dd0380d3ae041602cae542d6385e890ea7f34e087e18048a35802b28a0c801"
+    },
+    "swat": {
+      "goals": {
+        "FP_lt_40929": false,
+        "retains_31": false,
+        "coverage_ge_static": false
+      },
+      "pass_all": false,
+      "coverage_exact": "313609843440680479243455508288508058923/450066418612506620535480677010052209360",
+      "static_exact": "10328095387917397/12420163712683440",
+      "missing": "1 3 4 7 13 14 16 21",
+      "retained_REC": 28,
+      "retained_static": 27,
+      "extra_TP": 44463,
+      "extra_FP": 187573,
+      "new_hits": "17 25 27 28 29 30 32 36 41",
+      "new_hits_vs_rec_route": "2",
+      "new_hits_vs_joint_route": "",
+      "union_only_hits": "",
+      "no_alarm": "4 13 16",
+      "no_raw": "",
+      "raw_cannot_hit": "",
+      "live_fixed_FP_ge40929": false,
+      "pre_already": "6 8 10 19 20 22 23 24 25 26 29 30 31 32 33 34 35 36 37 38 39 40 41",
+      "full_pre": "24 29 30 32 33 34 35 37 38 39 40 41",
+      "pre_na": "11 28",
+      "second_extra_TP_no28": 5910,
+      "second_gain_ids_no28": "1 6 8 10 11 14 17 19 20 21 23 24 25 26 27 29 30 31 32 33 34 35 36 37 38 39 40 41",
+      "second_mean_delta_no28": 0.537383872220954,
+      "risk": {
+        "runs": 4339,
+        "longest": 1736,
+        "start": 269465,
+        "stop": 271201,
+        "segment": 1,
+        "row0": 269528,
+        "row1": 271263,
+        "start_sec": 1451566328,
+        "end_sec": 1451568063,
+        "major": [
+          {
+            "dataset": "swat",
+            "group": 2,
+            "stream": "REC",
+            "name": "AIT201",
+            "positive_n": 1514,
+            "sum_added": 430.8476283577354,
+            "mean_per_second": 0.24818411771758953
+          },
+          {
+            "dataset": "swat",
+            "group": 4,
+            "stream": "REC",
+            "name": "LIT401",
+            "positive_n": 1736,
+            "sum_added": 271.83490991923543,
+            "mean_per_second": 0.15658692967697893
+          },
+          {
+            "dataset": "swat",
+            "group": 2,
+            "stream": "S3",
+            "name": "AIT202",
+            "positive_n": 1514,
+            "sum_added": 179.38573636852146,
+            "mean_per_second": 0.10333279744730499
+          },
+          {
+            "dataset": "swat",
+            "group": 4,
+            "stream": "S3",
+            "name": "AIT402",
+            "positive_n": 1736,
+            "sum_added": 161.30272427369974,
+            "mean_per_second": 0.0929163158258639
+          },
+          {
+            "dataset": "swat",
+            "group": 4,
+            "stream": "REC",
+            "name": "AIT402",
+            "positive_n": 1736,
+            "sum_added": 137.4177501996358,
+            "mean_per_second": 0.07915769020716348
+          }
+        ]
+      },
+      "label_sha": "5c1847e6e6b5cb1a20c3d55dc06c24dbfea6d176a7f581b0db8a6fb1e20c4087",
+      "live_minus28": {
+        "hits": 19,
+        "coverage": 0.19112622266305287,
+        "second": 0.1492424640897291,
+        "tp": 3174,
+        "fp": 12521
+      },
+      "main_minus28": {
+        "hits": 27,
+        "coverage": 0.6884384414808256,
+        "second": 0.686626336310683,
+        "tp": 13999,
+        "fp": 200094
+      }
+    }
+  },
+  "extra": {
+    "hai": {
+      "routes": {
+        "only_rec": {
+          "points": 706,
+          "events_ge_10pct": 4
+        },
+        "only_joint": {
+          "points": 1968,
+          "events_ge_10pct": 24
+        },
+        "both": {
+          "points": 6077,
+          "events_ge_10pct": 43
+        }
+      },
+      "new_hits_full_pre": "",
+      "new_hits_pre_zero": "T2-E10 T2-E20",
+      "new_hits_already_on": "",
+      "new_hits_pre_na": "",
+      "event_pre_full_among_hits": "",
+      "second_gain_count_no28": 33
+    },
+    "swat": {
+      "routes": {
+        "only_rec": {
+          "points": 33090,
+          "events_ge_10pct": 0
+        },
+        "only_joint": {
+          "points": 51730,
+          "events_ge_10pct": 9
+        },
+        "both": {
+          "points": 163131,
+          "events_ge_10pct": 27
+        }
+      },
+      "new_hits_full_pre": "29 30 32 41",
+      "new_hits_pre_zero": "",
+      "new_hits_already_on": "25 29 30 32 36 41",
+      "new_hits_pre_na": "28",
+      "event_pre_full_among_hits": "24 29 30 32 33 34 35 37 38 39 40 41",
+      "second_gain_count_no28": 28
+    }
+  },
+  "primary_overwrite": false,
+  "method_change": false,
+  "training": false,
+  "inference": false,
+  "ridge_refit": false,
+  "test_tuning": false,
+  "git_writes": false,
+  "old_3B": "FAILED_FUSION_REPRODUCTION",
+  "failed_required": [],
+  "skipped_required": [],
+  "prior_attempt": "首个前缀复核有单行归约末位差。保留首次记录。第二次严格逐列和同形状聚合核对通过，未重跑评分。",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

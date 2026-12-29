@@ -1,0 +1,23 @@
+{
+  "nature": "RETROSPECTIVE_DIAGNOSTIC",
+  "task": "CH4-GUARD-01",
+  "at": "2026-12-29T14:47:52.190759+08:00",
+  "sha256": "953346afc42984f707e6394b71068bd148360940ad8739419b17274ebebd3352",
+  "external_md_identical": true,
+  "files": {
+    "CODEX_TASK.md": "fab156c751f7b153c029ddfd9213e5e4ee05d983e34f630bb89b55f2d4df10a8",
+    "MSCAD_CH4_GUARD_01.md": "9ee6522868ace6956ec239495aeea326757cc3725cb8612a90e78d875101c050",
+    "README.md": "d5e29eea2b4d2dde2bfe749a36a25062ea2d6e8c605c7de25300a12c2e54f887",
+    "check_flow.py": "7b7ee813f723766a8055e622c970c1a158539f86be9d9fe76a557cea0bd98d61",
+    "development_check.py": "68e3d123aabaf7136d5635af36a75dc197db97eb935dd1df604ac68ae2ec7138",
+    "development_results.txt": "d8a8c7be630cd87263d01cbb3abad59706555d1d636cdef39444c5a11ace523e",
+    "examples.py": "0e3e5cb8e62d8ac1033493a2b0af3a01fa2ffe3a423d8690360d2317e0c4f291",
+    "flow_log.txt": "d9cf7fc790881f37bedfe12f3a0d76dd742fd1303da691761c5ffe7bdfd9b4bc",
+    "guard.py": "f2abab5487ce4b354bd51b58cc34fa9eb8a51a64604021c8a11077bdf865db8b",
+    "run_guard.py": "009057df0262a9cfe4fd1074c3942f9ca5922a9da149364318c9384d158f1906",
+    "synthetic_results.txt": "9a04a998b782d3890bf83a8cb9fc558331383bcf02849f10a63c72232764255d",
+    "test_guard.py": "90f01b606e6c172307482f6a94ad0cae193808440065f6c8acd8cbcbd678caa5",
+    "unit_log.txt": "312f72206fd7635ffc9fc13a87076917ba3dc3d55fc2a2c93faa7b9fd8fe9c0a",
+    "SHA256SUMS.txt": "86d296501d510def49782bd866c8cb00a32ed893eafb53c06acd43feb656429f"
+  }
+}

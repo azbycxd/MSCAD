@@ -1,0 +1,29 @@
+{
+  "task": "CH4-GUARD-01",
+  "at": "2026-12-29T14:59:25.056344+08:00",
+  "status": "PASS",
+  "inputs_unchanged": 79,
+  "attachment_files_identical": 14,
+  "head": "7607b5fc44aaf72f2f5b6d4ab7ddd6e6ebb6fd2e",
+  "index_start": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+  "index_end": "ef3436268be7e9e33238a936bd31d6485cb244336babedb521d5b7a427027994",
+  "git_status_index_diffs_unchanged": true,
+  "normal_sha": "68f731f4f4a05e00b7f55c751e4069a31b81ecc7a2924ba0082ddcd4b837bac0",
+  "scores_sha": "61ab5dbc7e6baf173216d5e6c4b12e16b246816e28bcea75b7ee0d01a9718569",
+  "unittest": 21,
+  "old_anchors": 4,
+  "verified_point_scores": 3233124,
+  "events": 774,
+  "online_per_path": 808281,
+  "prefix_checks": 168,
+  "lock_reversals": 0,
+  "union_errors": 0,
+  "first_attempts_retained": [
+    "logs/action_1798527081043764400.json"
+  ],
+  "correction": "attempt02/checks.json",
+  "unchanged_scoring_and_tolerance": true,
+  "missing_required": [],
+  "report_links": 22,
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

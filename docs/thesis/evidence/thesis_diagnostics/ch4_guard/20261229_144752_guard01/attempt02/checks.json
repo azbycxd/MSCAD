@@ -1,0 +1,96 @@
+{
+  "datasets": {
+    "hai": {
+      "online_per_path": 358488,
+      "paths": [
+        "per_sensor",
+        "stage"
+      ],
+      "segments": 5,
+      "prefixes": 120,
+      "tail_lengths": [
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "full_blocks": 22405,
+      "lock_reversals": 0,
+      "union_errors": 0,
+      "methods": {
+        "MAIN": {
+          "saturated": 4547,
+          "equal": 44,
+          "n": 358488
+        },
+        "LIVE": {
+          "saturated": 3194,
+          "equal": 38,
+          "n": 358488
+        },
+        "STAGE": {
+          "saturated": 4713,
+          "equal": 67,
+          "n": 358488
+        },
+        "REC": {
+          "saturated": 3499,
+          "equal": 36,
+          "n": 358488
+        }
+      },
+      "order_inversions": [
+        0,
+        0
+      ]
+    },
+    "swat": {
+      "online_per_path": 449793,
+      "paths": [
+        "per_sensor",
+        "stage"
+      ],
+      "segments": 2,
+      "prefixes": 48,
+      "tail_lengths": [
+        6,
+        11
+      ],
+      "full_blocks": 28111,
+      "lock_reversals": 0,
+      "union_errors": 0,
+      "methods": {
+        "MAIN": {
+          "saturated": 60594,
+          "equal": 962,
+          "n": 449793
+        },
+        "LIVE": {
+          "saturated": 3099,
+          "equal": 78,
+          "n": 449793
+        },
+        "STAGE": {
+          "saturated": 40104,
+          "equal": 135,
+          "n": 449793
+        },
+        "REC": {
+          "saturated": 45593,
+          "equal": 3967,
+          "n": 449793
+        }
+      },
+      "order_inversions": [
+        0,
+        0
+      ]
+    }
+  },
+  "label_access": false,
+  "at": "2026-12-29T14:52:39.721614+08:00",
+  "score_lock": "61ab5dbc7e6baf173216d5e6c4b12e16b246816e28bcea75b7ee0d01a9718569",
+  "verify_code": "f9ef5e30b025e064c7e71698b3b927684eaf174534bccc49d816da1e36ab99b6",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

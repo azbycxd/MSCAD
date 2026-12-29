@@ -1,0 +1,52 @@
+{
+  "segments": [
+    {
+      "dataset": "hai",
+      "start": 0,
+      "raw_all_exact": true,
+      "post_aggregation_differences": []
+    },
+    {
+      "dataset": "hai",
+      "start": 43138,
+      "raw_all_exact": true,
+      "post_aggregation_differences": []
+    },
+    {
+      "dataset": "hai",
+      "start": 161875,
+      "raw_all_exact": true,
+      "post_aggregation_differences": []
+    },
+    {
+      "dataset": "hai",
+      "start": 226612,
+      "raw_all_exact": true,
+      "post_aggregation_differences": []
+    },
+    {
+      "dataset": "hai",
+      "start": 266150,
+      "raw_all_exact": true,
+      "post_aggregation_differences": [
+        [
+          1,
+          5.551115123125783e-17
+        ]
+      ]
+    },
+    {
+      "dataset": "swat",
+      "start": 0,
+      "raw_all_exact": true,
+      "post_aggregation_differences": []
+    },
+    {
+      "dataset": "swat",
+      "start": 298774,
+      "raw_all_exact": true,
+      "post_aggregation_differences": []
+    }
+  ],
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

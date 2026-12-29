@@ -1,0 +1,202 @@
+{
+  "cwd": "<THESIS_ROOT>",
+  "initial_unittest": {
+    "cwd": "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src",
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "-v"
+    ],
+    "log": "logs/unit.txt"
+  },
+  "calls": [
+    {
+      "phase": "gbase.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\gbase.py"
+      ],
+      "start": "2026-12-29T14:49:44.183012+08:00",
+      "end": "2026-12-29T14:49:49.638137+08:00",
+      "status": "PASS",
+      "receipt": "logs/action_1798526984185013000.json"
+    },
+    {
+      "phase": "adapt.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\adapt.py",
+        "freeze"
+      ],
+      "start": "2026-12-29T14:49:58.093693+08:00",
+      "end": "2026-12-29T14:50:05.654466+08:00",
+      "status": "PASS",
+      "receipt": "logs/action_1798526998095697900.json"
+    },
+    {
+      "phase": "run_guard.py freeze",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\run_guard.py",
+        "freeze",
+        "hai",
+        "--a",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\hai\\A.npz",
+        "--b",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\hai\\B.npz",
+        "--out",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\hai\\states"
+      ],
+      "start": "2026-12-29T14:50:00.054080+08:00",
+      "end": "2026-12-29T14:50:03.381293+08:00",
+      "status": "PASS",
+      "receipt": "logs/hai_freeze.json"
+    },
+    {
+      "phase": "run_guard.py freeze",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\run_guard.py",
+        "freeze",
+        "swat",
+        "--a",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\swat\\A.npz",
+        "--b",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\swat\\B.npz",
+        "--out",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\swat\\states"
+      ],
+      "start": "2026-12-29T14:50:04.072238+08:00",
+      "end": "2026-12-29T14:50:05.353122+08:00",
+      "status": "PASS",
+      "receipt": "logs/swat_freeze.json"
+    },
+    {
+      "phase": "adapt.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\adapt.py",
+        "score"
+      ],
+      "start": "2026-12-29T14:50:15.704825+08:00",
+      "end": "2026-12-29T14:50:37.839562+08:00",
+      "status": "PASS",
+      "receipt": "logs/action_1798527015707545200.json"
+    },
+    {
+      "phase": "run_guard.py score",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\run_guard.py",
+        "score",
+        "hai",
+        "--test",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\hai\\T.npz",
+        "--states",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\hai\\states",
+        "--out",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\hai\\pred"
+      ],
+      "start": "2026-12-29T14:50:24.263250+08:00",
+      "end": "2026-12-29T14:50:30.934189+08:00",
+      "status": "PASS",
+      "receipt": "logs/hai_score.json"
+    },
+    {
+      "phase": "run_guard.py score",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\run_guard.py",
+        "score",
+        "swat",
+        "--test",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\swat\\T.npz",
+        "--states",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\swat\\states",
+        "--out",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\swat\\pred"
+      ],
+      "start": "2026-12-29T14:50:30.935189+08:00",
+      "end": "2026-12-29T14:50:36.816159+08:00",
+      "status": "PASS",
+      "receipt": "logs/swat_score.json"
+    },
+    {
+      "phase": "verify_guard.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src\\verify_guard.py"
+      ],
+      "start": "2026-12-29T14:51:21.042073+08:00",
+      "end": "2026-12-29T14:51:29.687140+08:00",
+      "status": "FAILED",
+      "receipt": "logs/action_1798527081043764400.json"
+    },
+    {
+      "phase": "verify_guard_v2.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\attempt02\\verify_guard_v2.py"
+      ],
+      "start": "2026-12-29T14:52:08.274037+08:00",
+      "end": "2026-12-29T14:52:39.725433+08:00",
+      "status": "PASS",
+      "receipt": "logs/action_1798527128275037500.json"
+    },
+    {
+      "phase": "evaluate_guard.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\attempt02\\evaluate_guard.py"
+      ],
+      "start": "2026-12-29T14:54:21.079370+08:00",
+      "end": "2026-12-29T14:54:27.046793+08:00",
+      "status": "PASS",
+      "receipt": "logs/action_1798527261080370400.json"
+    },
+    {
+      "phase": "readback_guard.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\attempt02\\readback_guard.py"
+      ],
+      "start": "2026-12-29T14:55:42.543157+08:00",
+      "end": "2026-12-29T14:55:45.446289+08:00",
+      "status": "PASS",
+      "receipt": "logs/action_1798527342544817800.json"
+    },
+    {
+      "phase": "report_guard.py",
+      "command": [
+        "python",
+        "-B",
+        "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\attempt02\\report_guard.py"
+      ],
+      "start": "2026-12-29T14:58:39.317749+08:00",
+      "end": "2026-12-29T14:58:39.342742+08:00",
+      "status": "PASS",
+      "receipt": "logs/action_1798527519319748900.json"
+    }
+  ],
+  "adapter_imports": [
+    "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\attempt02",
+    "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\src"
+  ],
+  "description": "Later checks run via runpy.run_path with the two listed import directories prepended to sys.path. run_guard commands are children of adapt, not extra runs.",
+  "seal": "<THESIS_ROOT>\\outputs\\thesis_diagnostics\\ch4_guard\\20261229_144752_guard01\\attempt02\\seal_guard.py",
+  "diagnostic": "After first failure, unlabelled comparison of one and multiple row reductions at the first 209 endpoints of each segment, see attempt02/prefix_diagnosis.json.",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}

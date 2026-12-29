@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "at": "2026-12-29T14:55:45.441286+08:00",
+  "order": [
+    "2026-12-29T14:49:49.611466+08:00",
+    "2026-12-29T14:50:05.646460+08:00",
+    "2026-12-29T14:50:24.262241+08:00",
+    "2026-12-29T14:50:36.817160+08:00",
+    "2026-12-29T14:52:39.721614+08:00",
+    "2026-12-29T14:54:27.009788+08:00"
+  ],
+  "verified_event_rows": 774,
+  "point_scores": 3233124,
+  "extra": {
+    "hai": {
+      "routes": {
+        "only_rec": {
+          "points": 706,
+          "events_ge_10pct": 4
+        },
+        "only_joint": {
+          "points": 1968,
+          "events_ge_10pct": 24
+        },
+        "both": {
+          "points": 6077,
+          "events_ge_10pct": 43
+        }
+      },
+      "new_hits_full_pre": "",
+      "new_hits_pre_zero": "T2-E10 T2-E20",
+      "new_hits_already_on": "",
+      "new_hits_pre_na": "",
+      "event_pre_full_among_hits": "",
+      "second_gain_count_no28": 33
+    },
+    "swat": {
+      "routes": {
+        "only_rec": {
+          "points": 33090,
+          "events_ge_10pct": 0
+        },
+        "only_joint": {
+          "points": 51730,
+          "events_ge_10pct": 9
+        },
+        "both": {
+          "points": 163131,
+          "events_ge_10pct": 27
+        }
+      },
+      "new_hits_full_pre": "29 30 32 41",
+      "new_hits_pre_zero": "",
+      "new_hits_already_on": "25 29 30 32 36 41",
+      "new_hits_pre_na": "28",
+      "event_pre_full_among_hits": "24 29 30 32 33 34 35 37 38 39 40 41",
+      "second_gain_count_no28": 28
+    }
+  },
+  "eval_sha": "58f67b4c630bbd3d8ff3704c69de9aafa8997ddd744c2661163d823d9a9c2876",
+  "nature": "RETROSPECTIVE_DIAGNOSTIC"
+}
